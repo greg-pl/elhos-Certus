@@ -1,0 +1,7 @@
+*.o
+*.lst
+Prog/eth_host/.settings/
+*.sym
+*.map
+*.lss
+*.elf

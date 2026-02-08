@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<cdtprojectproperties>
+<section name="org.eclipse.cdt.internal.ui.wizards.settingswizards.IncludePaths">
+<language name="holder for library settings">
+
+</language>
+<language name="Assembly">
+<includepath>y:\WSOP_PATH\PROG\Common</includepath>
+<includepath>y:\WSOP_PATH\PROG\AplCommon</includepath>
+<includepath>m:\arm-none-eabi\include</includepath>
+<includepath>m:\lib\gcc\arm-none-eabi\6.3.1\include</includepath>
+
+</language>
+<language name="GNU C++">
+<includepath>y:\WSOP_PATH\PROG\Common</includepath>
+<includepath>y:\WSOP_PATH\PROG\AplCommon</includepath>
+<includepath>m:\arm-none-eabi\include</includepath>
+<includepath>m:\lib\gcc\arm-none-eabi\6.3.1\include</includepath>
+
+</language>
+<language name="GNU C">
+<includepath>y:\WSOP_PATH\PROG\Common</includepath>
+<includepath>y:\WSOP_PATH\PROG\AplCommon</includepath>
+<includepath>m:\arm-none-eabi\include</includepath>
+<includepath>m:\lib\gcc\arm-none-eabi\6.3.1\include</includepath>
+
+</language>
+</section>
+<section name="org.eclipse.cdt.internal.ui.wizards.settingswizards.Macros">
+<language name="holder for library settings">
+
+</language>
+<language name="Assembly">
+<macro>
+<name>BOARD_HOST_V5</name><value/>
+</macro>
+<macro>
+<name>MAIN</name><value/>
+</macro>
+<macro>
+<name>HOST</name><value/>
+</macro>
+
+</language>
+<language name="GNU C++">
+<macro>
+<name>BOARD_HOST_V5</name><value/>
+</macro>
+<macro>
+<name>MAIN</name><value/>
+</macro>
+<macro>
+<name>HOST</name><value/>
+</macro>
+
+</language>
+<language name="GNU C">
+<macro>
+<name>BOARD_HOST_V5</name><value/>
+</macro>
+<macro>
+<name>MAIN</name><value/>
+</macro>
+<macro>
+<name>HOST</name><value/>
+</macro>
+
+</language>
+</section>
+</cdtprojectproperties>

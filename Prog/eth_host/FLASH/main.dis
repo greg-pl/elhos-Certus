@@ -1,0 +1,3430 @@
+
+main.o:     file format elf32-littlearm
+
+
+Disassembly of section .text:
+
+00000000 <LowLevelInit>:
+       0:	e12fff1e 	bx	lr
+
+00000004 <SysIrq>:
+       4:	e12fff1e 	bx	lr
+
+00000008 <NoDefIrq>:
+       8:	e12fff1e 	bx	lr
+
+0000000c <_Z5Resetv>:
+       c:	e59f3008 	ldr	r3, [pc, #8]	; 1c <_Z5Resetv+0x10>
+      10:	e3a020c8 	mov	r2, #200	; 0xc8
+      14:	e5832000 	str	r2, [r3]
+      18:	e12fff1e 	bx	lr
+      1c:	00000000 	.word	0x00000000
+
+00000020 <_Z12InitCPPclassv>:
+      20:	e59f2034 	ldr	r2, [pc, #52]	; 5c <_Z12InitCPPclassv+0x3c>
+      24:	e5923000 	ldr	r3, [r2]
+      28:	e3530000 	cmp	r3, #0
+      2c:	e92d4010 	push	{r4, lr}
+      30:	18bd8010 	popne	{r4, pc}
+      34:	e59f4024 	ldr	r4, [pc, #36]	; 60 <_Z12InitCPPclassv+0x40>
+      38:	e2833001 	add	r3, r3, #1
+      3c:	e5823000 	str	r3, [r2]
+      40:	ea000001 	b	4c <_Z12InitCPPclassv+0x2c>
+      44:	e1a0e00f 	mov	lr, pc
+      48:	e534f004 	ldr	pc, [r4, #-4]!
+      4c:	e59f3010 	ldr	r3, [pc, #16]	; 64 <_Z12InitCPPclassv+0x44>
+      50:	e1540003 	cmp	r4, r3
+      54:	8afffffa 	bhi	44 <_Z12InitCPPclassv+0x24>
+      58:	e8bd8010 	pop	{r4, pc}
+      5c:	0000013c 	.word	0x0000013c
+	...
+
+00000068 <_Z15GetPilotCfgModev>:
+      68:	e59f3004 	ldr	r3, [pc, #4]	; 74 <_Z15GetPilotCfgModev+0xc>
+      6c:	e5d30000 	ldrb	r0, [r3]
+      70:	e12fff1e 	bx	lr
+      74:	00000000 	.word	0x00000000
+
+00000078 <StartPomiarFunc>:
+      78:	e59f3004 	ldr	r3, [pc, #4]	; 84 <StartPomiarFunc+0xc>
+      7c:	e5c30000 	strb	r0, [r3]
+      80:	e12fff1e 	bx	lr
+      84:	00000000 	.word	0x00000000
+
+00000088 <_Z6setBithhh>:
+      88:	e21220ff 	ands	r2, r2, #255	; 0xff
+      8c:	e20000ff 	and	r0, r0, #255	; 0xff
+      90:	e20110ff 	and	r1, r1, #255	; 0xff
+      94:	0a000003 	beq	a8 <_Z6setBithhh+0x20>
+      98:	e3520001 	cmp	r2, #1
+      9c:	01803112 	orreq	r3, r0, r2, lsl r1
+      a0:	020300ff 	andeq	r0, r3, #255	; 0xff
+      a4:	e12fff1e 	bx	lr
+      a8:	e3a03001 	mov	r3, #1
+      ac:	e1c00113 	bic	r0, r0, r3, lsl r1
+      b0:	e12fff1e 	bx	lr
+
+000000b4 <_Z8SetErrori>:
+      b4:	e59f200c 	ldr	r2, [pc, #12]	; c8 <_Z8SetErrori+0x14>
+      b8:	e5923000 	ldr	r3, [r2]
+      bc:	e3530000 	cmp	r3, #0
+      c0:	05820000 	streq	r0, [r2]
+      c4:	e12fff1e 	bx	lr
+      c8:	00000000 	.word	0x00000000
+
+000000cc <_Z12EverySekProcv>:
+      cc:	e59f3040 	ldr	r3, [pc, #64]	; 114 <_Z12EverySekProcv+0x48>
+      d0:	e92d4010 	push	{r4, lr}
+      d4:	e59fe03c 	ldr	lr, [pc, #60]	; 118 <_Z12EverySekProcv+0x4c>
+      d8:	e593c000 	ldr	ip, [r3]
+      dc:	e59f3038 	ldr	r3, [pc, #56]	; 11c <_Z12EverySekProcv+0x50>
+      e0:	e59f4038 	ldr	r4, [pc, #56]	; 120 <_Z12EverySekProcv+0x54>
+      e4:	e59e2000 	ldr	r2, [lr]
+      e8:	e5930000 	ldr	r0, [r3]
+      ec:	e59f3030 	ldr	r3, [pc, #48]	; 124 <_Z12EverySekProcv+0x58>
+      f0:	e5941000 	ldr	r1, [r4]
+      f4:	e062200c 	rsb	r2, r2, ip
+      f8:	e5832000 	str	r2, [r3]
+      fc:	e59f3024 	ldr	r3, [pc, #36]	; 128 <_Z12EverySekProcv+0x5c>
+     100:	e0611000 	rsb	r1, r1, r0
+     104:	e5831000 	str	r1, [r3]
+     108:	e58ec000 	str	ip, [lr]
+     10c:	e5840000 	str	r0, [r4]
+     110:	e8bd8010 	pop	{r4, pc}
+     114:	00000000 	.word	0x00000000
+     118:	00000254 	.word	0x00000254
+     11c:	00000000 	.word	0x00000000
+     120:	00000250 	.word	0x00000250
+	...
+
+0000012c <_Z9TakNieStrb>:
+     12c:	e31000ff 	tst	r0, #255	; 0xff
+     130:	159f300c 	ldrne	r3, [pc, #12]	; 144 <_Z9TakNieStrb+0x18>
+     134:	059f300c 	ldreq	r3, [pc, #12]	; 148 <_Z9TakNieStrb+0x1c>
+     138:	15930000 	ldrne	r0, [r3]
+     13c:	05930000 	ldreq	r0, [r3]
+     140:	e12fff1e 	bx	lr
+	...
+
+0000014c <ZeroDeviceState>:
+     14c:	e12fff1e 	bx	lr
+
+00000150 <GetDevInfoSpecData>:
+     150:	e31000ff 	tst	r0, #255	; 0xff
+     154:	059f3008 	ldreq	r3, [pc, #8]	; 164 <GetDevInfoSpecData+0x14>
+     158:	e3a00000 	mov	r0, #0
+     15c:	05d30010 	ldrbeq	r0, [r3, #16]
+     160:	e12fff1e 	bx	lr
+     164:	00000000 	.word	0x00000000
+
+00000168 <_Z10getLm75Adrv>:
+     168:	e59f3030 	ldr	r3, [pc, #48]	; 1a0 <_Z10getLm75Adrv+0x38>
+     16c:	e5d33011 	ldrb	r3, [r3, #17]
+     170:	e20330ff 	and	r3, r3, #255	; 0xff
+     174:	e3530006 	cmp	r3, #6
+     178:	0a000006 	beq	198 <_Z10getLm75Adrv+0x30>
+     17c:	e3530009 	cmp	r3, #9
+     180:	e3a00098 	mov	r0, #152	; 0x98
+     184:	012fff1e 	bxeq	lr
+     188:	e3530005 	cmp	r3, #5
+     18c:	13a00090 	movne	r0, #144	; 0x90
+     190:	03a00092 	moveq	r0, #146	; 0x92
+     194:	e12fff1e 	bx	lr
+     198:	e3a00096 	mov	r0, #150	; 0x96
+     19c:	e12fff1e 	bx	lr
+     1a0:	00000000 	.word	0x00000000
+
+000001a4 <_Z15IsRolkaLostInfoh>:
+     1a4:	e59f3038 	ldr	r3, [pc, #56]	; 1e4 <_Z15IsRolkaLostInfoh+0x40>
+     1a8:	e92d4010 	push	{r4, lr}
+     1ac:	e20040ff 	and	r4, r0, #255	; 0xff
+     1b0:	e7d33004 	ldrb	r3, [r3, r4]
+     1b4:	e3530000 	cmp	r3, #0
+     1b8:	e1a00003 	mov	r0, r3
+     1bc:	08bd8010 	popeq	{r4, pc}
+     1c0:	ebfffffe 	bl	0 <gettickcount>
+     1c4:	e59f301c 	ldr	r3, [pc, #28]	; 1e8 <_Z15IsRolkaLostInfoh+0x44>
+     1c8:	e7933104 	ldr	r3, [r3, r4, lsl #2]
+     1cc:	e0630000 	rsb	r0, r3, r0
+     1d0:	e59f3014 	ldr	r3, [pc, #20]	; 1ec <_Z15IsRolkaLostInfoh+0x48>
+     1d4:	e1500003 	cmp	r0, r3
+     1d8:	93a00000 	movls	r0, #0
+     1dc:	83a00001 	movhi	r0, #1
+     1e0:	e8bd8010 	pop	{r4, pc}
+	...
+     1ec:	00000bb8 	.word	0x00000bb8
+
+000001f0 <_Z15IsRolkiLostInfov>:
+     1f0:	e52de004 	push	{lr}		; (str lr, [sp, #-4]!)
+     1f4:	e3a00000 	mov	r0, #0
+     1f8:	ebfffffe 	bl	1a4 <_Z15IsRolkaLostInfoh>
+     1fc:	e3a03001 	mov	r3, #1
+     200:	e3500000 	cmp	r0, #0
+     204:	e1a00003 	mov	r0, r3
+     208:	1a000001 	bne	214 <_Z15IsRolkiLostInfov+0x24>
+     20c:	ebfffffe 	bl	1a4 <_Z15IsRolkaLostInfoh>
+     210:	e1a03000 	mov	r3, r0
+     214:	e1a00003 	mov	r0, r3
+     218:	e49df004 	pop	{pc}		; (ldr pc, [sp], #4)
+
+0000021c <_Z9IsBelkaDnh>:
+     21c:	e92d4010 	push	{r4, lr}
+     220:	e20040ff 	and	r4, r0, #255	; 0xff
+     224:	ebfffffe 	bl	0 <gettickcount>
+     228:	e59f301c 	ldr	r3, [pc, #28]	; 24c <_Z9IsBelkaDnh+0x30>
+     22c:	e7933104 	ldr	r3, [r3, r4, lsl #2]
+     230:	e0630000 	rsb	r0, r3, r0
+     234:	e59f3014 	ldr	r3, [pc, #20]	; 250 <_Z9IsBelkaDnh+0x34>
+     238:	e1500003 	cmp	r0, r3
+     23c:	959f3010 	ldrls	r3, [pc, #16]	; 254 <_Z9IsBelkaDnh+0x38>
+     240:	e3a00000 	mov	r0, #0
+     244:	97d30004 	ldrbls	r0, [r3, r4]
+     248:	e8bd8010 	pop	{r4, pc}
+     24c:	00000000 	.word	0x00000000
+     250:	00000bb7 	.word	0x00000bb7
+     254:	00000000 	.word	0x00000000
+
+00000258 <_Z9IsBelkiUpv>:
+     258:	e59f304c 	ldr	r3, [pc, #76]	; 2ac <_Z9IsBelkiUpv+0x54>
+     25c:	e5d33000 	ldrb	r3, [r3]
+     260:	e3a00000 	mov	r0, #0
+     264:	e1530000 	cmp	r3, r0
+     268:	e52de004 	push	{lr}		; (str lr, [sp, #-4]!)
+     26c:	0a000003 	beq	280 <_Z9IsBelkiUpv+0x28>
+     270:	ebfffffe 	bl	21c <_Z9IsBelkaDnh>
+     274:	e2200001 	eor	r0, r0, #1
+     278:	e20000ff 	and	r0, r0, #255	; 0xff
+     27c:	e49df004 	pop	{pc}		; (ldr pc, [sp], #4)
+     280:	e1a00003 	mov	r0, r3
+     284:	ebfffffe 	bl	21c <_Z9IsBelkaDnh>
+     288:	e3500000 	cmp	r0, #0
+     28c:	e3a00001 	mov	r0, #1
+     290:	e1a03000 	mov	r3, r0
+     294:	0a000002 	beq	2a4 <_Z9IsBelkiUpv+0x4c>
+     298:	ebfffffe 	bl	21c <_Z9IsBelkaDnh>
+     29c:	e2703001 	rsbs	r3, r0, #1
+     2a0:	33a03000 	movcc	r3, #0
+     2a4:	e1a00003 	mov	r0, r3
+     2a8:	e49df004 	pop	{pc}		; (ldr pc, [sp], #4)
+     2ac:	00000000 	.word	0x00000000
+
+000002b0 <_Z12OnOffOutputshh>:
+     2b0:	e92d40f0 	push	{r4, r5, r6, r7, lr}
+     2b4:	e59f2224 	ldr	r2, [pc, #548]	; 4e0 <_Z12OnOffOutputshh+0x230>
+     2b8:	e5d23010 	ldrb	r3, [r2, #16]
+     2bc:	e2433001 	sub	r3, r3, #1
+     2c0:	e3530001 	cmp	r3, #1
+     2c4:	e20070ff 	and	r7, r0, #255	; 0xff
+     2c8:	e20150ff 	and	r5, r1, #255	; 0xff
+     2cc:	8a000019 	bhi	338 <_Z12OnOffOutputshh+0x88>
+     2d0:	e5d23012 	ldrb	r3, [r2, #18]
+     2d4:	e3530000 	cmp	r3, #0
+     2d8:	13550000 	cmpne	r5, #0
+     2dc:	0a000015 	beq	338 <_Z12OnOffOutputshh+0x88>
+     2e0:	e59f31fc 	ldr	r3, [pc, #508]	; 4e4 <_Z12OnOffOutputshh+0x234>
+     2e4:	e5d33000 	ldrb	r3, [r3]
+     2e8:	e3530000 	cmp	r3, #0
+     2ec:	0a00000b 	beq	320 <_Z12OnOffOutputshh+0x70>
+     2f0:	e2473002 	sub	r3, r7, #2
+     2f4:	e3530003 	cmp	r3, #3
+     2f8:	979ff103 	ldrls	pc, [pc, r3, lsl #2]
+     2fc:	ea00000d 	b	338 <_Z12OnOffOutputshh+0x88>
+     300:	00000310 	.word	0x00000310
+     304:	00000310 	.word	0x00000310
+     308:	000004cc 	.word	0x000004cc
+     30c:	000004cc 	.word	0x000004cc
+     310:	ebfffffe 	bl	258 <_Z9IsBelkiUpv>
+     314:	e3500000 	cmp	r0, #0
+     318:	1a00006b 	bne	4cc <_Z12OnOffOutputshh+0x21c>
+     31c:	ea000005 	b	338 <_Z12OnOffOutputshh+0x88>
+     320:	ebfffffe 	bl	258 <_Z9IsBelkiUpv>
+     324:	e3500000 	cmp	r0, #0
+     328:	0a000002 	beq	338 <_Z12OnOffOutputshh+0x88>
+     32c:	e2473002 	sub	r3, r7, #2
+     330:	e3530003 	cmp	r3, #3
+     334:	9a000064 	bls	4cc <_Z12OnOffOutputshh+0x21c>
+     338:	e3550001 	cmp	r5, #1
+     33c:	8a000062 	bhi	4cc <_Z12OnOffOutputshh+0x21c>
+     340:	e59f3198 	ldr	r3, [pc, #408]	; 4e0 <_Z12OnOffOutputshh+0x230>
+     344:	e5d33010 	ldrb	r3, [r3, #16]
+     348:	e3530002 	cmp	r3, #2
+     34c:	1a000055 	bne	4a8 <_Z12OnOffOutputshh+0x1f8>
+     350:	e3570007 	cmp	r7, #7
+     354:	979ff107 	ldrls	pc, [pc, r7, lsl #2]
+     358:	ea00005b 	b	4cc <_Z12OnOffOutputshh+0x21c>
+     35c:	000004a8 	.word	0x000004a8
+     360:	000004a8 	.word	0x000004a8
+     364:	000003ec 	.word	0x000003ec
+     368:	000003ec 	.word	0x000003ec
+     36c:	00000428 	.word	0x00000428
+     370:	00000428 	.word	0x00000428
+     374:	0000037c 	.word	0x0000037c
+     378:	000003b4 	.word	0x000003b4
+     37c:	e59f4164 	ldr	r4, [pc, #356]	; 4e8 <_Z12OnOffOutputshh+0x238>
+     380:	e5d40000 	ldrb	r0, [r4]
+     384:	e310000c 	tst	r0, #12
+     388:	1a00004f 	bne	4cc <_Z12OnOffOutputshh+0x21c>
+     38c:	e1a02005 	mov	r2, r5
+     390:	e3a01006 	mov	r1, #6
+     394:	ebfffffe 	bl	88 <_Z6setBithhh>
+     398:	e5c40000 	strb	r0, [r4]
+     39c:	ebfffffe 	bl	0 <gettickcount>
+     3a0:	e59f3144 	ldr	r3, [pc, #324]	; 4ec <_Z12OnOffOutputshh+0x23c>
+     3a4:	e5830000 	str	r0, [r3]
+     3a8:	ebfffffe 	bl	0 <gettickcount>
+     3ac:	e59f313c 	ldr	r3, [pc, #316]	; 4f0 <_Z12OnOffOutputshh+0x240>
+     3b0:	ea000044 	b	4c8 <_Z12OnOffOutputshh+0x218>
+     3b4:	e59f412c 	ldr	r4, [pc, #300]	; 4e8 <_Z12OnOffOutputshh+0x238>
+     3b8:	e5d40000 	ldrb	r0, [r4]
+     3bc:	e3100030 	tst	r0, #48	; 0x30
+     3c0:	1a000041 	bne	4cc <_Z12OnOffOutputshh+0x21c>
+     3c4:	e1a02005 	mov	r2, r5
+     3c8:	e3a01007 	mov	r1, #7
+     3cc:	ebfffffe 	bl	88 <_Z6setBithhh>
+     3d0:	e5c40000 	strb	r0, [r4]
+     3d4:	ebfffffe 	bl	0 <gettickcount>
+     3d8:	e59f310c 	ldr	r3, [pc, #268]	; 4ec <_Z12OnOffOutputshh+0x23c>
+     3dc:	e5830000 	str	r0, [r3]
+     3e0:	ebfffffe 	bl	0 <gettickcount>
+     3e4:	e59f3108 	ldr	r3, [pc, #264]	; 4f4 <_Z12OnOffOutputshh+0x244>
+     3e8:	ea000036 	b	4c8 <_Z12OnOffOutputshh+0x218>
+     3ec:	ebfffffe 	bl	0 <gettickcount>
+     3f0:	e59f60f8 	ldr	r6, [pc, #248]	; 4f0 <_Z12OnOffOutputshh+0x240>
+     3f4:	e5963000 	ldr	r3, [r6]
+     3f8:	e0630000 	rsb	r0, r3, r0
+     3fc:	e26040fa 	rsb	r4, r0, #250	; 0xfa
+     400:	e3540032 	cmp	r4, #50	; 0x32
+     404:	da00001b 	ble	478 <_Z12OnOffOutputshh+0x1c8>
+     408:	ebfffffe 	bl	0 <gettickcount>
+     40c:	e1a0c000 	mov	ip, r0
+     410:	e1a01000 	mov	r1, r0
+     414:	e59f00dc 	ldr	r0, [pc, #220]	; 4f8 <_Z12OnOffOutputshh+0x248>
+     418:	e2553000 	subs	r3, r5, #0
+     41c:	13a03001 	movne	r3, #1
+     420:	e1a02004 	mov	r2, r4
+     424:	ea00000d 	b	460 <_Z12OnOffOutputshh+0x1b0>
+     428:	ebfffffe 	bl	0 <gettickcount>
+     42c:	e59f60c0 	ldr	r6, [pc, #192]	; 4f4 <_Z12OnOffOutputshh+0x244>
+     430:	e5963000 	ldr	r3, [r6]
+     434:	e0630000 	rsb	r0, r3, r0
+     438:	e26040fa 	rsb	r4, r0, #250	; 0xfa
+     43c:	e3540032 	cmp	r4, #50	; 0x32
+     440:	da00000c 	ble	478 <_Z12OnOffOutputshh+0x1c8>
+     444:	ebfffffe 	bl	0 <gettickcount>
+     448:	e1a0c000 	mov	ip, r0
+     44c:	e1a01000 	mov	r1, r0
+     450:	e59f00a4 	ldr	r0, [pc, #164]	; 4fc <_Z12OnOffOutputshh+0x24c>
+     454:	e2553000 	subs	r3, r5, #0
+     458:	13a03001 	movne	r3, #1
+     45c:	e1a02004 	mov	r2, r4
+     460:	e5c6300d 	strb	r3, [r6, #13]
+     464:	e5c6700c 	strb	r7, [r6, #12]
+     468:	e586c004 	str	ip, [r6, #4]
+     46c:	e5864008 	str	r4, [r6, #8]
+     470:	ebfffffe 	bl	0 <printf>
+     474:	ea000008 	b	49c <_Z12OnOffOutputshh+0x1ec>
+     478:	e59f4068 	ldr	r4, [pc, #104]	; 4e8 <_Z12OnOffOutputshh+0x238>
+     47c:	e1a01007 	mov	r1, r7
+     480:	e5d40000 	ldrb	r0, [r4]
+     484:	e1a02005 	mov	r2, r5
+     488:	ebfffffe 	bl	88 <_Z6setBithhh>
+     48c:	e5c40000 	strb	r0, [r4]
+     490:	ebfffffe 	bl	0 <gettickcount>
+     494:	e59f3050 	ldr	r3, [pc, #80]	; 4ec <_Z12OnOffOutputshh+0x23c>
+     498:	e5830000 	str	r0, [r3]
+     49c:	e2550000 	subs	r0, r5, #0
+     4a0:	13a00001 	movne	r0, #1
+     4a4:	e8bd80f0 	pop	{r4, r5, r6, r7, pc}
+     4a8:	e59f4038 	ldr	r4, [pc, #56]	; 4e8 <_Z12OnOffOutputshh+0x238>
+     4ac:	e1a02005 	mov	r2, r5
+     4b0:	e5d40000 	ldrb	r0, [r4]
+     4b4:	e1a01007 	mov	r1, r7
+     4b8:	ebfffffe 	bl	88 <_Z6setBithhh>
+     4bc:	e5c40000 	strb	r0, [r4]
+     4c0:	ebfffffe 	bl	0 <gettickcount>
+     4c4:	e59f3020 	ldr	r3, [pc, #32]	; 4ec <_Z12OnOffOutputshh+0x23c>
+     4c8:	e5830000 	str	r0, [r3]
+     4cc:	e59f3014 	ldr	r3, [pc, #20]	; 4e8 <_Z12OnOffOutputshh+0x238>
+     4d0:	e5d33000 	ldrb	r3, [r3]
+     4d4:	e1a03753 	asr	r3, r3, r7
+     4d8:	e2030001 	and	r0, r3, #1
+     4dc:	e8bd80f0 	pop	{r4, r5, r6, r7, pc}
+	...
+     4fc:	00000018 	.word	0x00000018
+
+00000500 <_Z10AwariaInitv>:
+     500:	e92d4030 	push	{r4, r5, lr}
+     504:	e59f404c 	ldr	r4, [pc, #76]	; 558 <_Z10AwariaInitv+0x58>
+     508:	e59f504c 	ldr	r5, [pc, #76]	; 55c <_Z10AwariaInitv+0x5c>
+     50c:	e5941018 	ldr	r1, [r4, #24]
+     510:	e1a00005 	mov	r0, r5
+     514:	ebfffffe 	bl	0 <__mulsf3>
+     518:	ebfffffe 	bl	0 <__fixunssfsi>
+     51c:	e59f303c 	ldr	r3, [pc, #60]	; 560 <_Z10AwariaInitv+0x60>
+     520:	e594101c 	ldr	r1, [r4, #28]
+     524:	e5830000 	str	r0, [r3]
+     528:	e1a00005 	mov	r0, r5
+     52c:	ebfffffe 	bl	0 <__mulsf3>
+     530:	ebfffffe 	bl	0 <__fixunssfsi>
+     534:	e59f3028 	ldr	r3, [pc, #40]	; 564 <_Z10AwariaInitv+0x64>
+     538:	e5830000 	str	r0, [r3]
+     53c:	ebfffffe 	bl	0 <gettickcount>
+     540:	e59f3020 	ldr	r3, [pc, #32]	; 568 <_Z10AwariaInitv+0x68>
+     544:	e5830000 	str	r0, [r3]
+     548:	ebfffffe 	bl	0 <gettickcount>
+     54c:	e59f3018 	ldr	r3, [pc, #24]	; 56c <_Z10AwariaInitv+0x6c>
+     550:	e5830000 	str	r0, [r3]
+     554:	e8bd8030 	pop	{r4, r5, pc}
+     558:	00000000 	.word	0x00000000
+     55c:	447a0000 	.word	0x447a0000
+	...
+
+00000570 <wait>:
+     570:	e92d4030 	push	{r4, r5, lr}
+     574:	e1a05000 	mov	r5, r0
+     578:	ebfffffe 	bl	0 <gettickcount>
+     57c:	e1a04000 	mov	r4, r0
+     580:	ebfffffe 	bl	0 <gettickcount>
+     584:	e0640000 	rsb	r0, r4, r0
+     588:	e1500005 	cmp	r0, r5
+     58c:	3afffffb 	bcc	580 <wait+0x10>
+     590:	e8bd8030 	pop	{r4, r5, pc}
+
+00000594 <doAbort>:
+     594:	e52de004 	push	{lr}		; (str lr, [sp, #-4]!)
+     598:	e59f0024 	ldr	r0, [pc, #36]	; 5c4 <doAbort+0x30>
+     59c:	ebfffffe 	bl	0 <printf>
+     5a0:	e3a00ffa 	mov	r0, #1000	; 0x3e8
+     5a4:	ebfffffe 	bl	570 <wait>
+     5a8:	e59f3018 	ldr	r3, [pc, #24]	; 5c8 <doAbort+0x34>
+     5ac:	e5933000 	ldr	r3, [r3]
+     5b0:	e5d33000 	ldrb	r3, [r3]
+     5b4:	e59f2010 	ldr	r2, [pc, #16]	; 5cc <doAbort+0x38>
+     5b8:	e20330ff 	and	r3, r3, #255	; 0xff
+     5bc:	e5c23000 	strb	r3, [r2]
+     5c0:	e49df004 	pop	{pc}		; (ldr pc, [sp], #4)
+     5c4:	00000030 	.word	0x00000030
+	...
+
+000005d0 <GetRandomizeByte>:
+     5d0:	e52de004 	push	{lr}		; (str lr, [sp, #-4]!)
+     5d4:	ebfffffe 	bl	0 <gettickcount>
+     5d8:	e20000ff 	and	r0, r0, #255	; 0xff
+     5dc:	e49df004 	pop	{pc}		; (ldr pc, [sp], #4)
+
+000005e0 <_Z7LedFuncv>:
+     5e0:	e92d4030 	push	{r4, r5, lr}
+     5e4:	e59f507c 	ldr	r5, [pc, #124]	; 668 <_Z7LedFuncv+0x88>
+     5e8:	e5953000 	ldr	r3, [r5]
+     5ec:	e3130001 	tst	r3, #1
+     5f0:	e59f4074 	ldr	r4, [pc, #116]	; 66c <_Z7LedFuncv+0x8c>
+     5f4:	0a00000a 	beq	624 <_Z7LedFuncv+0x44>
+     5f8:	e5940000 	ldr	r0, [r4]
+     5fc:	ebfffffe 	bl	0 <PIO_Clear>
+     600:	e59f2068 	ldr	r2, [pc, #104]	; 670 <_Z7LedFuncv+0x90>
+     604:	e5953000 	ldr	r3, [r5]
+     608:	e5922000 	ldr	r2, [r2]
+     60c:	e1530082 	cmp	r3, r2, lsl #1
+     610:	aa000008 	bge	638 <_Z7LedFuncv+0x58>
+     614:	e5940000 	ldr	r0, [r4]
+     618:	e280000c 	add	r0, r0, #12
+     61c:	ebfffffe 	bl	0 <PIO_Clear>
+     620:	ea000004 	b	638 <_Z7LedFuncv+0x58>
+     624:	e5940000 	ldr	r0, [r4]
+     628:	ebfffffe 	bl	0 <PIO_Set>
+     62c:	e5940000 	ldr	r0, [r4]
+     630:	e280000c 	add	r0, r0, #12
+     634:	ebfffffe 	bl	0 <PIO_Set>
+     638:	e59f3030 	ldr	r3, [pc, #48]	; 670 <_Z7LedFuncv+0x90>
+     63c:	e59f1024 	ldr	r1, [pc, #36]	; 668 <_Z7LedFuncv+0x88>
+     640:	e5933000 	ldr	r3, [r3]
+     644:	e5912000 	ldr	r2, [r1]
+     648:	e1a03083 	lsl	r3, r3, #1
+     64c:	e2833004 	add	r3, r3, #4
+     650:	e2822001 	add	r2, r2, #1
+     654:	e1520003 	cmp	r2, r3
+     658:	a3a03000 	movge	r3, #0
+     65c:	e5812000 	str	r2, [r1]
+     660:	a5813000 	strge	r3, [r1]
+     664:	e8bd8030 	pop	{r4, r5, pc}
+     668:	00000140 	.word	0x00000140
+	...
+
+00000674 <SendStreamMsg>:
+     674:	e59f3008 	ldr	r3, [pc, #8]	; 684 <SendStreamMsg+0x10>
+     678:	e1a01000 	mov	r1, r0
+     67c:	e5930000 	ldr	r0, [r3]
+     680:	eafffffe 	b	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+     684:	00000000 	.word	0x00000000
+
+00000688 <tickMainSys>:
+     688:	e92d4010 	push	{r4, lr}
+     68c:	e59f4050 	ldr	r4, [pc, #80]	; 6e4 <tickMainSys+0x5c>
+     690:	e3a03c03 	mov	r3, #768	; 0x300
+     694:	e1c430b0 	strh	r3, [r4]
+     698:	ebfffffe 	bl	0 <SysTick>
+     69c:	e59f3044 	ldr	r3, [pc, #68]	; 6e8 <tickMainSys+0x60>
+     6a0:	e5930000 	ldr	r0, [r3]
+     6a4:	e59f3040 	ldr	r3, [pc, #64]	; 6ec <tickMainSys+0x64>
+     6a8:	e1c430b0 	strh	r3, [r4]
+     6ac:	ebfffffe 	bl	0 <_ZN11TDataStream4tickEv>
+     6b0:	e59f3038 	ldr	r3, [pc, #56]	; 6f0 <tickMainSys+0x68>
+     6b4:	e5930000 	ldr	r0, [r3]
+     6b8:	e59f3034 	ldr	r3, [pc, #52]	; 6f4 <tickMainSys+0x6c>
+     6bc:	e1c430b0 	strh	r3, [r4]
+     6c0:	ebfffffe 	bl	0 <_ZN13TModbusMaster4tickEv>
+     6c4:	e59f302c 	ldr	r3, [pc, #44]	; 6f8 <tickMainSys+0x70>
+     6c8:	e5930000 	ldr	r0, [r3]
+     6cc:	e3a03fc1 	mov	r3, #772	; 0x304
+     6d0:	e1c430b0 	strh	r3, [r4]
+     6d4:	ebfffffe 	bl	0 <_ZN9TEthernet4tickEv>
+     6d8:	e59f301c 	ldr	r3, [pc, #28]	; 6fc <tickMainSys+0x74>
+     6dc:	e1c430b0 	strh	r3, [r4]
+     6e0:	e8bd8010 	pop	{r4, pc}
+	...
+     6ec:	00000301 	.word	0x00000301
+     6f0:	00000000 	.word	0x00000000
+     6f4:	00000303 	.word	0x00000303
+     6f8:	00000000 	.word	0x00000000
+     6fc:	00000305 	.word	0x00000305
+
+00000700 <_Z14SendSynch50Msgv>:
+     700:	e92d4010 	push	{r4, lr}
+     704:	e24dd010 	sub	sp, sp, #16
+     708:	e1a0000d 	mov	r0, sp
+     70c:	e3a01001 	mov	r1, #1
+     710:	e3a02015 	mov	r2, #21
+     714:	ebfffffe 	bl	0 <InitMsg>
+     718:	e59f3020 	ldr	r3, [pc, #32]	; 740 <_Z14SendSynch50Msgv+0x40>
+     71c:	e5d33000 	ldrb	r3, [r3]
+     720:	e1a0000d 	mov	r0, sp
+     724:	e5cd3008 	strb	r3, [sp, #8]
+     728:	e3a03001 	mov	r3, #1
+     72c:	e1a0400d 	mov	r4, sp
+     730:	e5cd3006 	strb	r3, [sp, #6]
+     734:	ebfffffe 	bl	674 <SendStreamMsg>
+     738:	e28dd010 	add	sp, sp, #16
+     73c:	e8bd8010 	pop	{r4, pc}
+     740:	00000000 	.word	0x00000000
+
+00000744 <_Z13ModbusAckFuncP10TWrRegItem>:
+     744:	e92d4010 	push	{r4, lr}
+     748:	e1a04000 	mov	r4, r0
+     74c:	e5943000 	ldr	r3, [r4]
+     750:	e3530000 	cmp	r3, #0
+     754:	e3a01001 	mov	r1, #1
+     758:	e3a0203b 	mov	r2, #59	; 0x3b
+     75c:	13a01001 	movne	r1, #1
+     760:	13a0203c 	movne	r2, #60	; 0x3c
+     764:	e59f0048 	ldr	r0, [pc, #72]	; 7b4 <_Z13ModbusAckFuncP10TWrRegItem+0x70>
+     768:	159f0044 	ldrne	r0, [pc, #68]	; 7b4 <_Z13ModbusAckFuncP10TWrRegItem+0x70>
+     76c:	ebfffffe 	bl	0 <InitMsg>
+     770:	e59f3040 	ldr	r3, [pc, #64]	; 7b8 <_Z13ModbusAckFuncP10TWrRegItem+0x74>
+     774:	e5930000 	ldr	r0, [r3]
+     778:	e59f303c 	ldr	r3, [pc, #60]	; 7bc <_Z13ModbusAckFuncP10TWrRegItem+0x78>
+     77c:	e59f2030 	ldr	r2, [pc, #48]	; 7b4 <_Z13ModbusAckFuncP10TWrRegItem+0x70>
+     780:	e1d330b0 	ldrh	r3, [r3]
+     784:	e1c230bc 	strh	r3, [r2, #12]
+     788:	e3a03001 	mov	r3, #1
+     78c:	e1d441bc 	ldrh	r4, [r4, #28]
+     790:	e5c23001 	strb	r3, [r2, #1]
+     794:	e2833007 	add	r3, r3, #7
+     798:	e1a01002 	mov	r1, r2
+     79c:	e1c240be 	strh	r4, [r2, #14]
+     7a0:	e5c23006 	strb	r3, [r2, #6]
+     7a4:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+     7a8:	e2700001 	rsbs	r0, r0, #1
+     7ac:	33a00000 	movcc	r0, #0
+     7b0:	e8bd8010 	pop	{r4, pc}
+	...
+
+000007c0 <_Z19SterFalownikAckFuncP10TWrRegItem>:
+     7c0:	e92d4030 	push	{r4, r5, lr}
+     7c4:	e59f4058 	ldr	r4, [pc, #88]	; 824 <_Z19SterFalownikAckFuncP10TWrRegItem+0x64>
+     7c8:	e1a05000 	mov	r5, r0
+     7cc:	e590101c 	ldr	r1, [r0, #28]
+     7d0:	e59f0050 	ldr	r0, [pc, #80]	; 828 <_Z19SterFalownikAckFuncP10TWrRegItem+0x68>
+     7d4:	ebfffffe 	bl	0 <printf>
+     7d8:	e1a00004 	mov	r0, r4
+     7dc:	e3a0204f 	mov	r2, #79	; 0x4f
+     7e0:	e3a01001 	mov	r1, #1
+     7e4:	ebfffffe 	bl	0 <InitMsg>
+     7e8:	e5d53010 	ldrb	r3, [r5, #16]
+     7ec:	e5c43008 	strb	r3, [r4, #8]
+     7f0:	e1d530b8 	ldrh	r3, [r5, #8]
+     7f4:	e5c43009 	strb	r3, [r4, #9]
+     7f8:	e59f302c 	ldr	r3, [pc, #44]	; 82c <_Z19SterFalownikAckFuncP10TWrRegItem+0x6c>
+     7fc:	e1d551bc 	ldrh	r5, [r5, #28]
+     800:	e5930000 	ldr	r0, [r3]
+     804:	e1a01004 	mov	r1, r4
+     808:	e3a03004 	mov	r3, #4
+     80c:	e1c450ba 	strh	r5, [r4, #10]
+     810:	e5c43006 	strb	r3, [r4, #6]
+     814:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+     818:	e2700001 	rsbs	r0, r0, #1
+     81c:	33a00000 	movcc	r0, #0
+     820:	e8bd8030 	pop	{r4, r5, pc}
+     824:	00000000 	.word	0x00000000
+     828:	00000038 	.word	0x00000038
+     82c:	00000000 	.word	0x00000000
+
+00000830 <_Z11CheckSysCfgv>:
+     830:	e92d4030 	push	{r4, r5, lr}
+     834:	e59fe064 	ldr	lr, [pc, #100]	; 8a0 <_Z11CheckSysCfgv+0x70>
+     838:	e5de3000 	ldrb	r3, [lr]
+     83c:	e59f4060 	ldr	r4, [pc, #96]	; 8a4 <_Z11CheckSysCfgv+0x74>
+     840:	e3a05001 	mov	r5, #1
+     844:	e1530005 	cmp	r3, r5
+     848:	e3a02c01 	mov	r2, #256	; 0x100
+     84c:	e1a00004 	mov	r0, r4
+     850:	e1a0100e 	mov	r1, lr
+     854:	1a000004 	bne	86c <_Z11CheckSysCfgv+0x3c>
+     858:	e59f3048 	ldr	r3, [pc, #72]	; 8a8 <_Z11CheckSysCfgv+0x78>
+     85c:	e5d3c011 	ldrb	ip, [r3, #17]
+     860:	e5de3001 	ldrb	r3, [lr, #1]
+     864:	e153000c 	cmp	r3, ip
+     868:	08bd8030 	popeq	{r4, r5, pc}
+     86c:	ebfffffe 	bl	0 <memcpy>
+     870:	e59f3030 	ldr	r3, [pc, #48]	; 8a8 <_Z11CheckSysCfgv+0x78>
+     874:	e5d33011 	ldrb	r3, [r3, #17]
+     878:	e2840010 	add	r0, r4, #16
+     87c:	e59f1028 	ldr	r1, [pc, #40]	; 8ac <_Z11CheckSysCfgv+0x7c>
+     880:	e5c43001 	strb	r3, [r4, #1]
+     884:	e5c45000 	strb	r5, [r4]
+     888:	ebfffffe 	bl	0 <strcpy>
+     88c:	e1a00004 	mov	r0, r4
+     890:	e5c45002 	strb	r5, [r4, #2]
+     894:	e5c45003 	strb	r5, [r4, #3]
+     898:	e8bd4030 	pop	{r4, r5, lr}
+     89c:	eafffffe 	b	0 <WriteSysCfgData>
+     8a0:	00000000 	.word	0x00000000
+     8a4:	00000148 	.word	0x00000148
+     8a8:	00000000 	.word	0x00000000
+     8ac:	0000004c 	.word	0x0000004c
+
+000008b0 <_ZN7TermUdp13onDataRecivedEjtPKht>:
+     8b0:	e92d4030 	push	{r4, r5, lr}
+     8b4:	e1a04802 	lsl	r4, r2, #16
+     8b8:	e24dd020 	sub	sp, sp, #32
+     8bc:	e1a04824 	lsr	r4, r4, #16
+     8c0:	e1c043b8 	strh	r4, [r0, #56]	; 0x38
+     8c4:	e5801034 	str	r1, [r0, #52]	; 0x34
+     8c8:	e28d0002 	add	r0, sp, #2
+     8cc:	e1a05003 	mov	r5, r3
+     8d0:	ebfffffe 	bl	0 <IpToStr>
+     8d4:	e1a01005 	mov	r1, r5
+     8d8:	e1a02000 	mov	r2, r0
+     8dc:	e1a03004 	mov	r3, r4
+     8e0:	e59f0008 	ldr	r0, [pc, #8]	; 8f0 <_ZN7TermUdp13onDataRecivedEjtPKht+0x40>
+     8e4:	ebfffffe 	bl	0 <printf>
+     8e8:	e28dd020 	add	sp, sp, #32
+     8ec:	e8bd8030 	pop	{r4, r5, pc}
+     8f0:	00000054 	.word	0x00000054
+
+000008f4 <_ZN7TermUdpC1Ev>:
+     8f4:	e3a01c01 	mov	r1, #256	; 0x100
+     8f8:	e92d4070 	push	{r4, r5, r6, lr}
+     8fc:	e1a02001 	mov	r2, r1
+     900:	e1a04000 	mov	r4, r0
+     904:	ebfffffe 	bl	0 <_ZN9UdpSocketC2Eii>
+     908:	e59f3034 	ldr	r3, [pc, #52]	; 944 <_ZN7TermUdpC1Ev+0x50>
+     90c:	e244600c 	sub	r6, r4, #12
+     910:	e3a05000 	mov	r5, #0
+     914:	e5843000 	str	r3, [r4]
+     918:	e59f1028 	ldr	r1, [pc, #40]	; 948 <_ZN7TermUdpC1Ev+0x54>
+     91c:	e3a0200b 	mov	r2, #11
+     920:	e1a00006 	mov	r0, r6
+     924:	ebfffffe 	bl	0 <strncpy>
+     928:	e5c6500b 	strb	r5, [r6, #11]
+     92c:	e1a00004 	mov	r0, r4
+     930:	e59f1014 	ldr	r1, [pc, #20]	; 94c <_ZN7TermUdpC1Ev+0x58>
+     934:	ebfffffe 	bl	0 <_ZN9UdpSocket4openEt>
+     938:	e5845034 	str	r5, [r4, #52]	; 0x34
+     93c:	e1c453b8 	strh	r5, [r4, #56]	; 0x38
+     940:	e8bd8070 	pop	{r4, r5, r6, pc}
+     944:	00000008 	.word	0x00000008
+     948:	00000068 	.word	0x00000068
+     94c:	00001f69 	.word	0x00001f69
+
+00000950 <_ZN7TermUdpC2Ev>:
+     950:	e3a01c01 	mov	r1, #256	; 0x100
+     954:	e92d4070 	push	{r4, r5, r6, lr}
+     958:	e1a02001 	mov	r2, r1
+     95c:	e1a04000 	mov	r4, r0
+     960:	ebfffffe 	bl	0 <_ZN9UdpSocketC2Eii>
+     964:	e59f3034 	ldr	r3, [pc, #52]	; 9a0 <_ZN7TermUdpC2Ev+0x50>
+     968:	e244600c 	sub	r6, r4, #12
+     96c:	e3a05000 	mov	r5, #0
+     970:	e5843000 	str	r3, [r4]
+     974:	e59f1028 	ldr	r1, [pc, #40]	; 9a4 <_ZN7TermUdpC2Ev+0x54>
+     978:	e3a0200b 	mov	r2, #11
+     97c:	e1a00006 	mov	r0, r6
+     980:	ebfffffe 	bl	0 <strncpy>
+     984:	e5c6500b 	strb	r5, [r6, #11]
+     988:	e1a00004 	mov	r0, r4
+     98c:	e59f1014 	ldr	r1, [pc, #20]	; 9a8 <_ZN7TermUdpC2Ev+0x58>
+     990:	ebfffffe 	bl	0 <_ZN9UdpSocket4openEt>
+     994:	e5845034 	str	r5, [r4, #52]	; 0x34
+     998:	e1c453b8 	strh	r5, [r4, #56]	; 0x38
+     99c:	e8bd8070 	pop	{r4, r5, r6, pc}
+     9a0:	00000008 	.word	0x00000008
+     9a4:	00000068 	.word	0x00000068
+     9a8:	00001f69 	.word	0x00001f69
+
+000009ac <_Z6shHeapv>:
+     9ac:	e92d4070 	push	{r4, r5, r6, lr}
+     9b0:	e24dd004 	sub	sp, sp, #4
+     9b4:	ebfffffe 	bl	0 <SysGetHeapInfo>
+     9b8:	e5905000 	ldr	r5, [r0]
+     9bc:	e1a04000 	mov	r4, r0
+     9c0:	e3a06000 	mov	r6, #0
+     9c4:	ea000008 	b	9ec <_Z6shHeapv+0x40>
+     9c8:	e595c000 	ldr	ip, [r5]
+     9cc:	e06c5005 	rsb	r5, ip, r5
+     9d0:	e2852004 	add	r2, r5, #4
+     9d4:	e24cc010 	sub	ip, ip, #16
+     9d8:	e2853010 	add	r3, r5, #16
+     9dc:	e58dc000 	str	ip, [sp]
+     9e0:	ebfffffe 	bl	0 <printf>
+     9e4:	e3a00014 	mov	r0, #20
+     9e8:	ebfffffe 	bl	570 <wait>
+     9ec:	e5943008 	ldr	r3, [r4, #8]
+     9f0:	e1560003 	cmp	r6, r3
+     9f4:	e1a01006 	mov	r1, r6
+     9f8:	e59f004c 	ldr	r0, [pc, #76]	; a4c <_Z6shHeapv+0xa0>
+     9fc:	e2866001 	add	r6, r6, #1
+     a00:	bafffff0 	blt	9c8 <_Z6shHeapv+0x1c>
+     a04:	e1a01004 	mov	r1, r4
+     a08:	e5942000 	ldr	r2, [r4]
+     a0c:	e59f003c 	ldr	r0, [pc, #60]	; a50 <_Z6shHeapv+0xa4>
+     a10:	ebfffffe 	bl	0 <printf>
+     a14:	e594300c 	ldr	r3, [r4, #12]
+     a18:	e5941000 	ldr	r1, [r4]
+     a1c:	e0631001 	rsb	r1, r3, r1
+     a20:	e1a02001 	mov	r2, r1
+     a24:	e59f0028 	ldr	r0, [pc, #40]	; a54 <_Z6shHeapv+0xa8>
+     a28:	ebfffffe 	bl	0 <printf>
+     a2c:	e5943004 	ldr	r3, [r4, #4]
+     a30:	e594100c 	ldr	r1, [r4, #12]
+     a34:	e59f001c 	ldr	r0, [pc, #28]	; a58 <_Z6shHeapv+0xac>
+     a38:	e0631001 	rsb	r1, r3, r1
+     a3c:	e1a02001 	mov	r2, r1
+     a40:	e28dd004 	add	sp, sp, #4
+     a44:	e8bd4070 	pop	{r4, r5, r6, lr}
+     a48:	eafffffe 	b	0 <printf>
+     a4c:	00000070 	.word	0x00000070
+     a50:	0000008c 	.word	0x0000008c
+     a54:	000000ac 	.word	0x000000ac
+     a58:	000000c0 	.word	0x000000c0
+
+00000a5c <_Z10ReadInputsv>:
+     a5c:	e92d4030 	push	{r4, r5, lr}
+     a60:	e59f20a0 	ldr	r2, [pc, #160]	; b08 <_Z10ReadInputsv+0xac>
+     a64:	e5d23011 	ldrb	r3, [r2, #17]
+     a68:	e3530006 	cmp	r3, #6
+     a6c:	1a00001f 	bne	af0 <_Z10ReadInputsv+0x94>
+     a70:	ebfffffe 	bl	0 <gettickcount>
+     a74:	e59f5090 	ldr	r5, [pc, #144]	; b0c <_Z10ReadInputsv+0xb0>
+     a78:	e5953000 	ldr	r3, [r5]
+     a7c:	e0630000 	rsb	r0, r3, r0
+     a80:	e3500f7d 	cmp	r0, #500	; 0x1f4
+     a84:	9a00000d 	bls	ac0 <_Z10ReadInputsv+0x64>
+     a88:	e59f3080 	ldr	r3, [pc, #128]	; b10 <_Z10ReadInputsv+0xb4>
+     a8c:	e59f4080 	ldr	r4, [pc, #128]	; b14 <_Z10ReadInputsv+0xb8>
+     a90:	e5930000 	ldr	r0, [r3]
+     a94:	e3a03000 	mov	r3, #0
+     a98:	e1a01004 	mov	r1, r4
+     a9c:	e5c43000 	strb	r3, [r4]
+     aa0:	ebfffffe 	bl	0 <_ZN8TPcf857410ReadInputsEPh>
+     aa4:	e3500000 	cmp	r0, #0
+     aa8:	1a000004 	bne	ac0 <_Z10ReadInputsv+0x64>
+     aac:	ebfffffe 	bl	0 <gettickcount>
+     ab0:	e5d43000 	ldrb	r3, [r4]
+     ab4:	e1e03003 	mvn	r3, r3
+     ab8:	e5850000 	str	r0, [r5]
+     abc:	e5c43000 	strb	r3, [r4]
+     ac0:	e59f304c 	ldr	r3, [pc, #76]	; b14 <_Z10ReadInputsv+0xb8>
+     ac4:	e59f404c 	ldr	r4, [pc, #76]	; b18 <_Z10ReadInputsv+0xbc>
+     ac8:	e5d33000 	ldrb	r3, [r3]
+     acc:	e59f0048 	ldr	r0, [pc, #72]	; b1c <_Z10ReadInputsv+0xc0>
+     ad0:	e1c430b0 	strh	r3, [r4]
+     ad4:	ebfffffe 	bl	0 <PIO_Get>
+     ad8:	e3500000 	cmp	r0, #0
+     adc:	01d430b0 	ldrheq	r3, [r4]
+     ae0:	03833c01 	orreq	r3, r3, #256	; 0x100
+     ae4:	01c430b0 	strheq	r3, [r4]
+     ae8:	e1d400b0 	ldrh	r0, [r4]
+     aec:	e8bd8030 	pop	{r4, r5, pc}
+     af0:	e5d23011 	ldrb	r3, [r2, #17]
+     af4:	e3530009 	cmp	r3, #9
+     af8:	03a00000 	moveq	r0, #0
+     afc:	08bd8030 	popeq	{r4, r5, pc}
+     b00:	ebfffffe 	bl	0 <ReadInputsHDW2_5>
+     b04:	e8bd8030 	pop	{r4, r5, pc}
+     b08:	00000000 	.word	0x00000000
+     b0c:	00000248 	.word	0x00000248
+     b10:	00000000 	.word	0x00000000
+     b14:	0000024c 	.word	0x0000024c
+     b18:	0000024e 	.word	0x0000024e
+     b1c:	00000000 	.word	0x00000000
+
+00000b20 <_Z10CheckLocalv>:
+     b20:	e92d4030 	push	{r4, r5, lr}
+     b24:	e24dd010 	sub	sp, sp, #16
+     b28:	ebfffffe 	bl	a5c <_Z10ReadInputsv>
+     b2c:	e59fc048 	ldr	ip, [pc, #72]	; b7c <_Z10CheckLocalv+0x5c>
+     b30:	e1dc30b0 	ldrh	r3, [ip]
+     b34:	e1a04000 	mov	r4, r0
+     b38:	e1530004 	cmp	r3, r4
+     b3c:	e1a0500d 	mov	r5, sp
+     b40:	e3a01001 	mov	r1, #1
+     b44:	e1a0000d 	mov	r0, sp
+     b48:	e3a02048 	mov	r2, #72	; 0x48
+     b4c:	0a000008 	beq	b74 <_Z10CheckLocalv+0x54>
+     b50:	e1cc40b0 	strh	r4, [ip]
+     b54:	ebfffffe 	bl	0 <InitMsg>
+     b58:	e59f3020 	ldr	r3, [pc, #32]	; b80 <_Z10CheckLocalv+0x60>
+     b5c:	e1a0100d 	mov	r1, sp
+     b60:	e5930000 	ldr	r0, [r3]
+     b64:	e3a03002 	mov	r3, #2
+     b68:	e1cd40b8 	strh	r4, [sp, #8]
+     b6c:	e5cd3006 	strb	r3, [sp, #6]
+     b70:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+     b74:	e28dd010 	add	sp, sp, #16
+     b78:	e8bd8030 	pop	{r4, r5, pc}
+     b7c:	00000144 	.word	0x00000144
+     b80:	00000000 	.word	0x00000000
+
+00000b84 <_Z11getMicroSekv>:
+     b84:	e92d4070 	push	{r4, r5, r6, lr}
+     b88:	ebfffffe 	bl	0 <gettickcount>
+     b8c:	e1a06000 	mov	r6, r0
+     b90:	ebfffffe 	bl	0 <PIT_GetPIIR>
+     b94:	e1a04000 	mov	r4, r0
+     b98:	ebfffffe 	bl	0 <gettickcount>
+     b9c:	e1560000 	cmp	r6, r0
+     ba0:	1afffff8 	bne	b88 <_Z11getMicroSekv+0x4>
+     ba4:	ebfffffe 	bl	0 <PIT_GetMode>
+     ba8:	e3c434ff 	bic	r3, r4, #-16777216	; 0xff000000
+     bac:	e3c3360f 	bic	r3, r3, #15728640	; 0xf00000
+     bb0:	e3a04ffa 	mov	r4, #1000	; 0x3e8
+     bb4:	e3c014ff 	bic	r1, r0, #-16777216	; 0xff000000
+     bb8:	e3c1160f 	bic	r1, r1, #15728640	; 0xf00000
+     bbc:	e0000493 	mul	r0, r3, r4
+     bc0:	ebfffffe 	bl	0 <__udivsi3>
+     bc4:	e1a01004 	mov	r1, r4
+     bc8:	e1a05000 	mov	r5, r0
+     bcc:	e1a00006 	mov	r0, r6
+     bd0:	ebfffffe 	bl	0 <__umodsi3>
+     bd4:	e0205094 	mla	r0, r4, r0, r5
+     bd8:	e8bd8070 	pop	{r4, r5, r6, pc}
+
+00000bdc <_Z9ReadLampsv>:
+     bdc:	e92d4030 	push	{r4, r5, lr}
+     be0:	ebfffffe 	bl	0 <GetLampsPin>
+     be4:	e2504000 	subs	r4, r0, #0
+     be8:	e1a05004 	mov	r5, r4
+     bec:	0a000007 	beq	c10 <_Z9ReadLampsv+0x34>
+     bf0:	ebfffffe 	bl	0 <PIO_Get>
+     bf4:	e2505000 	subs	r5, r0, #0
+     bf8:	13a05001 	movne	r5, #1
+     bfc:	e284000c 	add	r0, r4, #12
+     c00:	ebfffffe 	bl	0 <PIO_Get>
+     c04:	e3500000 	cmp	r0, #0
+     c08:	13853002 	orrne	r3, r5, #2
+     c0c:	120350ff 	andne	r5, r3, #255	; 0xff
+     c10:	e1a00005 	mov	r0, r5
+     c14:	e8bd8030 	pop	{r4, r5, pc}
+
+00000c18 <_Z8SetLampsh>:
+     c18:	e92d4030 	push	{r4, r5, lr}
+     c1c:	e1a05000 	mov	r5, r0
+     c20:	ebfffffe 	bl	0 <GetLampsPin>
+     c24:	e2504000 	subs	r4, r0, #0
+     c28:	e2051001 	and	r1, r5, #1
+     c2c:	08bd8030 	popeq	{r4, r5, pc}
+     c30:	ebfffffe 	bl	0 <PIO_Out>
+     c34:	e284000c 	add	r0, r4, #12
+     c38:	e2051002 	and	r1, r5, #2
+     c3c:	e8bd4030 	pop	{r4, r5, lr}
+     c40:	eafffffe 	b	0 <PIO_Out>
+
+00000c44 <_Z12SetOutputsHdh>:
+     c44:	e92d4070 	push	{r4, r5, r6, lr}
+     c48:	e59f3058 	ldr	r3, [pc, #88]	; ca8 <_Z12SetOutputsHdh+0x64>
+     c4c:	e24dd008 	sub	sp, sp, #8
+     c50:	e20060ff 	and	r6, r0, #255	; 0xff
+     c54:	e28d1004 	add	r1, sp, #4
+     c58:	e1a0000d 	mov	r0, sp
+     c5c:	e5c36000 	strb	r6, [r3]
+     c60:	ebfffffe 	bl	0 <GetPLSInfo>
+     c64:	e3a05001 	mov	r5, #1
+     c68:	e3a04000 	mov	r4, #0
+     c6c:	ea000006 	b	c8c <_Z12SetOutputsHdh+0x48>
+     c70:	e59d0000 	ldr	r0, [sp]
+     c74:	ebfffffe 	bl	0 <PIO_Out>
+     c78:	e59d3000 	ldr	r3, [sp]
+     c7c:	e283300c 	add	r3, r3, #12
+     c80:	e58d3000 	str	r3, [sp]
+     c84:	e1a03085 	lsl	r3, r5, #1
+     c88:	e20350ff 	and	r5, r3, #255	; 0xff
+     c8c:	e59d3004 	ldr	r3, [sp, #4]
+     c90:	e1540003 	cmp	r4, r3
+     c94:	e0061005 	and	r1, r6, r5
+     c98:	e2844001 	add	r4, r4, #1
+     c9c:	bafffff3 	blt	c70 <_Z12SetOutputsHdh+0x2c>
+     ca0:	e28dd008 	add	sp, sp, #8
+     ca4:	e8bd8070 	pop	{r4, r5, r6, pc}
+     ca8:	00000000 	.word	0x00000000
+
+00000cac <_Z10SetOutputsh>:
+     cac:	e20000ff 	and	r0, r0, #255	; 0xff
+     cb0:	eafffffe 	b	c44 <_Z12SetOutputsHdh>
+
+00000cb4 <AwariaOff>:
+     cb4:	e92d4070 	push	{r4, r5, r6, lr}
+     cb8:	e20060ff 	and	r6, r0, #255	; 0xff
+     cbc:	e3560005 	cmp	r6, #5
+     cc0:	e24dd010 	sub	sp, sp, #16
+     cc4:	e3a00000 	mov	r0, #0
+     cc8:	1a000004 	bne	ce0 <AwariaOff+0x2c>
+     ccc:	e59f3060 	ldr	r3, [pc, #96]	; d34 <AwariaOff+0x80>
+     cd0:	e5d33029 	ldrb	r3, [r3, #41]	; 0x29
+     cd4:	e353004c 	cmp	r3, #76	; 0x4c
+     cd8:	e1a05000 	mov	r5, r0
+     cdc:	1a000001 	bne	ce8 <AwariaOff+0x34>
+     ce0:	ebfffffe 	bl	cac <_Z10SetOutputsh>
+     ce4:	e3a05001 	mov	r5, #1
+     ce8:	e1a02005 	mov	r2, r5
+     cec:	e59f1044 	ldr	r1, [pc, #68]	; d38 <AwariaOff+0x84>
+     cf0:	e59f0044 	ldr	r0, [pc, #68]	; d3c <AwariaOff+0x88>
+     cf4:	ebfffffe 	bl	0 <printf>
+     cf8:	e1a0000d 	mov	r0, sp
+     cfc:	e3a01001 	mov	r1, #1
+     d00:	e3a02030 	mov	r2, #48	; 0x30
+     d04:	ebfffffe 	bl	0 <InitMsg>
+     d08:	e59f3030 	ldr	r3, [pc, #48]	; d40 <AwariaOff+0x8c>
+     d0c:	e1a0100d 	mov	r1, sp
+     d10:	e5930000 	ldr	r0, [r3]
+     d14:	e3a03002 	mov	r3, #2
+     d18:	e1a0400d 	mov	r4, sp
+     d1c:	e5cd6008 	strb	r6, [sp, #8]
+     d20:	e5cd5009 	strb	r5, [sp, #9]
+     d24:	e5cd3006 	strb	r3, [sp, #6]
+     d28:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+     d2c:	e28dd010 	add	sp, sp, #16
+     d30:	e8bd8070 	pop	{r4, r5, r6, pc}
+     d34:	00000000 	.word	0x00000000
+     d38:	0000000c 	.word	0x0000000c
+     d3c:	000000d4 	.word	0x000000d4
+     d40:	00000000 	.word	0x00000000
+
+00000d44 <_Z14PilotKeyByHostP15TPilotKeyRecord>:
+     d44:	e5d03001 	ldrb	r3, [r0, #1]
+     d48:	e5d02002 	ldrb	r2, [r0, #2]
+     d4c:	e1833402 	orr	r3, r3, r2, lsl #8
+     d50:	e3530004 	cmp	r3, #4
+     d54:	e1a01000 	mov	r1, r0
+     d58:	112fff1e 	bxne	lr
+     d5c:	e5d13003 	ldrb	r3, [r1, #3]
+     d60:	e353000c 	cmp	r3, #12
+     d64:	e3a00001 	mov	r0, #1
+     d68:	112fff1e 	bxne	lr
+     d6c:	eafffffe 	b	cb4 <AwariaOff>
+
+00000d70 <_Z16tickOnOffOutputsv>:
+     d70:	e92d4030 	push	{r4, r5, lr}
+     d74:	e59f4150 	ldr	r4, [pc, #336]	; ecc <_Z16tickOnOffOutputsv+0x15c>
+     d78:	e5943000 	ldr	r3, [r4]
+     d7c:	e3530000 	cmp	r3, #0
+     d80:	0a00000c 	beq	db8 <_Z16tickOnOffOutputsv+0x48>
+     d84:	ebfffffe 	bl	0 <gettickcount>
+     d88:	e5943000 	ldr	r3, [r4]
+     d8c:	e0630000 	rsb	r0, r3, r0
+     d90:	e3500032 	cmp	r0, #50	; 0x32
+     d94:	9a000007 	bls	db8 <_Z16tickOnOffOutputsv+0x48>
+     d98:	e59f3130 	ldr	r3, [pc, #304]	; ed0 <_Z16tickOnOffOutputsv+0x160>
+     d9c:	e5d30000 	ldrb	r0, [r3]
+     da0:	e3a03000 	mov	r3, #0
+     da4:	e5843000 	str	r3, [r4]
+     da8:	ebfffffe 	bl	cac <_Z10SetOutputsh>
+     dac:	ebfffffe 	bl	0 <gettickcount>
+     db0:	e59f311c 	ldr	r3, [pc, #284]	; ed4 <_Z16tickOnOffOutputsv+0x164>
+     db4:	e5830000 	str	r0, [r3]
+     db8:	e59f5118 	ldr	r5, [pc, #280]	; ed8 <_Z16tickOnOffOutputsv+0x168>
+     dbc:	e5953004 	ldr	r3, [r5, #4]
+     dc0:	e3530000 	cmp	r3, #0
+     dc4:	0a000016 	beq	e24 <_Z16tickOnOffOutputsv+0xb4>
+     dc8:	ebfffffe 	bl	0 <gettickcount>
+     dcc:	e5953004 	ldr	r3, [r5, #4]
+     dd0:	e5952008 	ldr	r2, [r5, #8]
+     dd4:	e0630000 	rsb	r0, r3, r0
+     dd8:	e1500002 	cmp	r0, r2
+     ddc:	9a000010 	bls	e24 <_Z16tickOnOffOutputsv+0xb4>
+     de0:	e59f40e8 	ldr	r4, [pc, #232]	; ed0 <_Z16tickOnOffOutputsv+0x160>
+     de4:	e3a03000 	mov	r3, #0
+     de8:	e5d5200d 	ldrb	r2, [r5, #13]
+     dec:	e5d5100c 	ldrb	r1, [r5, #12]
+     df0:	e5853004 	str	r3, [r5, #4]
+     df4:	e5d40000 	ldrb	r0, [r4]
+     df8:	ebfffffe 	bl	88 <_Z6setBithhh>
+     dfc:	e5c40000 	strb	r0, [r4]
+     e00:	ebfffffe 	bl	cac <_Z10SetOutputsh>
+     e04:	ebfffffe 	bl	0 <gettickcount>
+     e08:	e59f30c4 	ldr	r3, [pc, #196]	; ed4 <_Z16tickOnOffOutputsv+0x164>
+     e0c:	e5830000 	str	r0, [r3]
+     e10:	ebfffffe 	bl	0 <gettickcount>
+     e14:	e5d42000 	ldrb	r2, [r4]
+     e18:	e1a01000 	mov	r1, r0
+     e1c:	e59f00b8 	ldr	r0, [pc, #184]	; edc <_Z16tickOnOffOutputsv+0x16c>
+     e20:	ebfffffe 	bl	0 <printf>
+     e24:	e59f50b4 	ldr	r5, [pc, #180]	; ee0 <_Z16tickOnOffOutputsv+0x170>
+     e28:	e5953004 	ldr	r3, [r5, #4]
+     e2c:	e3530000 	cmp	r3, #0
+     e30:	0a000016 	beq	e90 <_Z16tickOnOffOutputsv+0x120>
+     e34:	ebfffffe 	bl	0 <gettickcount>
+     e38:	e5953004 	ldr	r3, [r5, #4]
+     e3c:	e5952008 	ldr	r2, [r5, #8]
+     e40:	e0630000 	rsb	r0, r3, r0
+     e44:	e1500002 	cmp	r0, r2
+     e48:	9a000010 	bls	e90 <_Z16tickOnOffOutputsv+0x120>
+     e4c:	e59f407c 	ldr	r4, [pc, #124]	; ed0 <_Z16tickOnOffOutputsv+0x160>
+     e50:	e3a03000 	mov	r3, #0
+     e54:	e5d5200d 	ldrb	r2, [r5, #13]
+     e58:	e5d5100c 	ldrb	r1, [r5, #12]
+     e5c:	e5853004 	str	r3, [r5, #4]
+     e60:	e5d40000 	ldrb	r0, [r4]
+     e64:	ebfffffe 	bl	88 <_Z6setBithhh>
+     e68:	e5c40000 	strb	r0, [r4]
+     e6c:	ebfffffe 	bl	cac <_Z10SetOutputsh>
+     e70:	ebfffffe 	bl	0 <gettickcount>
+     e74:	e59f3058 	ldr	r3, [pc, #88]	; ed4 <_Z16tickOnOffOutputsv+0x164>
+     e78:	e5830000 	str	r0, [r3]
+     e7c:	ebfffffe 	bl	0 <gettickcount>
+     e80:	e5d42000 	ldrb	r2, [r4]
+     e84:	e1a01000 	mov	r1, r0
+     e88:	e59f0054 	ldr	r0, [pc, #84]	; ee4 <_Z16tickOnOffOutputsv+0x174>
+     e8c:	ebfffffe 	bl	0 <printf>
+     e90:	e59f403c 	ldr	r4, [pc, #60]	; ed4 <_Z16tickOnOffOutputsv+0x164>
+     e94:	e5943000 	ldr	r3, [r4]
+     e98:	e3530000 	cmp	r3, #0
+     e9c:	08bd8030 	popeq	{r4, r5, pc}
+     ea0:	ebfffffe 	bl	0 <gettickcount>
+     ea4:	e5943000 	ldr	r3, [r4]
+     ea8:	e0630000 	rsb	r0, r3, r0
+     eac:	e3500064 	cmp	r0, #100	; 0x64
+     eb0:	98bd8030 	popls	{r4, r5, pc}
+     eb4:	e59f302c 	ldr	r3, [pc, #44]	; ee8 <_Z16tickOnOffOutputsv+0x178>
+     eb8:	e5930000 	ldr	r0, [r3]
+     ebc:	ebfffffe 	bl	0 <_ZN7TRfm12b14DoAfterEnginesEv>
+     ec0:	e3a03000 	mov	r3, #0
+     ec4:	e5843000 	str	r3, [r4]
+     ec8:	e8bd8030 	pop	{r4, r5, pc}
+	...
+     edc:	000000e4 	.word	0x000000e4
+     ee0:	00000000 	.word	0x00000000
+     ee4:	000000fc 	.word	0x000000fc
+     ee8:	00000000 	.word	0x00000000
+
+00000eec <_Z8ReadOutsv>:
+     eec:	e92d4070 	push	{r4, r5, r6, lr}
+     ef0:	e24dd008 	sub	sp, sp, #8
+     ef4:	e1a0000d 	mov	r0, sp
+     ef8:	e28d1004 	add	r1, sp, #4
+     efc:	ebfffffe 	bl	0 <GetPLSInfo>
+     f00:	e3a04000 	mov	r4, #0
+     f04:	e3a05001 	mov	r5, #1
+     f08:	e1a06004 	mov	r6, r4
+     f0c:	ea000008 	b	f34 <_Z8ReadOutsv+0x48>
+     f10:	e59d0000 	ldr	r0, [sp]
+     f14:	ebfffffe 	bl	0 <PIO_Get>
+     f18:	e59d3000 	ldr	r3, [sp]
+     f1c:	e283300c 	add	r3, r3, #12
+     f20:	e1a02085 	lsl	r2, r5, #1
+     f24:	e3500000 	cmp	r0, #0
+     f28:	e58d3000 	str	r3, [sp]
+     f2c:	11844005 	orrne	r4, r4, r5
+     f30:	e20250ff 	and	r5, r2, #255	; 0xff
+     f34:	e59d3004 	ldr	r3, [sp, #4]
+     f38:	e1560003 	cmp	r6, r3
+     f3c:	e2866001 	add	r6, r6, #1
+     f40:	bafffff2 	blt	f10 <_Z8ReadOutsv+0x24>
+     f44:	e1a00004 	mov	r0, r4
+     f48:	e28dd008 	add	sp, sp, #8
+     f4c:	e8bd8070 	pop	{r4, r5, r6, pc}
+
+00000f50 <_Z9IsRolkiOnv>:
+     f50:	e52de004 	push	{lr}		; (str lr, [sp, #-4]!)
+     f54:	e59f3034 	ldr	r3, [pc, #52]	; f90 <_Z9IsRolkiOnv+0x40>
+     f58:	e5d33010 	ldrb	r3, [r3, #16]
+     f5c:	e3530000 	cmp	r3, #0
+     f60:	e59f202c 	ldr	r2, [pc, #44]	; f94 <_Z9IsRolkiOnv+0x44>
+     f64:	1a000004 	bne	f7c <_Z9IsRolkiOnv+0x2c>
+     f68:	e5d23001 	ldrb	r3, [r2, #1]
+     f6c:	e3530000 	cmp	r3, #0
+     f70:	e3a00001 	mov	r0, #1
+     f74:	05d20002 	ldrbeq	r0, [r2, #2]
+     f78:	e49df004 	pop	{pc}		; (ldr pc, [sp], #4)
+     f7c:	ebfffffe 	bl	eec <_Z8ReadOutsv>
+     f80:	e310003c 	tst	r0, #60	; 0x3c
+     f84:	03a00000 	moveq	r0, #0
+     f88:	13a00001 	movne	r0, #1
+     f8c:	e49df004 	pop	{pc}		; (ldr pc, [sp], #4)
+	...
+
+00000f98 <_Z18ReadMessagesInHostP10TCanUsrMsg>:
+     f98:	e92d4010 	push	{r4, lr}
+     f9c:	e5d03004 	ldrb	r3, [r0, #4]
+     fa0:	e3530040 	cmp	r3, #64	; 0x40
+     fa4:	e59f20c0 	ldr	r2, [pc, #192]	; 106c <_Z18ReadMessagesInHostP10TCanUsrMsg+0xd4>
+     fa8:	e1a04000 	mov	r4, r0
+     fac:	1a00000d 	bne	fe8 <_Z18ReadMessagesInHostP10TCanUsrMsg+0x50>
+     fb0:	e5923000 	ldr	r3, [r2]
+     fb4:	e2833001 	add	r3, r3, #1
+     fb8:	e5823000 	str	r3, [r2]
+     fbc:	ebfffffe 	bl	0 <gettickcount>
+     fc0:	e59f30a8 	ldr	r3, [pc, #168]	; 1070 <_Z18ReadMessagesInHostP10TCanUsrMsg+0xd8>
+     fc4:	e5830000 	str	r0, [r3]
+     fc8:	e5d43008 	ldrb	r3, [r4, #8]
+     fcc:	e59f20a0 	ldr	r2, [pc, #160]	; 1074 <_Z18ReadMessagesInHostP10TCanUsrMsg+0xdc>
+     fd0:	e2533000 	subs	r3, r3, #0
+     fd4:	13a03001 	movne	r3, #1
+     fd8:	e5c23000 	strb	r3, [r2]
+     fdc:	e59f3094 	ldr	r3, [pc, #148]	; 1078 <_Z18ReadMessagesInHostP10TCanUsrMsg+0xe0>
+     fe0:	e3a02001 	mov	r2, #1
+     fe4:	e5c32000 	strb	r2, [r3]
+     fe8:	e5d43004 	ldrb	r3, [r4, #4]
+     fec:	e353003f 	cmp	r3, #63	; 0x3f
+     ff0:	e59f2084 	ldr	r2, [pc, #132]	; 107c <_Z18ReadMessagesInHostP10TCanUsrMsg+0xe4>
+     ff4:	1a00000d 	bne	1030 <_Z18ReadMessagesInHostP10TCanUsrMsg+0x98>
+     ff8:	e5923000 	ldr	r3, [r2]
+     ffc:	e2833001 	add	r3, r3, #1
+    1000:	e5823000 	str	r3, [r2]
+    1004:	ebfffffe 	bl	0 <gettickcount>
+    1008:	e59f3060 	ldr	r3, [pc, #96]	; 1070 <_Z18ReadMessagesInHostP10TCanUsrMsg+0xd8>
+    100c:	e5830004 	str	r0, [r3, #4]
+    1010:	e5d43008 	ldrb	r3, [r4, #8]
+    1014:	e59f2058 	ldr	r2, [pc, #88]	; 1074 <_Z18ReadMessagesInHostP10TCanUsrMsg+0xdc>
+    1018:	e2533000 	subs	r3, r3, #0
+    101c:	13a03001 	movne	r3, #1
+    1020:	e5c23001 	strb	r3, [r2, #1]
+    1024:	e59f304c 	ldr	r3, [pc, #76]	; 1078 <_Z18ReadMessagesInHostP10TCanUsrMsg+0xe0>
+    1028:	e3a02001 	mov	r2, #1
+    102c:	e5c32001 	strb	r2, [r3, #1]
+    1030:	ebfffffe 	bl	258 <_Z9IsBelkiUpv>
+    1034:	e3500000 	cmp	r0, #0
+    1038:	059f3040 	ldreq	r3, [pc, #64]	; 1080 <_Z18ReadMessagesInHostP10TCanUsrMsg+0xe8>
+    103c:	05830000 	streq	r0, [r3]
+    1040:	08bd8010 	popeq	{r4, pc}
+    1044:	ebfffffe 	bl	f50 <_Z9IsRolkiOnv>
+    1048:	e3500000 	cmp	r0, #0
+    104c:	e59f402c 	ldr	r4, [pc, #44]	; 1080 <_Z18ReadMessagesInHostP10TCanUsrMsg+0xe8>
+    1050:	08bd8010 	popeq	{r4, pc}
+    1054:	e5943000 	ldr	r3, [r4]
+    1058:	e3530000 	cmp	r3, #0
+    105c:	18bd8010 	popne	{r4, pc}
+    1060:	ebfffffe 	bl	0 <gettickcount>
+    1064:	e5840000 	str	r0, [r4]
+    1068:	e8bd8010 	pop	{r4, pc}
+	...
+
+00001084 <_Z12SterFalownikP10TCanUsrMsg>:
+    1084:	e92d41f0 	push	{r4, r5, r6, r7, r8, lr}
+    1088:	e5d07008 	ldrb	r7, [r0, #8]
+    108c:	e59f51fc 	ldr	r5, [pc, #508]	; 1290 <_Z12SterFalownikP10TCanUsrMsg+0x20c>
+    1090:	e1a04000 	mov	r4, r0
+    1094:	e2473001 	sub	r3, r7, #1
+    1098:	e3530001 	cmp	r3, #1
+    109c:	e5d06009 	ldrb	r6, [r0, #9]
+    10a0:	e1a01004 	mov	r1, r4
+    10a4:	e24dd00c 	sub	sp, sp, #12
+    10a8:	e1a00005 	mov	r0, r5
+    10ac:	91a08007 	movls	r8, r7
+    10b0:	83a08000 	movhi	r8, #0
+    10b4:	ebfffffe 	bl	0 <InitAnsw>
+    10b8:	e1d440b8 	ldrh	r4, [r4, #8]
+    10bc:	e2463001 	sub	r3, r6, #1
+    10c0:	e1c540b8 	strh	r4, [r5, #8]
+    10c4:	e3530008 	cmp	r3, #8
+    10c8:	979ff103 	ldrls	pc, [pc, r3, lsl #2]
+    10cc:	ea00006d 	b	1288 <_Z12SterFalownikP10TCanUsrMsg+0x204>
+    10d0:	000010f4 	.word	0x000010f4
+    10d4:	00001154 	.word	0x00001154
+    10d8:	00001154 	.word	0x00001154
+    10dc:	00001154 	.word	0x00001154
+    10e0:	00001154 	.word	0x00001154
+    10e4:	00001154 	.word	0x00001154
+    10e8:	00001154 	.word	0x00001154
+    10ec:	00001154 	.word	0x00001154
+    10f0:	00001118 	.word	0x00001118
+    10f4:	e59f3198 	ldr	r3, [pc, #408]	; 1294 <_Z12SterFalownikP10TCanUsrMsg+0x210>
+    10f8:	e3a0e001 	mov	lr, #1
+    10fc:	e5930000 	ldr	r0, [r3]
+    1100:	e59f1190 	ldr	r1, [pc, #400]	; 1298 <_Z12SterFalownikP10TCanUsrMsg+0x214>
+    1104:	e3a0c006 	mov	ip, #6
+    1108:	e1a0200e 	mov	r2, lr
+    110c:	e3a03000 	mov	r3, #0
+    1110:	e88d5080 	stm	sp, {r7, ip, lr}
+    1114:	ea000009 	b	1140 <_Z12SterFalownikP10TCanUsrMsg+0xbc>
+    1118:	e59f3174 	ldr	r3, [pc, #372]	; 1294 <_Z12SterFalownikP10TCanUsrMsg+0x210>
+    111c:	e3a0c006 	mov	ip, #6
+    1120:	e5930000 	ldr	r0, [r3]
+    1124:	e58dc004 	str	ip, [sp, #4]
+    1128:	e28cc00a 	add	ip, ip, #10
+    112c:	e59f1164 	ldr	r1, [pc, #356]	; 1298 <_Z12SterFalownikP10TCanUsrMsg+0x214>
+    1130:	e58d7000 	str	r7, [sp]
+    1134:	e58dc008 	str	ip, [sp, #8]
+    1138:	e3a02001 	mov	r2, #1
+    113c:	e3a03000 	mov	r3, #0
+    1140:	ebfffffe 	bl	0 <_ZN13TModbusMaster12PushBufWrRegEPFbP10TWrRegItemEtjhtt>
+    1144:	e59f3150 	ldr	r3, [pc, #336]	; 129c <_Z12SterFalownikP10TCanUsrMsg+0x218>
+    1148:	e3a02000 	mov	r2, #0
+    114c:	e7c32008 	strb	r2, [r3, r8]
+    1150:	ea00004c 	b	1288 <_Z12SterFalownikP10TCanUsrMsg+0x204>
+    1154:	e59f3144 	ldr	r3, [pc, #324]	; 12a0 <_Z12SterFalownikP10TCanUsrMsg+0x21c>
+    1158:	e5d33012 	ldrb	r3, [r3, #18]
+    115c:	e3530000 	cmp	r3, #0
+    1160:	0a000002 	beq	1170 <_Z12SterFalownikP10TCanUsrMsg+0xec>
+    1164:	ebfffffe 	bl	258 <_Z9IsBelkiUpv>
+    1168:	e3500000 	cmp	r0, #0
+    116c:	1a00003a 	bne	125c <_Z12SterFalownikP10TCanUsrMsg+0x1d8>
+    1170:	e59f312c 	ldr	r3, [pc, #300]	; 12a4 <_Z12SterFalownikP10TCanUsrMsg+0x220>
+    1174:	e5d33000 	ldrb	r3, [r3]
+    1178:	e3530000 	cmp	r3, #0
+    117c:	0a000009 	beq	11a8 <_Z12SterFalownikP10TCanUsrMsg+0x124>
+    1180:	e3570002 	cmp	r7, #2
+    1184:	1a000007 	bne	11a8 <_Z12SterFalownikP10TCanUsrMsg+0x124>
+    1188:	e59f2118 	ldr	r2, [pc, #280]	; 12a8 <_Z12SterFalownikP10TCanUsrMsg+0x224>
+    118c:	e59f30fc 	ldr	r3, [pc, #252]	; 1290 <_Z12SterFalownikP10TCanUsrMsg+0x20c>
+    1190:	e5920000 	ldr	r0, [r2]
+    1194:	e3a02004 	mov	r2, #4
+    1198:	e5c32006 	strb	r2, [r3, #6]
+    119c:	e1a01003 	mov	r1, r3
+    11a0:	e3e02079 	mvn	r2, #121	; 0x79
+    11a4:	ea000033 	b	1278 <_Z12SterFalownikP10TCanUsrMsg+0x1f4>
+    11a8:	e2463007 	sub	r3, r6, #7
+    11ac:	e3530001 	cmp	r3, #1
+    11b0:	e59f30e4 	ldr	r3, [pc, #228]	; 129c <_Z12SterFalownikP10TCanUsrMsg+0x218>
+    11b4:	e3a02001 	mov	r2, #1
+    11b8:	e7c32008 	strb	r2, [r3, r8]
+    11bc:	9a000015 	bls	1218 <_Z12SterFalownikP10TCanUsrMsg+0x194>
+    11c0:	e3560006 	cmp	r6, #6
+    11c4:	059f30d4 	ldreq	r3, [pc, #212]	; 12a0 <_Z12SterFalownikP10TCanUsrMsg+0x21c>
+    11c8:	05931014 	ldreq	r1, [r3, #20]
+    11cc:	0a000004 	beq	11e4 <_Z12SterFalownikP10TCanUsrMsg+0x160>
+    11d0:	e59f30c8 	ldr	r3, [pc, #200]	; 12a0 <_Z12SterFalownikP10TCanUsrMsg+0x21c>
+    11d4:	e3560004 	cmp	r6, #4
+    11d8:	13560002 	cmpne	r6, #2
+    11dc:	05931008 	ldreq	r1, [r3, #8]
+    11e0:	1593100c 	ldrne	r1, [r3, #12]
+    11e4:	e59f00c0 	ldr	r0, [pc, #192]	; 12ac <_Z12SterFalownikP10TCanUsrMsg+0x228>
+    11e8:	ebfffffe 	bl	0 <__mulsf3>
+    11ec:	ebfffffe 	bl	0 <__fixunssfsi>
+    11f0:	e59f309c 	ldr	r3, [pc, #156]	; 1294 <_Z12SterFalownikP10TCanUsrMsg+0x210>
+    11f4:	e1a00800 	lsl	r0, r0, #16
+    11f8:	e1a0e820 	lsr	lr, r0, #16
+    11fc:	e3a0c005 	mov	ip, #5
+    1200:	e5930000 	ldr	r0, [r3]
+    1204:	e59f108c 	ldr	r1, [pc, #140]	; 1298 <_Z12SterFalownikP10TCanUsrMsg+0x214>
+    1208:	e3a02002 	mov	r2, #2
+    120c:	e3a03028 	mov	r3, #40	; 0x28
+    1210:	e88d5080 	stm	sp, {r7, ip, lr}
+    1214:	ebfffffe 	bl	0 <_ZN13TModbusMaster12PushBufWrRegEPFbP10TWrRegItemEtjhtt>
+    1218:	e2463002 	sub	r3, r6, #2
+    121c:	e3560006 	cmp	r6, #6
+    1220:	13530001 	cmpne	r3, #1
+    1224:	9a000002 	bls	1234 <_Z12SterFalownikP10TCanUsrMsg+0x1b0>
+    1228:	e3560007 	cmp	r6, #7
+    122c:	13a0e004 	movne	lr, #4
+    1230:	1a000000 	bne	1238 <_Z12SterFalownikP10TCanUsrMsg+0x1b4>
+    1234:	e3a0e002 	mov	lr, #2
+    1238:	e59f3054 	ldr	r3, [pc, #84]	; 1294 <_Z12SterFalownikP10TCanUsrMsg+0x210>
+    123c:	e3a02000 	mov	r2, #0
+    1240:	e5930000 	ldr	r0, [r3]
+    1244:	e3a0c006 	mov	ip, #6
+    1248:	e59f1048 	ldr	r1, [pc, #72]	; 1298 <_Z12SterFalownikP10TCanUsrMsg+0x214>
+    124c:	e1a03002 	mov	r3, r2
+    1250:	e88d5080 	stm	sp, {r7, ip, lr}
+    1254:	ebfffffe 	bl	0 <_ZN13TModbusMaster12PushBufWrRegEPFbP10TWrRegItemEtjhtt>
+    1258:	ea00000a 	b	1288 <_Z12SterFalownikP10TCanUsrMsg+0x204>
+    125c:	e59f2044 	ldr	r2, [pc, #68]	; 12a8 <_Z12SterFalownikP10TCanUsrMsg+0x224>
+    1260:	e59f3028 	ldr	r3, [pc, #40]	; 1290 <_Z12SterFalownikP10TCanUsrMsg+0x20c>
+    1264:	e5920000 	ldr	r0, [r2]
+    1268:	e3a02004 	mov	r2, #4
+    126c:	e5c32006 	strb	r2, [r3, #6]
+    1270:	e1a01003 	mov	r1, r3
+    1274:	e3e02078 	mvn	r2, #120	; 0x78
+    1278:	e1c320ba 	strh	r2, [r3, #10]
+    127c:	e28dd00c 	add	sp, sp, #12
+    1280:	e8bd41f0 	pop	{r4, r5, r6, r7, r8, lr}
+    1284:	eafffffe 	b	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    1288:	e28dd00c 	add	sp, sp, #12
+    128c:	e8bd81f0 	pop	{r4, r5, r6, r7, r8, pc}
+	...
+    12ac:	42c80000 	.word	0x42c80000
+
+000012b0 <_Z14AwariaRolkiOffh>:
+    12b0:	e92d41f0 	push	{r4, r5, r6, r7, r8, lr}
+    12b4:	e59f30b8 	ldr	r3, [pc, #184]	; 1374 <_Z14AwariaRolkiOffh+0xc4>
+    12b8:	e5d34010 	ldrb	r4, [r3, #16]
+    12bc:	e2543000 	subs	r3, r4, #0
+    12c0:	e24dd01c 	sub	sp, sp, #28
+    12c4:	e59f70ac 	ldr	r7, [pc, #172]	; 1378 <_Z14AwariaRolkiOffh+0xc8>
+    12c8:	e3a05001 	mov	r5, #1
+    12cc:	e3a08006 	mov	r8, #6
+    12d0:	e1a01004 	mov	r1, r4
+    12d4:	e1a02004 	mov	r2, r4
+    12d8:	e20060ff 	and	r6, r0, #255	; 0xff
+    12dc:	1a000010 	bne	1324 <_Z14AwariaRolkiOffh+0x74>
+    12e0:	e5970000 	ldr	r0, [r7]
+    12e4:	e88d0120 	stm	sp, {r5, r8}
+    12e8:	e58d5008 	str	r5, [sp, #8]
+    12ec:	ebfffffe 	bl	0 <_ZN13TModbusMaster12PushBufWrRegEPFbP10TWrRegItemEtjhtt>
+    12f0:	e1a03004 	mov	r3, r4
+    12f4:	e3a0c002 	mov	ip, #2
+    12f8:	e5970000 	ldr	r0, [r7]
+    12fc:	e1a01004 	mov	r1, r4
+    1300:	e1a02004 	mov	r2, r4
+    1304:	e58dc000 	str	ip, [sp]
+    1308:	e58d8004 	str	r8, [sp, #4]
+    130c:	e58d5008 	str	r5, [sp, #8]
+    1310:	ebfffffe 	bl	0 <_ZN13TModbusMaster12PushBufWrRegEPFbP10TWrRegItemEtjhtt>
+    1314:	e59f3060 	ldr	r3, [pc, #96]	; 137c <_Z14AwariaRolkiOffh+0xcc>
+    1318:	e5c34002 	strb	r4, [r3, #2]
+    131c:	e5c34001 	strb	r4, [r3, #1]
+    1320:	ea000002 	b	1330 <_Z14AwariaRolkiOffh+0x80>
+    1324:	ebfffffe 	bl	eec <_Z8ReadOutsv>
+    1328:	e20000c3 	and	r0, r0, #195	; 0xc3
+    132c:	ebfffffe 	bl	cac <_Z10SetOutputsh>
+    1330:	e1a01006 	mov	r1, r6
+    1334:	e28d400c 	add	r4, sp, #12
+    1338:	e59f0040 	ldr	r0, [pc, #64]	; 1380 <_Z14AwariaRolkiOffh+0xd0>
+    133c:	ebfffffe 	bl	0 <printf>
+    1340:	e1a00004 	mov	r0, r4
+    1344:	e3a01001 	mov	r1, #1
+    1348:	e3a02030 	mov	r2, #48	; 0x30
+    134c:	ebfffffe 	bl	0 <InitMsg>
+    1350:	e59f302c 	ldr	r3, [pc, #44]	; 1384 <_Z14AwariaRolkiOffh+0xd4>
+    1354:	e1a01004 	mov	r1, r4
+    1358:	e5930000 	ldr	r0, [r3]
+    135c:	e3a03001 	mov	r3, #1
+    1360:	e5cd6014 	strb	r6, [sp, #20]
+    1364:	e5cd3012 	strb	r3, [sp, #18]
+    1368:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    136c:	e28dd01c 	add	sp, sp, #28
+    1370:	e8bd81f0 	pop	{r4, r5, r6, r7, r8, pc}
+	...
+    1380:	00000114 	.word	0x00000114
+    1384:	00000000 	.word	0x00000000
+
+00001388 <_Z10AwariaTickv>:
+    1388:	e92d4ff0 	push	{r4, r5, r6, r7, r8, r9, sl, fp, lr}
+    138c:	ebfffffe 	bl	0 <gettickcount>
+    1390:	e59f319c 	ldr	r3, [pc, #412]	; 1534 <_Z10AwariaTickv+0x1ac>
+    1394:	e5d33012 	ldrb	r3, [r3, #18]
+    1398:	e3530000 	cmp	r3, #0
+    139c:	e1a0a000 	mov	sl, r0
+    13a0:	0a00001d 	beq	141c <_Z10AwariaTickv+0x94>
+    13a4:	ebfffffe 	bl	f50 <_Z9IsRolkiOnv>
+    13a8:	e3500000 	cmp	r0, #0
+    13ac:	0a000013 	beq	1400 <_Z10AwariaTickv+0x78>
+    13b0:	ebfffffe 	bl	258 <_Z9IsBelkiUpv>
+    13b4:	e3500000 	cmp	r0, #0
+    13b8:	0a000010 	beq	1400 <_Z10AwariaTickv+0x78>
+    13bc:	e59f4174 	ldr	r4, [pc, #372]	; 1538 <_Z10AwariaTickv+0x1b0>
+    13c0:	e5942000 	ldr	r2, [r4]
+    13c4:	e3520000 	cmp	r2, #0
+    13c8:	0a00000c 	beq	1400 <_Z10AwariaTickv+0x78>
+    13cc:	e59f3168 	ldr	r3, [pc, #360]	; 153c <_Z10AwariaTickv+0x1b4>
+    13d0:	e5931000 	ldr	r1, [r3]
+    13d4:	e062300a 	rsb	r3, r2, sl
+    13d8:	e1530001 	cmp	r3, r1
+    13dc:	9a000007 	bls	1400 <_Z10AwariaTickv+0x78>
+    13e0:	e1a03001 	mov	r3, r1
+    13e4:	e59f0154 	ldr	r0, [pc, #340]	; 1540 <_Z10AwariaTickv+0x1b8>
+    13e8:	e1a0100a 	mov	r1, sl
+    13ec:	ebfffffe 	bl	0 <printf>
+    13f0:	e3a03000 	mov	r3, #0
+    13f4:	e3a00002 	mov	r0, #2
+    13f8:	e5843000 	str	r3, [r4]
+    13fc:	ebfffffe 	bl	12b0 <_Z14AwariaRolkiOffh>
+    1400:	ebfffffe 	bl	1f0 <_Z15IsRolkiLostInfov>
+    1404:	e3500000 	cmp	r0, #0
+    1408:	0a000003 	beq	141c <_Z10AwariaTickv+0x94>
+    140c:	ebfffffe 	bl	f50 <_Z9IsRolkiOnv>
+    1410:	e3500000 	cmp	r0, #0
+    1414:	13a00004 	movne	r0, #4
+    1418:	1bfffffe 	blne	12b0 <_Z14AwariaRolkiOffh>
+    141c:	ebfffffe 	bl	0 <_ZN17TSysDataStrmClass13GetCmmchannelEv>
+    1420:	e3500001 	cmp	r0, #1
+    1424:	e1a09000 	mov	r9, r0
+    1428:	1a000030 	bne	14f0 <_Z10AwariaTickv+0x168>
+    142c:	e59fb110 	ldr	fp, [pc, #272]	; 1544 <_Z10AwariaTickv+0x1bc>
+    1430:	e5db3000 	ldrb	r3, [fp]
+    1434:	e3530000 	cmp	r3, #0
+    1438:	0a00002c 	beq	14f0 <_Z10AwariaTickv+0x168>
+    143c:	e59f00f0 	ldr	r0, [pc, #240]	; 1534 <_Z10AwariaTickv+0x1ac>
+    1440:	e5d03022 	ldrb	r3, [r0, #34]	; 0x22
+    1444:	e3530000 	cmp	r3, #0
+    1448:	0a000028 	beq	14f0 <_Z10AwariaTickv+0x168>
+    144c:	e59f30f4 	ldr	r3, [pc, #244]	; 1548 <_Z10AwariaTickv+0x1c0>
+    1450:	e5937000 	ldr	r7, [r3]
+    1454:	e59f80f0 	ldr	r8, [pc, #240]	; 154c <_Z10AwariaTickv+0x1c4>
+    1458:	e15a0007 	cmp	sl, r7
+    145c:	e5900024 	ldr	r0, [r0, #36]	; 0x24
+    1460:	e5d86000 	ldrb	r6, [r8]
+    1464:	9a000021 	bls	14f0 <_Z10AwariaTickv+0x168>
+    1468:	e59f10e0 	ldr	r1, [pc, #224]	; 1550 <_Z10AwariaTickv+0x1c8>
+    146c:	ebfffffe 	bl	0 <__mulsf3>
+    1470:	e2865001 	add	r5, r6, #1
+    1474:	e1a04000 	mov	r4, r0
+    1478:	e1a00005 	mov	r0, r5
+    147c:	ebfffffe 	bl	0 <__floatsisf>
+    1480:	e1a01000 	mov	r1, r0
+    1484:	e1a00004 	mov	r0, r4
+    1488:	ebfffffe 	bl	0 <__mulsf3>
+    148c:	ebfffffe 	bl	0 <__fixunssfsi>
+    1490:	e067300a 	rsb	r3, r7, sl
+    1494:	e1530000 	cmp	r3, r0
+    1498:	e1a04000 	mov	r4, r0
+    149c:	9a000013 	bls	14f0 <_Z10AwariaTickv+0x168>
+    14a0:	e3560002 	cmp	r6, #2
+    14a4:	83a03000 	movhi	r3, #0
+    14a8:	85cb3000 	strbhi	r3, [fp]
+    14ac:	8a00000f 	bhi	14f0 <_Z10AwariaTickv+0x168>
+    14b0:	e3a00000 	mov	r0, #0
+    14b4:	e5c85000 	strb	r5, [r8]
+    14b8:	ebfffffe 	bl	0 <_ZN9TUsbClass17SetHdConnectStateEb>
+    14bc:	e3a000c8 	mov	r0, #200	; 0xc8
+    14c0:	ebfffffe 	bl	570 <wait>
+    14c4:	e5d81000 	ldrb	r1, [r8]
+    14c8:	e1a02004 	mov	r2, r4
+    14cc:	e59f0080 	ldr	r0, [pc, #128]	; 1554 <_Z10AwariaTickv+0x1cc>
+    14d0:	ebfffffe 	bl	0 <printf>
+    14d4:	e1a00009 	mov	r0, r9
+    14d8:	ebfffffe 	bl	0 <_ZN9TUsbClass17SetHdConnectStateEb>
+    14dc:	ebfffffe 	bl	0 <gettickcount>
+    14e0:	e59f3060 	ldr	r3, [pc, #96]	; 1548 <_Z10AwariaTickv+0x1c0>
+    14e4:	e2800d4e 	add	r0, r0, #4992	; 0x1380
+    14e8:	e2800008 	add	r0, r0, #8
+    14ec:	e5830000 	str	r0, [r3]
+    14f0:	e59f303c 	ldr	r3, [pc, #60]	; 1534 <_Z10AwariaTickv+0x1ac>
+    14f4:	e5d33013 	ldrb	r3, [r3, #19]
+    14f8:	e3530000 	cmp	r3, #0
+    14fc:	08bd8ff0 	popeq	{r4, r5, r6, r7, r8, r9, sl, fp, pc}
+    1500:	e59f3050 	ldr	r3, [pc, #80]	; 1558 <_Z10AwariaTickv+0x1d0>
+    1504:	e59f2050 	ldr	r2, [pc, #80]	; 155c <_Z10AwariaTickv+0x1d4>
+    1508:	e5933000 	ldr	r3, [r3]
+    150c:	e5922000 	ldr	r2, [r2]
+    1510:	e063300a 	rsb	r3, r3, sl
+    1514:	e1530002 	cmp	r3, r2
+    1518:	98bd8ff0 	popls	{r4, r5, r6, r7, r8, r9, sl, fp, pc}
+    151c:	ebfffffe 	bl	eec <_Z8ReadOutsv>
+    1520:	e3500000 	cmp	r0, #0
+    1524:	08bd8ff0 	popeq	{r4, r5, r6, r7, r8, r9, sl, fp, pc}
+    1528:	e3a00003 	mov	r0, #3
+    152c:	e8bd4ff0 	pop	{r4, r5, r6, r7, r8, r9, sl, fp, lr}
+    1530:	eafffffe 	b	cb4 <AwariaOff>
+	...
+    1540:	00000130 	.word	0x00000130
+	...
+    1550:	447a0000 	.word	0x447a0000
+    1554:	00000148 	.word	0x00000148
+	...
+
+00001560 <_Z15RecivePilotDatav>:
+    1560:	e92d41f0 	push	{r4, r5, r6, r7, r8, lr}
+    1564:	e59f5140 	ldr	r5, [pc, #320]	; 16ac <_Z15RecivePilotDatav+0x14c>
+    1568:	e5d5c000 	ldrb	ip, [r5]
+    156c:	e24c3020 	sub	r3, ip, #32
+    1570:	e24dd01c 	sub	sp, sp, #28
+    1574:	e353000f 	cmp	r3, #15
+    1578:	e28d600c 	add	r6, sp, #12
+    157c:	e59f012c 	ldr	r0, [pc, #300]	; 16b0 <_Z15RecivePilotDatav+0x150>
+    1580:	e3a07006 	mov	r7, #6
+    1584:	e3a08001 	mov	r8, #1
+    1588:	e1a0100c 	mov	r1, ip
+    158c:	8a000017 	bhi	15f0 <_Z15RecivePilotDatav+0x90>
+    1590:	e5d5c003 	ldrb	ip, [r5, #3]
+    1594:	e5d5e004 	ldrb	lr, [r5, #4]
+    1598:	e5d54005 	ldrb	r4, [r5, #5]
+    159c:	e5d53002 	ldrb	r3, [r5, #2]
+    15a0:	e5d52001 	ldrb	r2, [r5, #1]
+    15a4:	e88d5000 	stm	sp, {ip, lr}
+    15a8:	e58d4008 	str	r4, [sp, #8]
+    15ac:	ebfffffe 	bl	0 <printf>
+    15b0:	e1a00006 	mov	r0, r6
+    15b4:	e1a01008 	mov	r1, r8
+    15b8:	e3a0205a 	mov	r2, #90	; 0x5a
+    15bc:	ebfffffe 	bl	0 <InitMsg>
+    15c0:	e1a01005 	mov	r1, r5
+    15c4:	e1a02007 	mov	r2, r7
+    15c8:	e2860008 	add	r0, r6, #8
+    15cc:	e5cd8011 	strb	r8, [sp, #17]
+    15d0:	ebfffffe 	bl	0 <memcpy>
+    15d4:	e59f30d8 	ldr	r3, [pc, #216]	; 16b4 <_Z15RecivePilotDatav+0x154>
+    15d8:	e1a01006 	mov	r1, r6
+    15dc:	e5930000 	ldr	r0, [r3]
+    15e0:	e5cd7012 	strb	r7, [sp, #18]
+    15e4:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    15e8:	e1a03008 	mov	r3, r8
+    15ec:	ea00002b 	b	16a0 <_Z15RecivePilotDatav+0x140>
+    15f0:	e28d400c 	add	r4, sp, #12
+    15f4:	e35c0011 	cmp	ip, #17
+    15f8:	e3a02059 	mov	r2, #89	; 0x59
+    15fc:	e1a00004 	mov	r0, r4
+    1600:	e3a01001 	mov	r1, #1
+    1604:	0a000004 	beq	161c <_Z15RecivePilotDatav+0xbc>
+    1608:	e35c0012 	cmp	ip, #18
+    160c:	e59f00a4 	ldr	r0, [pc, #164]	; 16b8 <_Z15RecivePilotDatav+0x158>
+    1610:	e1a03001 	mov	r3, r1
+    1614:	0a00001c 	beq	168c <_Z15RecivePilotDatav+0x12c>
+    1618:	ea000020 	b	16a0 <_Z15RecivePilotDatav+0x140>
+    161c:	ebfffffe 	bl	0 <InitMsg>
+    1620:	e5d53005 	ldrb	r3, [r5, #5]
+    1624:	e5d5c004 	ldrb	ip, [r5, #4]
+    1628:	e5d51002 	ldrb	r1, [r5, #2]
+    162c:	e18cc403 	orr	ip, ip, r3, lsl #8
+    1630:	e5d52001 	ldrb	r2, [r5, #1]
+    1634:	e59f3078 	ldr	r3, [pc, #120]	; 16b4 <_Z15RecivePilotDatav+0x154>
+    1638:	e5d5e003 	ldrb	lr, [r5, #3]
+    163c:	e1822401 	orr	r2, r2, r1, lsl #8
+    1640:	e5930000 	ldr	r0, [r3]
+    1644:	e1a01004 	mov	r1, r4
+    1648:	e3a03006 	mov	r3, #6
+    164c:	e5cd3012 	strb	r3, [sp, #18]
+    1650:	e1cd21b4 	strh	r2, [sp, #20]
+    1654:	e1cde1b6 	strh	lr, [sp, #22]
+    1658:	e1cdc1b8 	strh	ip, [sp, #24]
+    165c:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    1660:	e59f3054 	ldr	r3, [pc, #84]	; 16bc <_Z15RecivePilotDatav+0x15c>
+    1664:	e5d33011 	ldrb	r3, [r3, #17]
+    1668:	e3530000 	cmp	r3, #0
+    166c:	e1a00005 	mov	r0, r5
+    1670:	1bfffffe 	blne	d44 <_Z14PilotKeyByHostP15TPilotKeyRecord>
+    1674:	e5d53001 	ldrb	r3, [r5, #1]
+    1678:	e5d52002 	ldrb	r2, [r5, #2]
+    167c:	e1932402 	orrs	r2, r3, r2, lsl #8
+    1680:	03a03000 	moveq	r3, #0
+    1684:	13a03001 	movne	r3, #1
+    1688:	ea000004 	b	16a0 <_Z15RecivePilotDatav+0x140>
+    168c:	ebfffffe 	bl	0 <puts>
+    1690:	ebfffffe 	bl	0 <gettickcount>
+    1694:	e59f3024 	ldr	r3, [pc, #36]	; 16c0 <_Z15RecivePilotDatav+0x160>
+    1698:	e5830000 	str	r0, [r3]
+    169c:	e3a03001 	mov	r3, #1
+    16a0:	e1a00003 	mov	r0, r3
+    16a4:	e28dd01c 	add	sp, sp, #28
+    16a8:	e8bd81f0 	pop	{r4, r5, r6, r7, r8, pc}
+    16ac:	00000000 	.word	0x00000000
+    16b0:	00000164 	.word	0x00000164
+    16b4:	00000000 	.word	0x00000000
+    16b8:	00000190 	.word	0x00000190
+	...
+
+000016c4 <_Z14StartPilotSendPh>:
+    16c4:	e92d4030 	push	{r4, r5, lr}
+    16c8:	e59f4024 	ldr	r4, [pc, #36]	; 16f4 <_Z14StartPilotSendPh+0x30>
+    16cc:	e1a05000 	mov	r5, r0
+    16d0:	e5940000 	ldr	r0, [r4]
+    16d4:	ebfffffe 	bl	0 <_ZN7TRfm12b11SetAsSenderEv>
+    16d8:	e5940000 	ldr	r0, [r4]
+    16dc:	e1a01005 	mov	r1, r5
+    16e0:	ebfffffe 	bl	0 <_ZN7TRfm12b7SendMsgEPKh>
+    16e4:	e59f300c 	ldr	r3, [pc, #12]	; 16f8 <_Z14StartPilotSendPh+0x34>
+    16e8:	e3a02001 	mov	r2, #1
+    16ec:	e5c32000 	strb	r2, [r3]
+    16f0:	e8bd8030 	pop	{r4, r5, pc}
+	...
+
+000016fc <_Z12PilotSetModeb>:
+    16fc:	e92d4010 	push	{r4, lr}
+    1700:	e20040ff 	and	r4, r0, #255	; 0xff
+    1704:	e1a01004 	mov	r1, r4
+    1708:	e59f002c 	ldr	r0, [pc, #44]	; 173c <_Z12PilotSetModeb+0x40>
+    170c:	ebfffffe 	bl	0 <printf>
+    1710:	e59f3028 	ldr	r3, [pc, #40]	; 1740 <_Z12PilotSetModeb+0x44>
+    1714:	e3a01000 	mov	r1, #0
+    1718:	e1540001 	cmp	r4, r1
+    171c:	e59f0020 	ldr	r0, [pc, #32]	; 1744 <_Z12PilotSetModeb+0x48>
+    1720:	e5c34000 	strb	r4, [r3]
+    1724:	059f301c 	ldreq	r3, [pc, #28]	; 1748 <_Z12PilotSetModeb+0x4c>
+    1728:	05900000 	ldreq	r0, [r0]
+    172c:	05d31000 	ldrbeq	r1, [r3]
+    1730:	15900000 	ldrne	r0, [r0]
+    1734:	e8bd4010 	pop	{r4, lr}
+    1738:	eafffffe 	b	0 <_ZN7TRfm12b12SetFrequencyEh>
+    173c:	000001a0 	.word	0x000001a0
+	...
+
+0000174c <_Z5Shellc>:
+    174c:	e92d4030 	push	{r4, r5, lr}
+    1750:	e20040ff 	and	r4, r0, #255	; 0xff
+    1754:	e59f57c8 	ldr	r5, [pc, #1992]	; 1f24 <_Z5Shellc+0x7d8>
+    1758:	e24dd028 	sub	sp, sp, #40	; 0x28
+    175c:	e59f07c4 	ldr	r0, [pc, #1988]	; 1f28 <_Z5Shellc+0x7dc>
+    1760:	e1a01004 	mov	r1, r4
+    1764:	ebfffffe 	bl	0 <printf>
+    1768:	e5d53000 	ldrb	r3, [r5]
+    176c:	e3530047 	cmp	r3, #71	; 0x47
+    1770:	0a000009 	beq	179c <_Z5Shellc+0x50>
+    1774:	e353005a 	cmp	r3, #90	; 0x5a
+    1778:	0a000002 	beq	1788 <_Z5Shellc+0x3c>
+    177c:	e3530045 	cmp	r3, #69	; 0x45
+    1780:	1a000013 	bne	17d4 <_Z5Shellc+0x88>
+    1784:	ea00000b 	b	17b8 <_Z5Shellc+0x6c>
+    1788:	e59f379c 	ldr	r3, [pc, #1948]	; 1f2c <_Z5Shellc+0x7e0>
+    178c:	e1a01004 	mov	r1, r4
+    1790:	e5930000 	ldr	r0, [r3]
+    1794:	ebfffffe 	bl	0 <_ZN13TZigBeeDevice5ShellEc>
+    1798:	ea000003 	b	17ac <_Z5Shellc+0x60>
+    179c:	e59f378c 	ldr	r3, [pc, #1932]	; 1f30 <_Z5Shellc+0x7e4>
+    17a0:	e1a01004 	mov	r1, r4
+    17a4:	e5930000 	ldr	r0, [r3]
+    17a8:	ebfffffe 	bl	0 <_ZN7TKeyLog5ShellEc>
+    17ac:	e3500000 	cmp	r0, #0
+    17b0:	0a0001d7 	beq	1f14 <_Z5Shellc+0x7c8>
+    17b4:	ea000004 	b	17cc <_Z5Shellc+0x80>
+    17b8:	e59f3774 	ldr	r3, [pc, #1908]	; 1f34 <_Z5Shellc+0x7e8>
+    17bc:	e1a01004 	mov	r1, r4
+    17c0:	e5930000 	ldr	r0, [r3]
+    17c4:	ebfffffe 	bl	0 <_ZN9TEthernet5ShellEc>
+    17c8:	eafffff7 	b	17ac <_Z5Shellc+0x60>
+    17cc:	e3a0304d 	mov	r3, #77	; 0x4d
+    17d0:	ea000047 	b	18f4 <_Z5Shellc+0x1a8>
+    17d4:	e3540057 	cmp	r4, #87	; 0x57
+    17d8:	0a000049 	beq	1904 <_Z5Shellc+0x1b8>
+    17dc:	8a00001e 	bhi	185c <_Z5Shellc+0x110>
+    17e0:	e3540042 	cmp	r4, #66	; 0x42
+    17e4:	0a00014c 	beq	1d1c <_Z5Shellc+0x5d0>
+    17e8:	8a00000d 	bhi	1824 <_Z5Shellc+0xd8>
+    17ec:	e3540036 	cmp	r4, #54	; 0x36
+    17f0:	8a000006 	bhi	1810 <_Z5Shellc+0xc4>
+    17f4:	e3540031 	cmp	r4, #49	; 0x31
+    17f8:	2a000111 	bcs	1c44 <_Z5Shellc+0x4f8>
+    17fc:	e354002b 	cmp	r4, #43	; 0x2b
+    1800:	0a000126 	beq	1ca0 <_Z5Shellc+0x554>
+    1804:	e354002d 	cmp	r4, #45	; 0x2d
+    1808:	1a00018f 	bne	1e4c <_Z5Shellc+0x700>
+    180c:	ea000128 	b	1cb4 <_Z5Shellc+0x568>
+    1810:	e3540038 	cmp	r4, #56	; 0x38
+    1814:	0a000175 	beq	1df0 <_Z5Shellc+0x6a4>
+    1818:	e3540039 	cmp	r4, #57	; 0x39
+    181c:	1a00018a 	bne	1e4c <_Z5Shellc+0x700>
+    1820:	ea00017b 	b	1e14 <_Z5Shellc+0x6c8>
+    1824:	e3540052 	cmp	r4, #82	; 0x52
+    1828:	0a000033 	beq	18fc <_Z5Shellc+0x1b0>
+    182c:	8a000004 	bhi	1844 <_Z5Shellc+0xf8>
+    1830:	e3540043 	cmp	r4, #67	; 0x43
+    1834:	0a0000f0 	beq	1bfc <_Z5Shellc+0x4b0>
+    1838:	e3540051 	cmp	r4, #81	; 0x51
+    183c:	1a000182 	bne	1e4c <_Z5Shellc+0x700>
+    1840:	ea000144 	b	1d58 <_Z5Shellc+0x60c>
+    1844:	e3540054 	cmp	r4, #84	; 0x54
+    1848:	0a00015d 	beq	1dc4 <_Z5Shellc+0x678>
+    184c:	3a000148 	bcc	1d74 <_Z5Shellc+0x628>
+    1850:	e3540055 	cmp	r4, #85	; 0x55
+    1854:	1a00017c 	bne	1e4c <_Z5Shellc+0x700>
+    1858:	ea000126 	b	1cf8 <_Z5Shellc+0x5ac>
+    185c:	e3540069 	cmp	r4, #105	; 0x69
+    1860:	0a000106 	beq	1c80 <_Z5Shellc+0x534>
+    1864:	8a00000c 	bhi	189c <_Z5Shellc+0x150>
+    1868:	e3540065 	cmp	r4, #101	; 0x65
+    186c:	0a00001f 	beq	18f0 <_Z5Shellc+0x1a4>
+    1870:	8a000004 	bhi	1888 <_Z5Shellc+0x13c>
+    1874:	e3540059 	cmp	r4, #89	; 0x59
+    1878:	0a000122 	beq	1d08 <_Z5Shellc+0x5bc>
+    187c:	e3540063 	cmp	r4, #99	; 0x63
+    1880:	1a000171 	bne	1e4c <_Z5Shellc+0x700>
+    1884:	ea000061 	b	1a10 <_Z5Shellc+0x2c4>
+    1888:	e3540067 	cmp	r4, #103	; 0x67
+    188c:	0a000013 	beq	18e0 <_Z5Shellc+0x194>
+    1890:	e3540068 	cmp	r4, #104	; 0x68
+    1894:	1a00016c 	bne	1e4c <_Z5Shellc+0x700>
+    1898:	ea000167 	b	1e3c <_Z5Shellc+0x6f0>
+    189c:	e3540072 	cmp	r4, #114	; 0x72
+    18a0:	0a00010c 	beq	1cd8 <_Z5Shellc+0x58c>
+    18a4:	8a000004 	bhi	18bc <_Z5Shellc+0x170>
+    18a8:	e354006c 	cmp	r4, #108	; 0x6c
+    18ac:	0a0000d6 	beq	1c0c <_Z5Shellc+0x4c0>
+    18b0:	e354006d 	cmp	r4, #109	; 0x6d
+    18b4:	1a000164 	bne	1e4c <_Z5Shellc+0x700>
+    18b8:	ea00010a 	b	1ce8 <_Z5Shellc+0x59c>
+    18bc:	e3540078 	cmp	r4, #120	; 0x78
+    18c0:	0a00015f 	beq	1e44 <_Z5Shellc+0x6f8>
+    18c4:	e354007a 	cmp	r4, #122	; 0x7a
+    18c8:	0a000002 	beq	18d8 <_Z5Shellc+0x18c>
+    18cc:	e3540073 	cmp	r4, #115	; 0x73
+    18d0:	1a00015d 	bne	1e4c <_Z5Shellc+0x700>
+    18d4:	ea00000d 	b	1910 <_Z5Shellc+0x1c4>
+    18d8:	e3a0205a 	mov	r2, #90	; 0x5a
+    18dc:	ea000000 	b	18e4 <_Z5Shellc+0x198>
+    18e0:	e3a02047 	mov	r2, #71	; 0x47
+    18e4:	e59f3638 	ldr	r3, [pc, #1592]	; 1f24 <_Z5Shellc+0x7d8>
+    18e8:	e5c32000 	strb	r2, [r3]
+    18ec:	ea000188 	b	1f14 <_Z5Shellc+0x7c8>
+    18f0:	e3a03045 	mov	r3, #69	; 0x45
+    18f4:	e5c53000 	strb	r3, [r5]
+    18f8:	ea000185 	b	1f14 <_Z5Shellc+0x7c8>
+    18fc:	ebfffffe 	bl	0 <SysReset>
+    1900:	ea000183 	b	1f14 <_Z5Shellc+0x7c8>
+    1904:	e59f062c 	ldr	r0, [pc, #1580]	; 1f38 <_Z5Shellc+0x7ec>
+    1908:	ebfffffe 	bl	0 <puts>
+    190c:	eafffffe 	b	190c <_Z5Shellc+0x1c0>
+    1910:	e59f3624 	ldr	r3, [pc, #1572]	; 1f3c <_Z5Shellc+0x7f0>
+    1914:	e59f0624 	ldr	r0, [pc, #1572]	; 1f40 <_Z5Shellc+0x7f4>
+    1918:	e5d31000 	ldrb	r1, [r3]
+    191c:	ebfffffe 	bl	0 <printf>
+    1920:	e59f361c 	ldr	r3, [pc, #1564]	; 1f44 <_Z5Shellc+0x7f8>
+    1924:	e59f061c 	ldr	r0, [pc, #1564]	; 1f48 <_Z5Shellc+0x7fc>
+    1928:	e5d31000 	ldrb	r1, [r3]
+    192c:	ebfffffe 	bl	0 <printf>
+    1930:	e59f3614 	ldr	r3, [pc, #1556]	; 1f4c <_Z5Shellc+0x800>
+    1934:	e59f0614 	ldr	r0, [pc, #1556]	; 1f50 <_Z5Shellc+0x804>
+    1938:	e5d32002 	ldrb	r2, [r3, #2]
+    193c:	e5d31001 	ldrb	r1, [r3, #1]
+    1940:	ebfffffe 	bl	0 <printf>
+    1944:	e59f3608 	ldr	r3, [pc, #1544]	; 1f54 <_Z5Shellc+0x808>
+    1948:	e59f4608 	ldr	r4, [pc, #1544]	; 1f58 <_Z5Shellc+0x80c>
+    194c:	e5931000 	ldr	r1, [r3]
+    1950:	e59f0604 	ldr	r0, [pc, #1540]	; 1f5c <_Z5Shellc+0x810>
+    1954:	ebfffffe 	bl	0 <printf>
+    1958:	e5943000 	ldr	r3, [r4]
+    195c:	e59f05fc 	ldr	r0, [pc, #1532]	; 1f60 <_Z5Shellc+0x814>
+    1960:	e5d31008 	ldrb	r1, [r3, #8]
+    1964:	ebfffffe 	bl	0 <printf>
+    1968:	ebfffffe 	bl	0 <_ZN17TSysDataStrmClass13GetCmmchannelEv>
+    196c:	e1a01000 	mov	r1, r0
+    1970:	e59f05ec 	ldr	r0, [pc, #1516]	; 1f64 <_Z5Shellc+0x818>
+    1974:	ebfffffe 	bl	0 <printf>
+    1978:	e59f05e8 	ldr	r0, [pc, #1512]	; 1f68 <_Z5Shellc+0x81c>
+    197c:	ebfffffe 	bl	0 <puts>
+    1980:	e59f35e4 	ldr	r3, [pc, #1508]	; 1f6c <_Z5Shellc+0x820>
+    1984:	e5931000 	ldr	r1, [r3]
+    1988:	e59f35e0 	ldr	r3, [pc, #1504]	; 1f70 <_Z5Shellc+0x824>
+    198c:	e59f05e0 	ldr	r0, [pc, #1504]	; 1f74 <_Z5Shellc+0x828>
+    1990:	e5932000 	ldr	r2, [r3]
+    1994:	ebfffffe 	bl	0 <printf>
+    1998:	e59f35d8 	ldr	r3, [pc, #1496]	; 1f78 <_Z5Shellc+0x82c>
+    199c:	e5931000 	ldr	r1, [r3]
+    19a0:	e59f35d4 	ldr	r3, [pc, #1492]	; 1f7c <_Z5Shellc+0x830>
+    19a4:	e59f05d4 	ldr	r0, [pc, #1492]	; 1f80 <_Z5Shellc+0x834>
+    19a8:	e5932000 	ldr	r2, [r3]
+    19ac:	ebfffffe 	bl	0 <printf>
+    19b0:	e59f05cc 	ldr	r0, [pc, #1484]	; 1f84 <_Z5Shellc+0x838>
+    19b4:	ebfffffe 	bl	0 <puts>
+    19b8:	e5943000 	ldr	r3, [r4]
+    19bc:	e59f05c4 	ldr	r0, [pc, #1476]	; 1f88 <_Z5Shellc+0x83c>
+    19c0:	e593100c 	ldr	r1, [r3, #12]
+    19c4:	ebfffffe 	bl	0 <printf>
+    19c8:	e5943000 	ldr	r3, [r4]
+    19cc:	e59f05b8 	ldr	r0, [pc, #1464]	; 1f8c <_Z5Shellc+0x840>
+    19d0:	e5931010 	ldr	r1, [r3, #16]
+    19d4:	ebfffffe 	bl	0 <printf>
+    19d8:	e59f05b0 	ldr	r0, [pc, #1456]	; 1f90 <_Z5Shellc+0x844>
+    19dc:	ebfffffe 	bl	0 <puts>
+    19e0:	e5943000 	ldr	r3, [r4]
+    19e4:	e59f059c 	ldr	r0, [pc, #1436]	; 1f88 <_Z5Shellc+0x83c>
+    19e8:	e5931014 	ldr	r1, [r3, #20]
+    19ec:	ebfffffe 	bl	0 <printf>
+    19f0:	e5943000 	ldr	r3, [r4]
+    19f4:	e59f0590 	ldr	r0, [pc, #1424]	; 1f8c <_Z5Shellc+0x840>
+    19f8:	e5931018 	ldr	r1, [r3, #24]
+    19fc:	ebfffffe 	bl	0 <printf>
+    1a00:	e59f358c 	ldr	r3, [pc, #1420]	; 1f94 <_Z5Shellc+0x848>
+    1a04:	e5930000 	ldr	r0, [r3]
+    1a08:	ebfffffe 	bl	0 <_ZN13TModbusMaster10ShowStatusEv>
+    1a0c:	ea000140 	b	1f14 <_Z5Shellc+0x7c8>
+    1a10:	e59f3580 	ldr	r3, [pc, #1408]	; 1f98 <_Z5Shellc+0x84c>
+    1a14:	e5d31010 	ldrb	r1, [r3, #16]
+    1a18:	e3510001 	cmp	r1, #1
+    1a1c:	0a000004 	beq	1a34 <_Z5Shellc+0x2e8>
+    1a20:	359f0574 	ldrcc	r0, [pc, #1396]	; 1f9c <_Z5Shellc+0x850>
+    1a24:	3a000003 	bcc	1a38 <_Z5Shellc+0x2ec>
+    1a28:	e3510002 	cmp	r1, #2
+    1a2c:	1a000005 	bne	1a48 <_Z5Shellc+0x2fc>
+    1a30:	ea000002 	b	1a40 <_Z5Shellc+0x2f4>
+    1a34:	e59f0564 	ldr	r0, [pc, #1380]	; 1fa0 <_Z5Shellc+0x854>
+    1a38:	ebfffffe 	bl	0 <puts>
+    1a3c:	ea000003 	b	1a50 <_Z5Shellc+0x304>
+    1a40:	e59f055c 	ldr	r0, [pc, #1372]	; 1fa4 <_Z5Shellc+0x858>
+    1a44:	eafffffb 	b	1a38 <_Z5Shellc+0x2ec>
+    1a48:	e59f0558 	ldr	r0, [pc, #1368]	; 1fa8 <_Z5Shellc+0x85c>
+    1a4c:	ebfffffe 	bl	0 <printf>
+    1a50:	e59f4540 	ldr	r4, [pc, #1344]	; 1f98 <_Z5Shellc+0x84c>
+    1a54:	e59f0550 	ldr	r0, [pc, #1360]	; 1fac <_Z5Shellc+0x860>
+    1a58:	e5941004 	ldr	r1, [r4, #4]
+    1a5c:	ebfffffe 	bl	0 <printf>
+    1a60:	e5941000 	ldr	r1, [r4]
+    1a64:	e59f0544 	ldr	r0, [pc, #1348]	; 1fb0 <_Z5Shellc+0x864>
+    1a68:	ebfffffe 	bl	0 <printf>
+    1a6c:	e5d41021 	ldrb	r1, [r4, #33]	; 0x21
+    1a70:	e59f053c 	ldr	r0, [pc, #1340]	; 1fb4 <_Z5Shellc+0x868>
+    1a74:	ebfffffe 	bl	0 <printf>
+    1a78:	e5d41020 	ldrb	r1, [r4, #32]
+    1a7c:	e59f0534 	ldr	r0, [pc, #1332]	; 1fb8 <_Z5Shellc+0x86c>
+    1a80:	ebfffffe 	bl	0 <printf>
+    1a84:	e5940008 	ldr	r0, [r4, #8]
+    1a88:	ebfffffe 	bl	0 <__extendsfdf2>
+    1a8c:	e1a02001 	mov	r2, r1
+    1a90:	e1a01000 	mov	r1, r0
+    1a94:	e59f0520 	ldr	r0, [pc, #1312]	; 1fbc <_Z5Shellc+0x870>
+    1a98:	ebfffffe 	bl	0 <printf>
+    1a9c:	e594000c 	ldr	r0, [r4, #12]
+    1aa0:	ebfffffe 	bl	0 <__extendsfdf2>
+    1aa4:	e1a02001 	mov	r2, r1
+    1aa8:	e1a01000 	mov	r1, r0
+    1aac:	e59f050c 	ldr	r0, [pc, #1292]	; 1fc0 <_Z5Shellc+0x874>
+    1ab0:	ebfffffe 	bl	0 <printf>
+    1ab4:	e5940014 	ldr	r0, [r4, #20]
+    1ab8:	ebfffffe 	bl	0 <__extendsfdf2>
+    1abc:	e1a02001 	mov	r2, r1
+    1ac0:	e1a01000 	mov	r1, r0
+    1ac4:	e59f04f8 	ldr	r0, [pc, #1272]	; 1fc4 <_Z5Shellc+0x878>
+    1ac8:	ebfffffe 	bl	0 <printf>
+    1acc:	e5d43011 	ldrb	r3, [r4, #17]
+    1ad0:	e3530000 	cmp	r3, #0
+    1ad4:	159f34ec 	ldrne	r3, [pc, #1260]	; 1fc8 <_Z5Shellc+0x87c>
+    1ad8:	059f34ec 	ldreq	r3, [pc, #1260]	; 1fcc <_Z5Shellc+0x880>
+    1adc:	e59f04ec 	ldr	r0, [pc, #1260]	; 1fd0 <_Z5Shellc+0x884>
+    1ae0:	e5931000 	ldr	r1, [r3]
+    1ae4:	ebfffffe 	bl	0 <printf>
+    1ae8:	e59f34a8 	ldr	r3, [pc, #1192]	; 1f98 <_Z5Shellc+0x84c>
+    1aec:	e5d33012 	ldrb	r3, [r3, #18]
+    1af0:	e59f44a0 	ldr	r4, [pc, #1184]	; 1f98 <_Z5Shellc+0x84c>
+    1af4:	e3530000 	cmp	r3, #0
+    1af8:	159f34c8 	ldrne	r3, [pc, #1224]	; 1fc8 <_Z5Shellc+0x87c>
+    1afc:	059f34c8 	ldreq	r3, [pc, #1224]	; 1fcc <_Z5Shellc+0x880>
+    1b00:	e5940018 	ldr	r0, [r4, #24]
+    1b04:	e5935000 	ldr	r5, [r3]
+    1b08:	ebfffffe 	bl	0 <__extendsfdf2>
+    1b0c:	e1a02000 	mov	r2, r0
+    1b10:	e1a03001 	mov	r3, r1
+    1b14:	e59f04b8 	ldr	r0, [pc, #1208]	; 1fd4 <_Z5Shellc+0x888>
+    1b18:	e1a01005 	mov	r1, r5
+    1b1c:	ebfffffe 	bl	0 <printf>
+    1b20:	e5d43013 	ldrb	r3, [r4, #19]
+    1b24:	e59f446c 	ldr	r4, [pc, #1132]	; 1f98 <_Z5Shellc+0x84c>
+    1b28:	e3530000 	cmp	r3, #0
+    1b2c:	159f3494 	ldrne	r3, [pc, #1172]	; 1fc8 <_Z5Shellc+0x87c>
+    1b30:	059f3494 	ldreq	r3, [pc, #1172]	; 1fcc <_Z5Shellc+0x880>
+    1b34:	e594001c 	ldr	r0, [r4, #28]
+    1b38:	e5935000 	ldr	r5, [r3]
+    1b3c:	ebfffffe 	bl	0 <__extendsfdf2>
+    1b40:	e1a02000 	mov	r2, r0
+    1b44:	e1a03001 	mov	r3, r1
+    1b48:	e59f0488 	ldr	r0, [pc, #1160]	; 1fd8 <_Z5Shellc+0x88c>
+    1b4c:	e1a01005 	mov	r1, r5
+    1b50:	ebfffffe 	bl	0 <printf>
+    1b54:	e5d43022 	ldrb	r3, [r4, #34]	; 0x22
+    1b58:	e59f4438 	ldr	r4, [pc, #1080]	; 1f98 <_Z5Shellc+0x84c>
+    1b5c:	e3530000 	cmp	r3, #0
+    1b60:	159f3460 	ldrne	r3, [pc, #1120]	; 1fc8 <_Z5Shellc+0x87c>
+    1b64:	059f3460 	ldreq	r3, [pc, #1120]	; 1fcc <_Z5Shellc+0x880>
+    1b68:	e5940024 	ldr	r0, [r4, #36]	; 0x24
+    1b6c:	e5935000 	ldr	r5, [r3]
+    1b70:	ebfffffe 	bl	0 <__extendsfdf2>
+    1b74:	e1a02000 	mov	r2, r0
+    1b78:	e1a03001 	mov	r3, r1
+    1b7c:	e59f0458 	ldr	r0, [pc, #1112]	; 1fdc <_Z5Shellc+0x890>
+    1b80:	e1a01005 	mov	r1, r5
+    1b84:	ebfffffe 	bl	0 <printf>
+    1b88:	e5d43029 	ldrb	r3, [r4, #41]	; 0x29
+    1b8c:	e353004c 	cmp	r3, #76	; 0x4c
+    1b90:	059f3430 	ldreq	r3, [pc, #1072]	; 1fc8 <_Z5Shellc+0x87c>
+    1b94:	159f3430 	ldrne	r3, [pc, #1072]	; 1fcc <_Z5Shellc+0x880>
+    1b98:	e59f43f8 	ldr	r4, [pc, #1016]	; 1f98 <_Z5Shellc+0x84c>
+    1b9c:	e5931000 	ldr	r1, [r3]
+    1ba0:	e59f0438 	ldr	r0, [pc, #1080]	; 1fe0 <_Z5Shellc+0x894>
+    1ba4:	ebfffffe 	bl	0 <printf>
+    1ba8:	e5d41030 	ldrb	r1, [r4, #48]	; 0x30
+    1bac:	e59f0430 	ldr	r0, [pc, #1072]	; 1fe4 <_Z5Shellc+0x898>
+    1bb0:	ebfffffe 	bl	0 <printf>
+    1bb4:	e5941034 	ldr	r1, [r4, #52]	; 0x34
+    1bb8:	e3a00000 	mov	r0, #0
+    1bbc:	ebfffffe 	bl	0 <IpToStr>
+    1bc0:	e1a01000 	mov	r1, r0
+    1bc4:	e59f041c 	ldr	r0, [pc, #1052]	; 1fe8 <_Z5Shellc+0x89c>
+    1bc8:	ebfffffe 	bl	0 <printf>
+    1bcc:	e5941038 	ldr	r1, [r4, #56]	; 0x38
+    1bd0:	e3a00000 	mov	r0, #0
+    1bd4:	ebfffffe 	bl	0 <IpToStr>
+    1bd8:	e1a01000 	mov	r1, r0
+    1bdc:	e59f0408 	ldr	r0, [pc, #1032]	; 1fec <_Z5Shellc+0x8a0>
+    1be0:	ebfffffe 	bl	0 <printf>
+    1be4:	e594103c 	ldr	r1, [r4, #60]	; 0x3c
+    1be8:	e3a00000 	mov	r0, #0
+    1bec:	ebfffffe 	bl	0 <IpToStr>
+    1bf0:	e1a01000 	mov	r1, r0
+    1bf4:	e59f03f4 	ldr	r0, [pc, #1012]	; 1ff0 <_Z5Shellc+0x8a4>
+    1bf8:	ea00008d 	b	1e34 <_Z5Shellc+0x6e8>
+    1bfc:	e59f03f0 	ldr	r0, [pc, #1008]	; 1ff4 <_Z5Shellc+0x8a8>
+    1c00:	ebfffffe 	bl	0 <puts>
+    1c04:	ebfffffe 	bl	0 <ClearDevCfgData>
+    1c08:	ea0000c1 	b	1f14 <_Z5Shellc+0x7c8>
+    1c0c:	e59f03e4 	ldr	r0, [pc, #996]	; 1ff8 <_Z5Shellc+0x8ac>
+    1c10:	ebfffffe 	bl	0 <puts>
+    1c14:	e59f333c 	ldr	r3, [pc, #828]	; 1f58 <_Z5Shellc+0x80c>
+    1c18:	e5931000 	ldr	r1, [r3]
+    1c1c:	e59f3348 	ldr	r3, [pc, #840]	; 1f6c <_Z5Shellc+0x820>
+    1c20:	e3a02000 	mov	r2, #0
+    1c24:	e5832000 	str	r2, [r3]
+    1c28:	e59f3348 	ldr	r3, [pc, #840]	; 1f78 <_Z5Shellc+0x82c>
+    1c2c:	e5832000 	str	r2, [r3]
+    1c30:	e5812018 	str	r2, [r1, #24]
+    1c34:	e581200c 	str	r2, [r1, #12]
+    1c38:	e5812010 	str	r2, [r1, #16]
+    1c3c:	e5812014 	str	r2, [r1, #20]
+    1c40:	ea0000b3 	b	1f14 <_Z5Shellc+0x7c8>
+    1c44:	ebfffffe 	bl	eec <_Z8ReadOutsv>
+    1c48:	e2442031 	sub	r2, r4, #49	; 0x31
+    1c4c:	e3a03001 	mov	r3, #1
+    1c50:	e0204213 	eor	r4, r0, r3, lsl r2
+    1c54:	e1a04804 	lsl	r4, r4, #16
+    1c58:	e1a04824 	lsr	r4, r4, #16
+    1c5c:	e20400ff 	and	r0, r4, #255	; 0xff
+    1c60:	ebfffffe 	bl	cac <_Z10SetOutputsh>
+    1c64:	e1a01004 	mov	r1, r4
+    1c68:	e1a0000d 	mov	r0, sp
+    1c6c:	e3a02006 	mov	r2, #6
+    1c70:	ebfffffe 	bl	0 <BinStr>
+    1c74:	e1a01000 	mov	r1, r0
+    1c78:	e59f037c 	ldr	r0, [pc, #892]	; 1ffc <_Z5Shellc+0x8b0>
+    1c7c:	ea00006c 	b	1e34 <_Z5Shellc+0x6e8>
+    1c80:	ebfffffe 	bl	a5c <_Z10ReadInputsv>
+    1c84:	e3a02009 	mov	r2, #9
+    1c88:	e1a01000 	mov	r1, r0
+    1c8c:	e1a0000d 	mov	r0, sp
+    1c90:	ebfffffe 	bl	0 <BinStr>
+    1c94:	e1a01000 	mov	r1, r0
+    1c98:	e59f0360 	ldr	r0, [pc, #864]	; 2000 <_Z5Shellc+0x8b4>
+    1c9c:	ea000064 	b	1e34 <_Z5Shellc+0x6e8>
+    1ca0:	e59f4284 	ldr	r4, [pc, #644]	; 1f2c <_Z5Shellc+0x7e0>
+    1ca4:	e5940000 	ldr	r0, [r4]
+    1ca8:	e5d0100f 	ldrb	r1, [r0, #15]
+    1cac:	e2811001 	add	r1, r1, #1
+    1cb0:	ea000003 	b	1cc4 <_Z5Shellc+0x578>
+    1cb4:	e59f4270 	ldr	r4, [pc, #624]	; 1f2c <_Z5Shellc+0x7e0>
+    1cb8:	e5940000 	ldr	r0, [r4]
+    1cbc:	e5d0100f 	ldrb	r1, [r0, #15]
+    1cc0:	e2411001 	sub	r1, r1, #1
+    1cc4:	ebfffffe 	bl	0 <_ZN6TMrf2410SetDumpingEi>
+    1cc8:	e5943000 	ldr	r3, [r4]
+    1ccc:	e59f0330 	ldr	r0, [pc, #816]	; 2004 <_Z5Shellc+0x8b8>
+    1cd0:	e5d3100f 	ldrb	r1, [r3, #15]
+    1cd4:	ea000056 	b	1e34 <_Z5Shellc+0x6e8>
+    1cd8:	e3a00001 	mov	r0, #1
+    1cdc:	ebfffffe 	bl	16fc <_Z12PilotSetModeb>
+    1ce0:	e59f0320 	ldr	r0, [pc, #800]	; 2008 <_Z5Shellc+0x8bc>
+    1ce4:	ea000089 	b	1f10 <_Z5Shellc+0x7c4>
+    1ce8:	e3a00000 	mov	r0, #0
+    1cec:	ebfffffe 	bl	16fc <_Z12PilotSetModeb>
+    1cf0:	e59f0314 	ldr	r0, [pc, #788]	; 200c <_Z5Shellc+0x8c0>
+    1cf4:	ea000085 	b	1f10 <_Z5Shellc+0x7c4>
+    1cf8:	e59f0310 	ldr	r0, [pc, #784]	; 2010 <_Z5Shellc+0x8c4>
+    1cfc:	ebfffffe 	bl	0 <puts>
+    1d00:	e3a00001 	mov	r0, #1
+    1d04:	ea000002 	b	1d14 <_Z5Shellc+0x5c8>
+    1d08:	e59f0304 	ldr	r0, [pc, #772]	; 2014 <_Z5Shellc+0x8c8>
+    1d0c:	ebfffffe 	bl	0 <puts>
+    1d10:	e3a00000 	mov	r0, #0
+    1d14:	ebfffffe 	bl	0 <_ZN9TUsbClass17SetHdConnectStateEb>
+    1d18:	ea00007d 	b	1f14 <_Z5Shellc+0x7c8>
+    1d1c:	e59f4274 	ldr	r4, [pc, #628]	; 1f98 <_Z5Shellc+0x84c>
+    1d20:	e5d43022 	ldrb	r3, [r4, #34]	; 0x22
+    1d24:	e2733001 	rsbs	r3, r3, #1
+    1d28:	33a03000 	movcc	r3, #0
+    1d2c:	e5c43022 	strb	r3, [r4, #34]	; 0x22
+    1d30:	e3a000fa 	mov	r0, #250	; 0xfa
+    1d34:	ebfffffe 	bl	570 <wait>
+    1d38:	ebfffffe 	bl	0 <WritePcDevCfgData>
+    1d3c:	e5d43022 	ldrb	r3, [r4, #34]	; 0x22
+    1d40:	e3530000 	cmp	r3, #0
+    1d44:	159f327c 	ldrne	r3, [pc, #636]	; 1fc8 <_Z5Shellc+0x87c>
+    1d48:	059f327c 	ldreq	r3, [pc, #636]	; 1fcc <_Z5Shellc+0x880>
+    1d4c:	e59f02c4 	ldr	r0, [pc, #708]	; 2018 <_Z5Shellc+0x8cc>
+    1d50:	e5931000 	ldr	r1, [r3]
+    1d54:	ea000036 	b	1e34 <_Z5Shellc+0x6e8>
+    1d58:	e59f32bc 	ldr	r3, [pc, #700]	; 201c <_Z5Shellc+0x8d0>
+    1d5c:	e5d32000 	ldrb	r2, [r3]
+    1d60:	e2222001 	eor	r2, r2, #1
+    1d64:	e5c32000 	strb	r2, [r3]
+    1d68:	e59f02b0 	ldr	r0, [pc, #688]	; 2020 <_Z5Shellc+0x8d4>
+    1d6c:	e5d31000 	ldrb	r1, [r3]
+    1d70:	ea00002f 	b	1e34 <_Z5Shellc+0x6e8>
+    1d74:	e59f421c 	ldr	r4, [pc, #540]	; 1f98 <_Z5Shellc+0x84c>
+    1d78:	e5d43023 	ldrb	r3, [r4, #35]	; 0x23
+    1d7c:	e2733001 	rsbs	r3, r3, #1
+    1d80:	33a03000 	movcc	r3, #0
+    1d84:	e5c43023 	strb	r3, [r4, #35]	; 0x23
+    1d88:	e3a000fa 	mov	r0, #250	; 0xfa
+    1d8c:	ebfffffe 	bl	570 <wait>
+    1d90:	ebfffffe 	bl	0 <WritePcDevCfgData>
+    1d94:	e5d43023 	ldrb	r3, [r4, #35]	; 0x23
+    1d98:	e3530000 	cmp	r3, #0
+    1d9c:	159f3224 	ldrne	r3, [pc, #548]	; 1fc8 <_Z5Shellc+0x87c>
+    1da0:	059f3224 	ldreq	r3, [pc, #548]	; 1fcc <_Z5Shellc+0x880>
+    1da4:	e59f0278 	ldr	r0, [pc, #632]	; 2024 <_Z5Shellc+0x8d8>
+    1da8:	e5931000 	ldr	r1, [r3]
+    1dac:	ebfffffe 	bl	0 <printf>
+    1db0:	e59f31e0 	ldr	r3, [pc, #480]	; 1f98 <_Z5Shellc+0x84c>
+    1db4:	e3a00002 	mov	r0, #2
+    1db8:	e5d31023 	ldrb	r1, [r3, #35]	; 0x23
+    1dbc:	ebfffffe 	bl	0 <SendErrNotifyMsg1>
+    1dc0:	ea000053 	b	1f14 <_Z5Shellc+0x7c8>
+    1dc4:	e59f425c 	ldr	r4, [pc, #604]	; 2028 <_Z5Shellc+0x8dc>
+    1dc8:	e5940000 	ldr	r0, [r4]
+    1dcc:	ebfffffe 	bl	0 <_ZN8TLM75Dev8ReadTempEv>
+    1dd0:	e5943000 	ldr	r3, [r4]
+    1dd4:	e593000c 	ldr	r0, [r3, #12]
+    1dd8:	ebfffffe 	bl	0 <__extendsfdf2>
+    1ddc:	e1a02001 	mov	r2, r1
+    1de0:	e1a01000 	mov	r1, r0
+    1de4:	e59f0240 	ldr	r0, [pc, #576]	; 202c <_Z5Shellc+0x8e0>
+    1de8:	ebfffffe 	bl	0 <printf>
+    1dec:	ea000048 	b	1f14 <_Z5Shellc+0x7c8>
+    1df0:	e59f3238 	ldr	r3, [pc, #568]	; 2030 <_Z5Shellc+0x8e4>
+    1df4:	e5930000 	ldr	r0, [r3]
+    1df8:	e3500000 	cmp	r0, #0
+    1dfc:	0a000044 	beq	1f14 <_Z5Shellc+0x7c8>
+    1e00:	e3a01000 	mov	r1, #0
+    1e04:	ebfffffe 	bl	0 <_ZN8TPcf857410SetOutputsEh>
+    1e08:	e1a01000 	mov	r1, r0
+    1e0c:	e59f0220 	ldr	r0, [pc, #544]	; 2034 <_Z5Shellc+0x8e8>
+    1e10:	ea000007 	b	1e34 <_Z5Shellc+0x6e8>
+    1e14:	e59f3214 	ldr	r3, [pc, #532]	; 2030 <_Z5Shellc+0x8e4>
+    1e18:	e5930000 	ldr	r0, [r3]
+    1e1c:	e3500000 	cmp	r0, #0
+    1e20:	0a00003b 	beq	1f14 <_Z5Shellc+0x7c8>
+    1e24:	e3a010ff 	mov	r1, #255	; 0xff
+    1e28:	ebfffffe 	bl	0 <_ZN8TPcf857410SetOutputsEh>
+    1e2c:	e1a01000 	mov	r1, r0
+    1e30:	e59f0200 	ldr	r0, [pc, #512]	; 2038 <_Z5Shellc+0x8ec>
+    1e34:	ebfffffe 	bl	0 <printf>
+    1e38:	ea000035 	b	1f14 <_Z5Shellc+0x7c8>
+    1e3c:	ebfffffe 	bl	9ac <_Z6shHeapv>
+    1e40:	ea000033 	b	1f14 <_Z5Shellc+0x7c8>
+    1e44:	ebfffffe 	bl	594 <doAbort>
+    1e48:	ea000031 	b	1f14 <_Z5Shellc+0x7c8>
+    1e4c:	e59f01e8 	ldr	r0, [pc, #488]	; 203c <_Z5Shellc+0x8f0>
+    1e50:	ebfffffe 	bl	0 <puts>
+    1e54:	e59f01e4 	ldr	r0, [pc, #484]	; 2040 <_Z5Shellc+0x8f4>
+    1e58:	ebfffffe 	bl	0 <puts>
+    1e5c:	e59f01e0 	ldr	r0, [pc, #480]	; 2044 <_Z5Shellc+0x8f8>
+    1e60:	ebfffffe 	bl	0 <puts>
+    1e64:	e59f01dc 	ldr	r0, [pc, #476]	; 2048 <_Z5Shellc+0x8fc>
+    1e68:	ebfffffe 	bl	0 <puts>
+    1e6c:	e59f01d8 	ldr	r0, [pc, #472]	; 204c <_Z5Shellc+0x900>
+    1e70:	ebfffffe 	bl	0 <puts>
+    1e74:	e59f01d4 	ldr	r0, [pc, #468]	; 2050 <_Z5Shellc+0x904>
+    1e78:	ebfffffe 	bl	0 <puts>
+    1e7c:	e59f01d0 	ldr	r0, [pc, #464]	; 2054 <_Z5Shellc+0x908>
+    1e80:	ebfffffe 	bl	0 <puts>
+    1e84:	e59f01cc 	ldr	r0, [pc, #460]	; 2058 <_Z5Shellc+0x90c>
+    1e88:	ebfffffe 	bl	0 <puts>
+    1e8c:	e59f01c8 	ldr	r0, [pc, #456]	; 205c <_Z5Shellc+0x910>
+    1e90:	ebfffffe 	bl	0 <puts>
+    1e94:	e59f01c4 	ldr	r0, [pc, #452]	; 2060 <_Z5Shellc+0x914>
+    1e98:	ebfffffe 	bl	0 <puts>
+    1e9c:	e59f01c0 	ldr	r0, [pc, #448]	; 2064 <_Z5Shellc+0x918>
+    1ea0:	ebfffffe 	bl	0 <puts>
+    1ea4:	e59f01bc 	ldr	r0, [pc, #444]	; 2068 <_Z5Shellc+0x91c>
+    1ea8:	ebfffffe 	bl	0 <puts>
+    1eac:	e59f01b8 	ldr	r0, [pc, #440]	; 206c <_Z5Shellc+0x920>
+    1eb0:	ebfffffe 	bl	0 <puts>
+    1eb4:	e59f01b4 	ldr	r0, [pc, #436]	; 2070 <_Z5Shellc+0x924>
+    1eb8:	ebfffffe 	bl	0 <puts>
+    1ebc:	e59f01b0 	ldr	r0, [pc, #432]	; 2074 <_Z5Shellc+0x928>
+    1ec0:	ebfffffe 	bl	0 <puts>
+    1ec4:	e59f01ac 	ldr	r0, [pc, #428]	; 2078 <_Z5Shellc+0x92c>
+    1ec8:	ebfffffe 	bl	0 <puts>
+    1ecc:	e59f01a8 	ldr	r0, [pc, #424]	; 207c <_Z5Shellc+0x930>
+    1ed0:	ebfffffe 	bl	0 <puts>
+    1ed4:	e59f01a4 	ldr	r0, [pc, #420]	; 2080 <_Z5Shellc+0x934>
+    1ed8:	ebfffffe 	bl	0 <puts>
+    1edc:	e59f01a0 	ldr	r0, [pc, #416]	; 2084 <_Z5Shellc+0x938>
+    1ee0:	ebfffffe 	bl	0 <puts>
+    1ee4:	e59f019c 	ldr	r0, [pc, #412]	; 2088 <_Z5Shellc+0x93c>
+    1ee8:	ebfffffe 	bl	0 <puts>
+    1eec:	e59f0198 	ldr	r0, [pc, #408]	; 208c <_Z5Shellc+0x940>
+    1ef0:	ebfffffe 	bl	0 <puts>
+    1ef4:	e59f0194 	ldr	r0, [pc, #404]	; 2090 <_Z5Shellc+0x944>
+    1ef8:	ebfffffe 	bl	0 <puts>
+    1efc:	e59f0190 	ldr	r0, [pc, #400]	; 2094 <_Z5Shellc+0x948>
+    1f00:	ebfffffe 	bl	0 <puts>
+    1f04:	e59f018c 	ldr	r0, [pc, #396]	; 2098 <_Z5Shellc+0x94c>
+    1f08:	ebfffffe 	bl	0 <puts>
+    1f0c:	e59f0188 	ldr	r0, [pc, #392]	; 209c <_Z5Shellc+0x950>
+    1f10:	ebfffffe 	bl	0 <puts>
+    1f14:	e3a0003e 	mov	r0, #62	; 0x3e
+    1f18:	ebfffffe 	bl	0 <putchar>
+    1f1c:	e28dd028 	add	sp, sp, #40	; 0x28
+    1f20:	e8bd8030 	pop	{r4, r5, pc}
+    1f24:	00000016 	.word	0x00000016
+    1f28:	000001b4 	.word	0x000001b4
+	...
+    1f38:	000001bc 	.word	0x000001bc
+    1f3c:	00000000 	.word	0x00000000
+    1f40:	000001cc 	.word	0x000001cc
+    1f44:	00000000 	.word	0x00000000
+    1f48:	000001d8 	.word	0x000001d8
+    1f4c:	00000000 	.word	0x00000000
+    1f50:	000001ec 	.word	0x000001ec
+	...
+    1f5c:	0000020c 	.word	0x0000020c
+    1f60:	0000021c 	.word	0x0000021c
+    1f64:	00000230 	.word	0x00000230
+    1f68:	00000240 	.word	0x00000240
+	...
+    1f74:	00000250 	.word	0x00000250
+	...
+    1f80:	0000026c 	.word	0x0000026c
+    1f84:	00000288 	.word	0x00000288
+    1f88:	00000298 	.word	0x00000298
+    1f8c:	000002ac 	.word	0x000002ac
+    1f90:	000002c0 	.word	0x000002c0
+	...
+    1f9c:	000002d0 	.word	0x000002d0
+    1fa0:	000002e4 	.word	0x000002e4
+    1fa4:	000002f4 	.word	0x000002f4
+    1fa8:	0000030c 	.word	0x0000030c
+    1fac:	00000328 	.word	0x00000328
+    1fb0:	00000348 	.word	0x00000348
+    1fb4:	00000368 	.word	0x00000368
+    1fb8:	00000388 	.word	0x00000388
+    1fbc:	000003ac 	.word	0x000003ac
+    1fc0:	000003d0 	.word	0x000003d0
+    1fc4:	000003f4 	.word	0x000003f4
+	...
+    1fd0:	00000418 	.word	0x00000418
+    1fd4:	00000438 	.word	0x00000438
+    1fd8:	00000460 	.word	0x00000460
+    1fdc:	00000488 	.word	0x00000488
+    1fe0:	000004b0 	.word	0x000004b0
+    1fe4:	000004d0 	.word	0x000004d0
+    1fe8:	000004e0 	.word	0x000004e0
+    1fec:	000004f0 	.word	0x000004f0
+    1ff0:	00000500 	.word	0x00000500
+    1ff4:	00000510 	.word	0x00000510
+    1ff8:	0000051c 	.word	0x0000051c
+    1ffc:	00000528 	.word	0x00000528
+    2000:	00000534 	.word	0x00000534
+    2004:	00000540 	.word	0x00000540
+    2008:	00000568 	.word	0x00000568
+    200c:	00000598 	.word	0x00000598
+    2010:	000005b4 	.word	0x000005b4
+    2014:	000005c8 	.word	0x000005c8
+    2018:	000005dc 	.word	0x000005dc
+    201c:	00000000 	.word	0x00000000
+    2020:	000005f0 	.word	0x000005f0
+    2024:	00000608 	.word	0x00000608
+    2028:	00000000 	.word	0x00000000
+    202c:	00000620 	.word	0x00000620
+    2030:	00000000 	.word	0x00000000
+    2034:	0000062c 	.word	0x0000062c
+    2038:	00000648 	.word	0x00000648
+    203c:	00000664 	.word	0x00000664
+    2040:	00000678 	.word	0x00000678
+    2044:	0000068c 	.word	0x0000068c
+    2048:	0000069c 	.word	0x0000069c
+    204c:	000006ac 	.word	0x000006ac
+    2050:	000006b8 	.word	0x000006b8
+    2054:	000006cc 	.word	0x000006cc
+    2058:	000006d8 	.word	0x000006d8
+    205c:	000006f4 	.word	0x000006f4
+    2060:	00000708 	.word	0x00000708
+    2064:	0000072c 	.word	0x0000072c
+    2068:	00000744 	.word	0x00000744
+    206c:	0000076c 	.word	0x0000076c
+    2070:	00000798 	.word	0x00000798
+    2074:	000007ac 	.word	0x000007ac
+    2078:	000007bc 	.word	0x000007bc
+    207c:	000007cc 	.word	0x000007cc
+    2080:	000007fc 	.word	0x000007fc
+    2084:	00000820 	.word	0x00000820
+    2088:	0000083c 	.word	0x0000083c
+    208c:	00000870 	.word	0x00000870
+    2090:	00000884 	.word	0x00000884
+    2094:	0000089c 	.word	0x0000089c
+    2098:	000008b4 	.word	0x000008b4
+    209c:	000008c8 	.word	0x000008c8
+
+000020a0 <_Z6Buzzeri>:
+    20a0:	e59f3008 	ldr	r3, [pc, #8]	; 20b0 <_Z6Buzzeri+0x10>
+    20a4:	e5830000 	str	r0, [r3]
+    20a8:	e3a00001 	mov	r0, #1
+    20ac:	eafffffe 	b	0 <setBuzzer>
+    20b0:	00000258 	.word	0x00000258
+
+000020b4 <GlProceedMsg>:
+    20b4:	e92d41f0 	push	{r4, r5, r6, r7, r8, lr}
+    20b8:	e24dd018 	sub	sp, sp, #24
+    20bc:	e1a06000 	mov	r6, r0
+    20c0:	e1a07001 	mov	r7, r1
+    20c4:	ebfffffe 	bl	0 <ReplyStdMsg>
+    20c8:	e2508000 	subs	r8, r0, #0
+    20cc:	1a000196 	bne	272c <GlProceedMsg+0x678>
+    20d0:	e5d73001 	ldrb	r3, [r7, #1]
+    20d4:	e3530000 	cmp	r3, #0
+    20d8:	1a000193 	bne	272c <GlProceedMsg+0x678>
+    20dc:	e5d73002 	ldrb	r3, [r7, #2]
+    20e0:	e3530000 	cmp	r3, #0
+    20e4:	0a000190 	beq	272c <GlProceedMsg+0x678>
+    20e8:	e5d72004 	ldrb	r2, [r7, #4]
+    20ec:	e352004f 	cmp	r2, #79	; 0x4f
+    20f0:	0a00006d 	beq	22ac <GlProceedMsg+0x1f8>
+    20f4:	8a000015 	bhi	2150 <GlProceedMsg+0x9c>
+    20f8:	e352003a 	cmp	r2, #58	; 0x3a
+    20fc:	0a00002e 	beq	21bc <GlProceedMsg+0x108>
+    2100:	8a00000a 	bhi	2130 <GlProceedMsg+0x7c>
+    2104:	e352002c 	cmp	r2, #44	; 0x2c
+    2108:	0a000165 	beq	26a4 <GlProceedMsg+0x5f0>
+    210c:	8a000002 	bhi	211c <GlProceedMsg+0x68>
+    2110:	e3520016 	cmp	r2, #22
+    2114:	1a000184 	bne	272c <GlProceedMsg+0x678>
+    2118:	ea000172 	b	26e8 <GlProceedMsg+0x634>
+    211c:	e352002d 	cmp	r2, #45	; 0x2d
+    2120:	0a00016b 	beq	26d4 <GlProceedMsg+0x620>
+    2124:	e352002f 	cmp	r2, #47	; 0x2f
+    2128:	1a00017f 	bne	272c <GlProceedMsg+0x678>
+    212c:	ea00013f 	b	2630 <GlProceedMsg+0x57c>
+    2130:	e352003c 	cmp	r2, #60	; 0x3c
+    2134:	0a000044 	beq	224c <GlProceedMsg+0x198>
+    2138:	3a00002b 	bcc	21ec <GlProceedMsg+0x138>
+    213c:	e3520046 	cmp	r2, #70	; 0x46
+    2140:	0a00005e 	beq	22c0 <GlProceedMsg+0x20c>
+    2144:	e3520047 	cmp	r2, #71	; 0x47
+    2148:	1a000177 	bne	272c <GlProceedMsg+0x678>
+    214c:	ea000070 	b	2314 <GlProceedMsg+0x260>
+    2150:	e352005c 	cmp	r2, #92	; 0x5c
+    2154:	0a0000c1 	beq	2460 <GlProceedMsg+0x3ac>
+    2158:	8a00000a 	bhi	2188 <GlProceedMsg+0xd4>
+    215c:	e3520057 	cmp	r2, #87	; 0x57
+    2160:	0a000097 	beq	23c4 <GlProceedMsg+0x310>
+    2164:	8a000002 	bhi	2174 <GlProceedMsg+0xc0>
+    2168:	e3520055 	cmp	r2, #85	; 0x55
+    216c:	1a00016e 	bne	272c <GlProceedMsg+0x678>
+    2170:	ea000079 	b	235c <GlProceedMsg+0x2a8>
+    2174:	e3520058 	cmp	r2, #88	; 0x58
+    2178:	0a000096 	beq	23d8 <GlProceedMsg+0x324>
+    217c:	e352005a 	cmp	r2, #90	; 0x5a
+    2180:	1a000169 	bne	272c <GlProceedMsg+0x678>
+    2184:	ea0000a4 	b	241c <GlProceedMsg+0x368>
+    2188:	e352005f 	cmp	r2, #95	; 0x5f
+    218c:	0a0000d0 	beq	24d4 <GlProceedMsg+0x420>
+    2190:	8a000004 	bhi	21a8 <GlProceedMsg+0xf4>
+    2194:	e352005d 	cmp	r2, #93	; 0x5d
+    2198:	0a0000b4 	beq	2470 <GlProceedMsg+0x3bc>
+    219c:	e352005e 	cmp	r2, #94	; 0x5e
+    21a0:	1a000161 	bne	272c <GlProceedMsg+0x678>
+    21a4:	ea00010f 	b	25e8 <GlProceedMsg+0x534>
+    21a8:	e3520060 	cmp	r2, #96	; 0x60
+    21ac:	0a0000d0 	beq	24f4 <GlProceedMsg+0x440>
+    21b0:	e352006e 	cmp	r2, #110	; 0x6e
+    21b4:	1a00015c 	bne	272c <GlProceedMsg+0x678>
+    21b8:	ea0000e0 	b	2540 <GlProceedMsg+0x48c>
+    21bc:	e1a00006 	mov	r0, r6
+    21c0:	e1a01007 	mov	r1, r7
+    21c4:	ebfffffe 	bl	0 <InitAnsw>
+    21c8:	e3a03002 	mov	r3, #2
+    21cc:	e5c63006 	strb	r3, [r6, #6]
+    21d0:	e2833004 	add	r3, r3, #4
+    21d4:	e5c63008 	strb	r3, [r6, #8]
+    21d8:	e59f356c 	ldr	r3, [pc, #1388]	; 274c <GlProceedMsg+0x698>
+    21dc:	e5d33010 	ldrb	r3, [r3, #16]
+    21e0:	e3a08001 	mov	r8, #1
+    21e4:	e5c63009 	strb	r3, [r6, #9]
+    21e8:	ea00014f 	b	272c <GlProceedMsg+0x678>
+    21ec:	e59f055c 	ldr	r0, [pc, #1372]	; 2750 <GlProceedMsg+0x69c>
+    21f0:	ebfffffe 	bl	0 <puts>
+    21f4:	e59f3558 	ldr	r3, [pc, #1368]	; 2754 <GlProceedMsg+0x6a0>
+    21f8:	e3a0203b 	mov	r2, #59	; 0x3b
+    21fc:	e5c32000 	strb	r2, [r3]
+    2200:	e59f3550 	ldr	r3, [pc, #1360]	; 2758 <GlProceedMsg+0x6a4>
+    2204:	e5c38000 	strb	r8, [r3]
+    2208:	e59f254c 	ldr	r2, [pc, #1356]	; 275c <GlProceedMsg+0x6a8>
+    220c:	e1d730b8 	ldrh	r3, [r7, #8]
+    2210:	e5c23000 	strb	r3, [r2]
+    2214:	e59fc544 	ldr	ip, [pc, #1348]	; 2760 <GlProceedMsg+0x6ac>
+    2218:	e1d7e0ba 	ldrh	lr, [r7, #10]
+    221c:	e59f3540 	ldr	r3, [pc, #1344]	; 2764 <GlProceedMsg+0x6b0>
+    2220:	e5d24000 	ldrb	r4, [r2]
+    2224:	e1cce0b0 	strh	lr, [ip]
+    2228:	e59fc538 	ldr	ip, [pc, #1336]	; 2768 <GlProceedMsg+0x6b4>
+    222c:	e5930000 	ldr	r0, [r3]
+    2230:	e59f1534 	ldr	r1, [pc, #1332]	; 276c <GlProceedMsg+0x6b8>
+    2234:	e1a02008 	mov	r2, r8
+    2238:	e1a03008 	mov	r3, r8
+    223c:	e88d4010 	stm	sp, {r4, lr}
+    2240:	e58dc008 	str	ip, [sp, #8]
+    2244:	ebfffffe 	bl	0 <_ZN13TModbusMaster12PushBufRdRegEPFbP10TWrRegItemEtjhtPt>
+    2248:	ea000137 	b	272c <GlProceedMsg+0x678>
+    224c:	e59f3500 	ldr	r3, [pc, #1280]	; 2754 <GlProceedMsg+0x6a0>
+    2250:	e5c32000 	strb	r2, [r3]
+    2254:	e59f2500 	ldr	r2, [pc, #1280]	; 275c <GlProceedMsg+0x6a8>
+    2258:	e1d730b8 	ldrh	r3, [r7, #8]
+    225c:	e5c23000 	strb	r3, [r2]
+    2260:	e59f34f8 	ldr	r3, [pc, #1272]	; 2760 <GlProceedMsg+0x6ac>
+    2264:	e1d710ba 	ldrh	r1, [r7, #10]
+    2268:	e1c310b0 	strh	r1, [r3]
+    226c:	e59fc4f4 	ldr	ip, [pc, #1268]	; 2768 <GlProceedMsg+0x6b4>
+    2270:	e1d350b0 	ldrh	r5, [r3]
+    2274:	e1d7e0bc 	ldrh	lr, [r7, #12]
+    2278:	e59f34e4 	ldr	r3, [pc, #1252]	; 2764 <GlProceedMsg+0x6b0>
+    227c:	e5d24000 	ldrb	r4, [r2]
+    2280:	e5930000 	ldr	r0, [r3]
+    2284:	e1cce0b0 	strh	lr, [ip]
+    2288:	e59f14dc 	ldr	r1, [pc, #1244]	; 276c <GlProceedMsg+0x6b8>
+    228c:	e1a02008 	mov	r2, r8
+    2290:	e1a03008 	mov	r3, r8
+    2294:	e88d4030 	stm	sp, {r4, r5, lr}
+    2298:	ebfffffe 	bl	0 <_ZN13TModbusMaster12PushBufWrRegEPFbP10TWrRegItemEtjhtt>
+    229c:	e59f04cc 	ldr	r0, [pc, #1228]	; 2770 <GlProceedMsg+0x6bc>
+    22a0:	e1a01007 	mov	r1, r7
+    22a4:	ebfffffe 	bl	0 <InitAnsw>
+    22a8:	ea00011f 	b	272c <GlProceedMsg+0x678>
+    22ac:	e59f04c0 	ldr	r0, [pc, #1216]	; 2774 <GlProceedMsg+0x6c0>
+    22b0:	ebfffffe 	bl	0 <puts>
+    22b4:	e1a00007 	mov	r0, r7
+    22b8:	ebfffffe 	bl	1084 <_Z12SterFalownikP10TCanUsrMsg>
+    22bc:	ea00011a 	b	272c <GlProceedMsg+0x678>
+    22c0:	e5d74009 	ldrb	r4, [r7, #9]
+    22c4:	e5d75008 	ldrb	r5, [r7, #8]
+    22c8:	ebfffffe 	bl	0 <gettickcount>
+    22cc:	e1a03005 	mov	r3, r5
+    22d0:	e1a01000 	mov	r1, r0
+    22d4:	e1a02004 	mov	r2, r4
+    22d8:	e59f0498 	ldr	r0, [pc, #1176]	; 2778 <GlProceedMsg+0x6c4>
+    22dc:	ebfffffe 	bl	0 <printf>
+    22e0:	e1a01005 	mov	r1, r5
+    22e4:	e1a00004 	mov	r0, r4
+    22e8:	ebfffffe 	bl	2b0 <_Z12OnOffOutputshh>
+    22ec:	e1a01007 	mov	r1, r7
+    22f0:	e1a05000 	mov	r5, r0
+    22f4:	e1a00006 	mov	r0, r6
+    22f8:	ebfffffe 	bl	0 <InitAnsw>
+    22fc:	e3a08001 	mov	r8, #1
+    2300:	e3a03002 	mov	r3, #2
+    2304:	e5c63006 	strb	r3, [r6, #6]
+    2308:	e5c65008 	strb	r5, [r6, #8]
+    230c:	e5c64009 	strb	r4, [r6, #9]
+    2310:	ea000105 	b	272c <GlProceedMsg+0x678>
+    2314:	e5d74008 	ldrb	r4, [r7, #8]
+    2318:	e59f045c 	ldr	r0, [pc, #1116]	; 277c <GlProceedMsg+0x6c8>
+    231c:	e1a01004 	mov	r1, r4
+    2320:	ebfffffe 	bl	0 <printf>
+    2324:	e3540000 	cmp	r4, #0
+    2328:	0a000001 	beq	2334 <GlProceedMsg+0x280>
+    232c:	e3540001 	cmp	r4, #1
+    2330:	1a000001 	bne	233c <GlProceedMsg+0x288>
+    2334:	e1a00004 	mov	r0, r4
+    2338:	ebfffffe 	bl	0 <TurnBusPower>
+    233c:	e1a00006 	mov	r0, r6
+    2340:	e1a01007 	mov	r1, r7
+    2344:	ebfffffe 	bl	0 <InitAnsw>
+    2348:	ebfffffe 	bl	0 <GetBusPower>
+    234c:	e3a03001 	mov	r3, #1
+    2350:	e1a08003 	mov	r8, r3
+    2354:	e5c60008 	strb	r0, [r6, #8]
+    2358:	ea00002d 	b	2414 <GlProceedMsg+0x360>
+    235c:	e5d75009 	ldrb	r5, [r7, #9]
+    2360:	ebfffffe 	bl	bdc <_Z9ReadLampsv>
+    2364:	e5d73008 	ldrb	r3, [r7, #8]
+    2368:	e3530000 	cmp	r3, #0
+    236c:	03a03001 	moveq	r3, #1
+    2370:	e1a04000 	mov	r4, r0
+    2374:	01c03513 	biceq	r3, r0, r3, lsl r5
+    2378:	0a000002 	beq	2388 <GlProceedMsg+0x2d4>
+    237c:	e3530001 	cmp	r3, #1
+    2380:	1a000001 	bne	238c <GlProceedMsg+0x2d8>
+    2384:	e1803513 	orr	r3, r0, r3, lsl r5
+    2388:	e20340ff 	and	r4, r3, #255	; 0xff
+    238c:	e1a00004 	mov	r0, r4
+    2390:	ebfffffe 	bl	c18 <_Z8SetLampsh>
+    2394:	e1a01007 	mov	r1, r7
+    2398:	e1a00006 	mov	r0, r6
+    239c:	ebfffffe 	bl	0 <InitAnsw>
+    23a0:	e1a03554 	asr	r3, r4, r5
+    23a4:	e5d71009 	ldrb	r1, [r7, #9]
+    23a8:	e2033001 	and	r3, r3, #1
+    23ac:	e3a02002 	mov	r2, #2
+    23b0:	e3a08001 	mov	r8, #1
+    23b4:	e5c62006 	strb	r2, [r6, #6]
+    23b8:	e5c61009 	strb	r1, [r6, #9]
+    23bc:	e5c63008 	strb	r3, [r6, #8]
+    23c0:	ea0000d9 	b	272c <GlProceedMsg+0x678>
+    23c4:	e3a00032 	mov	r0, #50	; 0x32
+    23c8:	ebfffffe 	bl	20a0 <_Z6Buzzeri>
+    23cc:	e59f03ac 	ldr	r0, [pc, #940]	; 2780 <GlProceedMsg+0x6cc>
+    23d0:	ebfffffe 	bl	0 <puts>
+    23d4:	ea0000d4 	b	272c <GlProceedMsg+0x678>
+    23d8:	e1a00006 	mov	r0, r6
+    23dc:	e1a01007 	mov	r1, r7
+    23e0:	ebfffffe 	bl	0 <InitAnsw>
+    23e4:	e5d73005 	ldrb	r3, [r7, #5]
+    23e8:	e3530000 	cmp	r3, #0
+    23ec:	1a0000cd 	bne	2728 <GlProceedMsg+0x674>
+    23f0:	e5d70008 	ldrb	r0, [r7, #8]
+    23f4:	e2500000 	subs	r0, r0, #0
+    23f8:	13a00001 	movne	r0, #1
+    23fc:	ebfffffe 	bl	16fc <_Z12PilotSetModeb>
+    2400:	e59f337c 	ldr	r3, [pc, #892]	; 2784 <GlProceedMsg+0x6d0>
+    2404:	e5d32000 	ldrb	r2, [r3]
+    2408:	e3a03001 	mov	r3, #1
+    240c:	e5c62008 	strb	r2, [r6, #8]
+    2410:	e1a08003 	mov	r8, r3
+    2414:	e5c63006 	strb	r3, [r6, #6]
+    2418:	ea0000c3 	b	272c <GlProceedMsg+0x678>
+    241c:	e5d73005 	ldrb	r3, [r7, #5]
+    2420:	e3530001 	cmp	r3, #1
+    2424:	13a08001 	movne	r8, #1
+    2428:	1a0000c4 	bne	2740 <GlProceedMsg+0x68c>
+    242c:	e5d7c00b 	ldrb	ip, [r7, #11]
+    2430:	e5d7e00c 	ldrb	lr, [r7, #12]
+    2434:	e5d7400d 	ldrb	r4, [r7, #13]
+    2438:	e5d71008 	ldrb	r1, [r7, #8]
+    243c:	e5d72009 	ldrb	r2, [r7, #9]
+    2440:	e5d7300a 	ldrb	r3, [r7, #10]
+    2444:	e59f033c 	ldr	r0, [pc, #828]	; 2788 <GlProceedMsg+0x6d4>
+    2448:	e88d5000 	stm	sp, {ip, lr}
+    244c:	e58d4008 	str	r4, [sp, #8]
+    2450:	ebfffffe 	bl	0 <printf>
+    2454:	e2870008 	add	r0, r7, #8
+    2458:	ebfffffe 	bl	16c4 <_Z14StartPilotSendPh>
+    245c:	ea0000b2 	b	272c <GlProceedMsg+0x678>
+    2460:	e59f3324 	ldr	r3, [pc, #804]	; 278c <GlProceedMsg+0x6d8>
+    2464:	e5930000 	ldr	r0, [r3]
+    2468:	ebfffffe 	bl	0 <_ZN13TZigBeeDevice6doScanEv>
+    246c:	ea0000ae 	b	272c <GlProceedMsg+0x678>
+    2470:	e59f3314 	ldr	r3, [pc, #788]	; 278c <GlProceedMsg+0x6d8>
+    2474:	e5d72009 	ldrb	r2, [r7, #9]
+    2478:	e5930000 	ldr	r0, [r3]
+    247c:	e5d71008 	ldrb	r1, [r7, #8]
+    2480:	e5d7300a 	ldrb	r3, [r7, #10]
+    2484:	ebfffffe 	bl	0 <_ZN13TZigBeeDevice17doOnOffDeviceTypeEhhh>
+    2488:	e1a01007 	mov	r1, r7
+    248c:	e1a04800 	lsl	r4, r0, #16
+    2490:	e1a00006 	mov	r0, r6
+    2494:	ebfffffe 	bl	0 <InitAnsw>
+    2498:	e5d73008 	ldrb	r3, [r7, #8]
+    249c:	e5c63008 	strb	r3, [r6, #8]
+    24a0:	e5d73009 	ldrb	r3, [r7, #9]
+    24a4:	e1a04824 	lsr	r4, r4, #16
+    24a8:	e2532000 	subs	r2, r3, #0
+    24ac:	13a02001 	movne	r2, #1
+    24b0:	e3540000 	cmp	r4, #0
+    24b4:	13a02000 	movne	r2, #0
+    24b8:	e2644000 	rsb	r4, r4, #0
+    24bc:	e3a03002 	mov	r3, #2
+    24c0:	e3a08001 	mov	r8, #1
+    24c4:	e5c63006 	strb	r3, [r6, #6]
+    24c8:	e5c62009 	strb	r2, [r6, #9]
+    24cc:	e5c6400a 	strb	r4, [r6, #10]
+    24d0:	ea000095 	b	272c <GlProceedMsg+0x678>
+    24d4:	e59f32b0 	ldr	r3, [pc, #688]	; 278c <GlProceedMsg+0x6d8>
+    24d8:	e1a01006 	mov	r1, r6
+    24dc:	e5930000 	ldr	r0, [r3]
+    24e0:	e1a02007 	mov	r2, r7
+    24e4:	ebfffffe 	bl	0 <_ZN13TZigBeeDevice13CanSendParamsEP10TCanUsrMsgS1_>
+    24e8:	e2508000 	subs	r8, r0, #0
+    24ec:	aa00008e 	bge	272c <GlProceedMsg+0x678>
+    24f0:	ea000033 	b	25c4 <GlProceedMsg+0x510>
+    24f4:	e5d72009 	ldrb	r2, [r7, #9]
+    24f8:	e3520063 	cmp	r2, #99	; 0x63
+    24fc:	8a000007 	bhi	2520 <GlProceedMsg+0x46c>
+    2500:	e59f3284 	ldr	r3, [pc, #644]	; 278c <GlProceedMsg+0x6d8>
+    2504:	e5d71008 	ldrb	r1, [r7, #8]
+    2508:	e5930000 	ldr	r0, [r3]
+    250c:	e3a0c001 	mov	ip, #1
+    2510:	e597300c 	ldr	r3, [r7, #12]
+    2514:	e58dc000 	str	ip, [sp]
+    2518:	ebfffffe 	bl	0 <_ZN13TZigBeeDevice13doStartKalibrEhhfb>
+    251c:	ea000082 	b	272c <GlProceedMsg+0x678>
+    2520:	e3520064 	cmp	r2, #100	; 0x64
+    2524:	1a000080 	bne	272c <GlProceedMsg+0x678>
+    2528:	e59f325c 	ldr	r3, [pc, #604]	; 278c <GlProceedMsg+0x6d8>
+    252c:	e5d71008 	ldrb	r1, [r7, #8]
+    2530:	e5930000 	ldr	r0, [r3]
+    2534:	e5d7200a 	ldrb	r2, [r7, #10]
+    2538:	ebfffffe 	bl	0 <_ZN13TZigBeeDevice15doSetDevDumpingEhh>
+    253c:	ea00007a 	b	272c <GlProceedMsg+0x678>
+    2540:	e59f3244 	ldr	r3, [pc, #580]	; 278c <GlProceedMsg+0x6d8>
+    2544:	e28d800c 	add	r8, sp, #12
+    2548:	e5930000 	ldr	r0, [r3]
+    254c:	e5d71008 	ldrb	r1, [r7, #8]
+    2550:	e1a02008 	mov	r2, r8
+    2554:	ebfffffe 	bl	0 <_ZN13TZigBeeDevice10GetSoftVerEhP4TVer>
+    2558:	e3500000 	cmp	r0, #0
+    255c:	0a000018 	beq	25c4 <GlProceedMsg+0x510>
+    2560:	e1a00006 	mov	r0, r6
+    2564:	e1a01007 	mov	r1, r7
+    2568:	ebfffffe 	bl	0 <InitAnsw>
+    256c:	e5d73008 	ldrb	r3, [r7, #8]
+    2570:	e5c63008 	strb	r3, [r6, #8]
+    2574:	e1dd31b4 	ldrh	r3, [sp, #20]
+    2578:	e1c630bc 	strh	r3, [r6, #12]
+    257c:	e1dd11b6 	ldrh	r1, [sp, #22]
+    2580:	e2864010 	add	r4, r6, #16
+    2584:	e3a05008 	mov	r5, #8
+    2588:	e1c610be 	strh	r1, [r6, #14]
+    258c:	e1a00004 	mov	r0, r4
+    2590:	e1a01007 	mov	r1, r7
+    2594:	e5c65006 	strb	r5, [r6, #6]
+    2598:	ebfffffe 	bl	0 <InitAnsw>
+    259c:	e5d72008 	ldrb	r2, [r7, #8]
+    25a0:	e3a03001 	mov	r3, #1
+    25a4:	e1a00008 	mov	r0, r8
+    25a8:	e5c43005 	strb	r3, [r4, #5]
+    25ac:	e5c42008 	strb	r2, [r4, #8]
+    25b0:	ebfffffe 	bl	0 <PackTime>
+    25b4:	e3a08002 	mov	r8, #2
+    25b8:	e5c45006 	strb	r5, [r4, #6]
+    25bc:	e584000c 	str	r0, [r4, #12]
+    25c0:	ea000059 	b	272c <GlProceedMsg+0x678>
+    25c4:	e1a00006 	mov	r0, r6
+    25c8:	e1a01007 	mov	r1, r7
+    25cc:	ebfffffe 	bl	0 <InitAnsw>
+    25d0:	e3a02001 	mov	r2, #1
+    25d4:	e3e03000 	mvn	r3, #0
+    25d8:	e1a08002 	mov	r8, r2
+    25dc:	e5c63008 	strb	r3, [r6, #8]
+    25e0:	e5c62006 	strb	r2, [r6, #6]
+    25e4:	ea000050 	b	272c <GlProceedMsg+0x678>
+    25e8:	e59f319c 	ldr	r3, [pc, #412]	; 278c <GlProceedMsg+0x6d8>
+    25ec:	e5d71008 	ldrb	r1, [r7, #8]
+    25f0:	e5930000 	ldr	r0, [r3]
+    25f4:	ebfffffe 	bl	0 <_ZN13TZigBeeDevice10doRdStatusEh>
+    25f8:	e1a00800 	lsl	r0, r0, #16
+    25fc:	e1b04820 	lsrs	r4, r0, #16
+    2600:	0a000049 	beq	272c <GlProceedMsg+0x678>
+    2604:	e1a01007 	mov	r1, r7
+    2608:	e1a00006 	mov	r0, r6
+    260c:	ebfffffe 	bl	0 <InitAnsw>
+    2610:	e5d73008 	ldrb	r3, [r7, #8]
+    2614:	e2641000 	rsb	r1, r4, #0
+    2618:	e3a02002 	mov	r2, #2
+    261c:	e3a08001 	mov	r8, #1
+    2620:	e5c62006 	strb	r2, [r6, #6]
+    2624:	e5c63008 	strb	r3, [r6, #8]
+    2628:	e5c61009 	strb	r1, [r6, #9]
+    262c:	ea00003e 	b	272c <GlProceedMsg+0x678>
+    2630:	ebfffffe 	bl	0 <gettickcount>
+    2634:	e59f3154 	ldr	r3, [pc, #340]	; 2790 <GlProceedMsg+0x6dc>
+    2638:	e5d33000 	ldrb	r3, [r3]
+    263c:	e3530000 	cmp	r3, #0
+    2640:	e59f314c 	ldr	r3, [pc, #332]	; 2794 <GlProceedMsg+0x6e0>
+    2644:	e59f414c 	ldr	r4, [pc, #332]	; 2798 <GlProceedMsg+0x6e4>
+    2648:	e5830000 	str	r0, [r3]
+    264c:	e59f3148 	ldr	r3, [pc, #328]	; 279c <GlProceedMsg+0x6e8>
+    2650:	e5840000 	str	r0, [r4]
+    2654:	e5c38000 	strb	r8, [r3]
+    2658:	1a000003 	bne	266c <GlProceedMsg+0x5b8>
+    265c:	e1a00006 	mov	r0, r6
+    2660:	e1a01007 	mov	r1, r7
+    2664:	ebfffffe 	bl	0 <InitAnsw>
+    2668:	e3a08001 	mov	r8, #1
+    266c:	e59f30d8 	ldr	r3, [pc, #216]	; 274c <GlProceedMsg+0x698>
+    2670:	e5d33023 	ldrb	r3, [r3, #35]	; 0x23
+    2674:	e3530000 	cmp	r3, #0
+    2678:	0a000005 	beq	2694 <GlProceedMsg+0x5e0>
+    267c:	e59f311c 	ldr	r3, [pc, #284]	; 27a0 <GlProceedMsg+0x6ec>
+    2680:	e5941000 	ldr	r1, [r4]
+    2684:	e5933000 	ldr	r3, [r3]
+    2688:	e59f0114 	ldr	r0, [pc, #276]	; 27a4 <GlProceedMsg+0x6f0>
+    268c:	e0631001 	rsb	r1, r3, r1
+    2690:	ebfffffe 	bl	0 <printf>
+    2694:	e5942000 	ldr	r2, [r4]
+    2698:	e59f3100 	ldr	r3, [pc, #256]	; 27a0 <GlProceedMsg+0x6ec>
+    269c:	e5832000 	str	r2, [r3]
+    26a0:	ea000021 	b	272c <GlProceedMsg+0x678>
+    26a4:	e5d73008 	ldrb	r3, [r7, #8]
+    26a8:	e59f20f8 	ldr	r2, [pc, #248]	; 27a8 <GlProceedMsg+0x6f4>
+    26ac:	e2533000 	subs	r3, r3, #0
+    26b0:	13a03001 	movne	r3, #1
+    26b4:	e1a01003 	mov	r1, r3
+    26b8:	e5c23000 	strb	r3, [r2]
+    26bc:	e59f00e8 	ldr	r0, [pc, #232]	; 27ac <GlProceedMsg+0x6f8>
+    26c0:	ebfffffe 	bl	0 <printf>
+    26c4:	e1a00006 	mov	r0, r6
+    26c8:	e1a01007 	mov	r1, r7
+    26cc:	ebfffffe 	bl	0 <InitAnsw>
+    26d0:	ea000014 	b	2728 <GlProceedMsg+0x674>
+    26d4:	e59f30d4 	ldr	r3, [pc, #212]	; 27b0 <GlProceedMsg+0x6fc>
+    26d8:	e1a01007 	mov	r1, r7
+    26dc:	e5930000 	ldr	r0, [r3]
+    26e0:	ebfffffe 	bl	0 <_ZN7TKeyLog10ProceedMsgEP10TCanUsrMsg>
+    26e4:	ea00000f 	b	2728 <GlProceedMsg+0x674>
+    26e8:	e59f40c4 	ldr	r4, [pc, #196]	; 27b4 <GlProceedMsg+0x700>
+    26ec:	e5d71008 	ldrb	r1, [r7, #8]
+    26f0:	e59f00c0 	ldr	r0, [pc, #192]	; 27b8 <GlProceedMsg+0x704>
+    26f4:	ebfffffe 	bl	0 <printf>
+    26f8:	e1a00006 	mov	r0, r6
+    26fc:	e1a01007 	mov	r1, r7
+    2700:	ebfffffe 	bl	0 <InitAnsw>
+    2704:	e5940000 	ldr	r0, [r4]
+    2708:	e5d71008 	ldrb	r1, [r7, #8]
+    270c:	ebfffffe 	bl	0 <_ZN11TDataStream17setUsbProtocolVerEh>
+    2710:	e5c60009 	strb	r0, [r6, #9]
+    2714:	e5943000 	ldr	r3, [r4]
+    2718:	e5d32008 	ldrb	r2, [r3, #8]
+    271c:	e3a03002 	mov	r3, #2
+    2720:	e5c63006 	strb	r3, [r6, #6]
+    2724:	e5c62008 	strb	r2, [r6, #8]
+    2728:	e3a08001 	mov	r8, #1
+    272c:	e5d73004 	ldrb	r3, [r7, #4]
+    2730:	e3530035 	cmp	r3, #53	; 0x35
+    2734:	059f3050 	ldreq	r3, [pc, #80]	; 278c <GlProceedMsg+0x6d8>
+    2738:	05930000 	ldreq	r0, [r3]
+    273c:	0bfffffe 	bleq	0 <_ZN13TZigBeeDevice11doSynchTimeEv>
+    2740:	e1a00008 	mov	r0, r8
+    2744:	e28dd018 	add	sp, sp, #24
+    2748:	e8bd81f0 	pop	{r4, r5, r6, r7, r8, pc}
+    274c:	00000000 	.word	0x00000000
+    2750:	000008d4 	.word	0x000008d4
+	...
+    2774:	000008e4 	.word	0x000008e4
+    2778:	000008f4 	.word	0x000008f4
+    277c:	00000918 	.word	0x00000918
+    2780:	00000934 	.word	0x00000934
+    2784:	00000000 	.word	0x00000000
+    2788:	0000093c 	.word	0x0000093c
+	...
+    27a4:	00000968 	.word	0x00000968
+    27a8:	00000000 	.word	0x00000000
+    27ac:	00000970 	.word	0x00000970
+	...
+    27b8:	00000988 	.word	0x00000988
+
+000027bc <_Z9PilotTickv>:
+    27bc:	e92d4030 	push	{r4, r5, lr}
+    27c0:	e59f4104 	ldr	r4, [pc, #260]	; 28cc <_Z9PilotTickv+0x110>
+    27c4:	e24dd010 	sub	sp, sp, #16
+    27c8:	e5940000 	ldr	r0, [r4]
+    27cc:	ebfffffe 	bl	0 <_ZN7TRfm12b4tickEv>
+    27d0:	e5943000 	ldr	r3, [r4]
+    27d4:	e2831058 	add	r1, r3, #88	; 0x58
+    27d8:	e5d33038 	ldrb	r3, [r3, #56]	; 0x38
+    27dc:	e3530000 	cmp	r3, #0
+    27e0:	e3a02006 	mov	r2, #6
+    27e4:	e59f00e4 	ldr	r0, [pc, #228]	; 28d0 <_Z9PilotTickv+0x114>
+    27e8:	e59f50e4 	ldr	r5, [pc, #228]	; 28d4 <_Z9PilotTickv+0x118>
+    27ec:	0a000007 	beq	2810 <_Z9PilotTickv+0x54>
+    27f0:	ebfffffe 	bl	0 <memcpy>
+    27f4:	e5942000 	ldr	r2, [r4]
+    27f8:	e3a03000 	mov	r3, #0
+    27fc:	e5c23038 	strb	r3, [r2, #56]	; 0x38
+    2800:	ebfffffe 	bl	1560 <_Z15RecivePilotDatav>
+    2804:	e3500000 	cmp	r0, #0
+    2808:	e3a00032 	mov	r0, #50	; 0x32
+    280c:	1bfffffe 	blne	20a0 <_Z6Buzzeri>
+    2810:	e5953000 	ldr	r3, [r5]
+    2814:	e3530000 	cmp	r3, #0
+    2818:	0a00001d 	beq	2894 <_Z9PilotTickv+0xd8>
+    281c:	ebfffffe 	bl	0 <gettickcount>
+    2820:	e5953000 	ldr	r3, [r5]
+    2824:	e59f10a4 	ldr	r1, [pc, #164]	; 28d0 <_Z9PilotTickv+0x114>
+    2828:	e0633000 	rsb	r3, r3, r0
+    282c:	e3530064 	cmp	r3, #100	; 0x64
+    2830:	e3a0c000 	mov	ip, #0
+    2834:	e1a0400d 	mov	r4, sp
+    2838:	e1a00001 	mov	r0, r1
+    283c:	9a000014 	bls	2894 <_Z9PilotTickv+0xd8>
+    2840:	e59f3090 	ldr	r3, [pc, #144]	; 28d8 <_Z9PilotTickv+0x11c>
+    2844:	e5932000 	ldr	r2, [r3]
+    2848:	e3a03013 	mov	r3, #19
+    284c:	e5c13000 	strb	r3, [r1]
+    2850:	e5c12001 	strb	r2, [r1, #1]
+    2854:	e5c1c005 	strb	ip, [r1, #5]
+    2858:	e5c1c002 	strb	ip, [r1, #2]
+    285c:	e5c1c003 	strb	ip, [r1, #3]
+    2860:	e5c1c004 	strb	ip, [r1, #4]
+    2864:	e585c000 	str	ip, [r5]
+    2868:	ebfffffe 	bl	16c4 <_Z14StartPilotSendPh>
+    286c:	e59f0068 	ldr	r0, [pc, #104]	; 28dc <_Z9PilotTickv+0x120>
+    2870:	ebfffffe 	bl	0 <puts>
+    2874:	e1a0000d 	mov	r0, sp
+    2878:	e3a01001 	mov	r1, #1
+    287c:	e3a0205a 	mov	r2, #90	; 0x5a
+    2880:	ebfffffe 	bl	0 <InitMsg>
+    2884:	e59f3054 	ldr	r3, [pc, #84]	; 28e0 <_Z9PilotTickv+0x124>
+    2888:	e1a0100d 	mov	r1, sp
+    288c:	e5930000 	ldr	r0, [r3]
+    2890:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    2894:	e59f2048 	ldr	r2, [pc, #72]	; 28e4 <_Z9PilotTickv+0x128>
+    2898:	e5d23000 	ldrb	r3, [r2]
+    289c:	e3530000 	cmp	r3, #0
+    28a0:	0a000007 	beq	28c4 <_Z9PilotTickv+0x108>
+    28a4:	e59f3020 	ldr	r3, [pc, #32]	; 28cc <_Z9PilotTickv+0x110>
+    28a8:	e5933000 	ldr	r3, [r3]
+    28ac:	e1a00003 	mov	r0, r3
+    28b0:	e5d33057 	ldrb	r3, [r3, #87]	; 0x57
+    28b4:	e20330ff 	and	r3, r3, #255	; 0xff
+    28b8:	e3530000 	cmp	r3, #0
+    28bc:	05c23000 	strbeq	r3, [r2]
+    28c0:	0bfffffe 	bleq	0 <_ZN7TRfm12b12SetAsReciverEv>
+    28c4:	e28dd010 	add	sp, sp, #16
+    28c8:	e8bd8030 	pop	{r4, r5, pc}
+	...
+    28dc:	000009a0 	.word	0x000009a0
+	...
+
+000028e8 <_Z15BusPowerKeyProcv>:
+    28e8:	e92d4070 	push	{r4, r5, r6, lr}
+    28ec:	ebfffffe 	bl	0 <GetBusPowerKey>
+    28f0:	e59f4064 	ldr	r4, [pc, #100]	; 295c <_Z15BusPowerKeyProcv+0x74>
+    28f4:	e59f6064 	ldr	r6, [pc, #100]	; 2960 <_Z15BusPowerKeyProcv+0x78>
+    28f8:	e3500000 	cmp	r0, #0
+    28fc:	05c60000 	strbeq	r0, [r6]
+    2900:	05840000 	streq	r0, [r4]
+    2904:	08bd8070 	popeq	{r4, r5, r6, pc}
+    2908:	e5943000 	ldr	r3, [r4]
+    290c:	e5d65000 	ldrb	r5, [r6]
+    2910:	e2833001 	add	r3, r3, #1
+    2914:	e3550000 	cmp	r5, #0
+    2918:	e5843000 	str	r3, [r4]
+    291c:	18bd8070 	popne	{r4, r5, r6, pc}
+    2920:	ebfffffe 	bl	0 <GetBusPower>
+    2924:	e3500000 	cmp	r0, #0
+    2928:	e5943000 	ldr	r3, [r4]
+    292c:	1a000003 	bne	2940 <_Z15BusPowerKeyProcv+0x58>
+    2930:	e353000a 	cmp	r3, #10
+    2934:	e2800001 	add	r0, r0, #1
+    2938:	d8bd8070 	pople	{r4, r5, r6, pc}
+    293c:	ea000002 	b	294c <_Z15BusPowerKeyProcv+0x64>
+    2940:	e3530002 	cmp	r3, #2
+    2944:	e1a00005 	mov	r0, r5
+    2948:	d8bd8070 	pople	{r4, r5, r6, pc}
+    294c:	ebfffffe 	bl	0 <TurnBusPower>
+    2950:	e3a03001 	mov	r3, #1
+    2954:	e5c63000 	strb	r3, [r6]
+    2958:	e8bd8070 	pop	{r4, r5, r6, pc}
+    295c:	0000026c 	.word	0x0000026c
+    2960:	00000268 	.word	0x00000268
+
+00002964 <TimerIrq>:
+    2964:	e59f00b4 	ldr	r0, [pc, #180]	; 2a20 <TimerIrq+0xbc>
+    2968:	e5903000 	ldr	r3, [r0]
+    296c:	e59f10b0 	ldr	r1, [pc, #176]	; 2a24 <TimerIrq+0xc0>
+    2970:	e2833001 	add	r3, r3, #1
+    2974:	e59f20ac 	ldr	r2, [pc, #172]	; 2a28 <TimerIrq+0xc4>
+    2978:	e3530032 	cmp	r3, #50	; 0x32
+    297c:	e92d4010 	push	{r4, lr}
+    2980:	e1c210b0 	strh	r1, [r2]
+    2984:	e59f40a0 	ldr	r4, [pc, #160]	; 2a2c <TimerIrq+0xc8>
+    2988:	e5803000 	str	r3, [r0]
+    298c:	1a00000a 	bne	29bc <TimerIrq+0x58>
+    2990:	e3a03000 	mov	r3, #0
+    2994:	e5803000 	str	r3, [r0]
+    2998:	ebfffffe 	bl	28e8 <_Z15BusPowerKeyProcv>
+    299c:	e59f208c 	ldr	r2, [pc, #140]	; 2a30 <TimerIrq+0xcc>
+    29a0:	e5d23000 	ldrb	r3, [r2]
+    29a4:	e3530000 	cmp	r3, #0
+    29a8:	e2233001 	eor	r3, r3, #1
+    29ac:	e5c23000 	strb	r3, [r2]
+    29b0:	059f307c 	ldreq	r3, [pc, #124]	; 2a34 <TimerIrq+0xd0>
+    29b4:	03a02001 	moveq	r2, #1
+    29b8:	05c32000 	strbeq	r2, [r3]
+    29bc:	e59f2074 	ldr	r2, [pc, #116]	; 2a38 <TimerIrq+0xd4>
+    29c0:	e5923000 	ldr	r3, [r2]
+    29c4:	e2833001 	add	r3, r3, #1
+    29c8:	e3530ffa 	cmp	r3, #1000	; 0x3e8
+    29cc:	e5823000 	str	r3, [r2]
+    29d0:	02433ffa 	subeq	r3, r3, #1000	; 0x3e8
+    29d4:	05823000 	streq	r3, [r2]
+    29d8:	e5941000 	ldr	r1, [r4]
+    29dc:	059f3058 	ldreq	r3, [pc, #88]	; 2a3c <TimerIrq+0xd8>
+    29e0:	03a02001 	moveq	r2, #1
+    29e4:	05c32000 	strbeq	r2, [r3]
+    29e8:	e3510000 	cmp	r1, #0
+    29ec:	e3a00002 	mov	r0, #2
+    29f0:	0a000006 	beq	2a10 <TimerIrq+0xac>
+    29f4:	ebfffffe 	bl	0 <setBuzzer>
+    29f8:	e5943000 	ldr	r3, [r4]
+    29fc:	e2433001 	sub	r3, r3, #1
+    2a00:	e3530000 	cmp	r3, #0
+    2a04:	e1a00003 	mov	r0, r3
+    2a08:	e5843000 	str	r3, [r4]
+    2a0c:	0bfffffe 	bleq	0 <setBuzzer>
+    2a10:	e59f2028 	ldr	r2, [pc, #40]	; 2a40 <TimerIrq+0xdc>
+    2a14:	e59f300c 	ldr	r3, [pc, #12]	; 2a28 <TimerIrq+0xc4>
+    2a18:	e1c320b0 	strh	r2, [r3]
+    2a1c:	e8bd8010 	pop	{r4, pc}
+    2a20:	00000264 	.word	0x00000264
+    2a24:	00000201 	.word	0x00000201
+    2a28:	00000000 	.word	0x00000000
+    2a2c:	00000258 	.word	0x00000258
+    2a30:	00000260 	.word	0x00000260
+    2a34:	00000000 	.word	0x00000000
+    2a38:	0000025c 	.word	0x0000025c
+    2a3c:	00000000 	.word	0x00000000
+    2a40:	00000202 	.word	0x00000202
+
+00002a44 <main>:
+    2a44:	e92d4ff0 	push	{r4, r5, r6, r7, r8, r9, sl, fp, lr}
+    2a48:	e59f3744 	ldr	r3, [pc, #1860]	; 3194 <main+0x750>
+    2a4c:	e5d33010 	ldrb	r3, [r3, #16]
+    2a50:	e20320ff 	and	r2, r3, #255	; 0xff
+    2a54:	e59f373c 	ldr	r3, [pc, #1852]	; 3198 <main+0x754>
+    2a58:	e1d330b0 	ldrh	r3, [r3]
+    2a5c:	e24dd030 	sub	sp, sp, #48	; 0x30
+    2a60:	e58d300c 	str	r3, [sp, #12]
+    2a64:	e59f3730 	ldr	r3, [pc, #1840]	; 319c <main+0x758>
+    2a68:	e1d330b0 	ldrh	r3, [r3]
+    2a6c:	e58d3008 	str	r3, [sp, #8]
+    2a70:	e59f3728 	ldr	r3, [pc, #1832]	; 31a0 <main+0x75c>
+    2a74:	e59f4728 	ldr	r4, [pc, #1832]	; 31a4 <main+0x760>
+    2a78:	e1d330b0 	ldrh	r3, [r3]
+    2a7c:	e59f6724 	ldr	r6, [pc, #1828]	; 31a8 <main+0x764>
+    2a80:	e58d3004 	str	r3, [sp, #4]
+    2a84:	e1d430b0 	ldrh	r3, [r4]
+    2a88:	e59f171c 	ldr	r1, [pc, #1820]	; 31ac <main+0x768>
+    2a8c:	e58d3018 	str	r3, [sp, #24]
+    2a90:	e1d630b0 	ldrh	r3, [r6]
+    2a94:	e59f5714 	ldr	r5, [pc, #1812]	; 31b0 <main+0x76c>
+    2a98:	e59f0714 	ldr	r0, [pc, #1812]	; 31b4 <main+0x770>
+    2a9c:	e59fc714 	ldr	ip, [pc, #1812]	; 31b8 <main+0x774>
+    2aa0:	e59fe714 	ldr	lr, [pc, #1812]	; 31bc <main+0x778>
+    2aa4:	e58d3014 	str	r3, [sp, #20]
+    2aa8:	e1d130b0 	ldrh	r3, [r1]
+    2aac:	e3520000 	cmp	r2, #0
+    2ab0:	e1d580b0 	ldrh	r8, [r5]
+    2ab4:	e1d0a0b0 	ldrh	sl, [r0]
+    2ab8:	e1dc90b0 	ldrh	r9, [ip]
+    2abc:	e1deb0b0 	ldrh	fp, [lr]
+    2ac0:	e58d3010 	str	r3, [sp, #16]
+    2ac4:	1a000006 	bne	2ae4 <main+0xa0>
+    2ac8:	e1c120b0 	strh	r2, [r1]
+    2acc:	e1c020b0 	strh	r2, [r0]
+    2ad0:	e1cc20b0 	strh	r2, [ip]
+    2ad4:	e1ce20b0 	strh	r2, [lr]
+    2ad8:	e1c420b0 	strh	r2, [r4]
+    2adc:	e1c620b0 	strh	r2, [r6]
+    2ae0:	e1c520b0 	strh	r2, [r5]
+    2ae4:	e3a03c01 	mov	r3, #256	; 0x100
+    2ae8:	e1c530b0 	strh	r3, [r5]
+    2aec:	ebfff54b 	bl	20 <_Z12InitCPPclassv>
+    2af0:	e59f36c8 	ldr	r3, [pc, #1736]	; 31c0 <main+0x77c>
+    2af4:	e1c530b0 	strh	r3, [r5]
+    2af8:	ebfffffe 	bl	0 <PIO_InitializeInterrupts>
+    2afc:	ebfffffe 	bl	0 <InitHAL>
+    2b00:	e59f36bc 	ldr	r3, [pc, #1724]	; 31c4 <main+0x780>
+    2b04:	e59f46bc 	ldr	r4, [pc, #1724]	; 31c8 <main+0x784>
+    2b08:	e3a01001 	mov	r1, #1
+    2b0c:	e1c530b0 	strh	r3, [r5]
+    2b10:	e59f06b4 	ldr	r0, [pc, #1716]	; 31cc <main+0x788>
+    2b14:	ebfffffe 	bl	0 <PIO_Configure>
+    2b18:	e5940000 	ldr	r0, [r4]
+    2b1c:	ebfffffe 	bl	0 <PIO_Set>
+    2b20:	e5940000 	ldr	r0, [r4]
+    2b24:	e280000c 	add	r0, r0, #12
+    2b28:	ebfffffe 	bl	0 <PIO_Set>
+    2b2c:	e59f069c 	ldr	r0, [pc, #1692]	; 31d0 <main+0x78c>
+    2b30:	ebfffffe 	bl	0 <SysSetHeapEnd>
+    2b34:	e59f0698 	ldr	r0, [pc, #1688]	; 31d4 <main+0x790>
+    2b38:	ebfffffe 	bl	0 <SysRegTimerHandler>
+    2b3c:	e59f3694 	ldr	r3, [pc, #1684]	; 31d8 <main+0x794>
+    2b40:	e3a02000 	mov	r2, #0
+    2b44:	e5c32000 	strb	r2, [r3]
+    2b48:	e59f368c 	ldr	r3, [pc, #1676]	; 31dc <main+0x798>
+    2b4c:	e59f168c 	ldr	r1, [pc, #1676]	; 31e0 <main+0x79c>
+    2b50:	e1c530b0 	strh	r3, [r5]
+    2b54:	e3a00b01 	mov	r0, #1024	; 0x400
+    2b58:	ebfffffe 	bl	0 <malloc_nm>
+    2b5c:	e59f3680 	ldr	r3, [pc, #1664]	; 31e4 <main+0x7a0>
+    2b60:	e3a01b01 	mov	r1, #1024	; 0x400
+    2b64:	e5830000 	str	r0, [r3]
+    2b68:	ebfffffe 	bl	0 <SysTermRegisterBuf>
+    2b6c:	e3a03f41 	mov	r3, #260	; 0x104
+    2b70:	e1c530b0 	strh	r3, [r5]
+    2b74:	ebfffffe 	bl	830 <_Z11CheckSysCfgv>
+    2b78:	e59f3668 	ldr	r3, [pc, #1640]	; 31e8 <main+0x7a4>
+    2b7c:	e1c530b0 	strh	r3, [r5]
+    2b80:	ebfffffe 	bl	0 <InitDevCfgData>
+    2b84:	e3500000 	cmp	r0, #0
+    2b88:	1a000004 	bne	2ba0 <main+0x15c>
+    2b8c:	e59f2658 	ldr	r2, [pc, #1624]	; 31ec <main+0x7a8>
+    2b90:	e5923000 	ldr	r3, [r2]
+    2b94:	e3530000 	cmp	r3, #0
+    2b98:	02833002 	addeq	r3, r3, #2
+    2b9c:	05823000 	streq	r3, [r2]
+    2ba0:	e59f5608 	ldr	r5, [pc, #1544]	; 31b0 <main+0x76c>
+    2ba4:	e59f3644 	ldr	r3, [pc, #1604]	; 31f0 <main+0x7ac>
+    2ba8:	e3a00fcd 	mov	r0, #820	; 0x334
+    2bac:	e1c530b0 	strh	r3, [r5]
+    2bb0:	ebfffffe 	bl	0 <_Znwm>
+    2bb4:	e3a01001 	mov	r1, #1
+    2bb8:	e1a04000 	mov	r4, r0
+    2bbc:	ebfffffe 	bl	0 <_ZN13TModbusMasterC1Eh>
+    2bc0:	e59f362c 	ldr	r3, [pc, #1580]	; 31f4 <main+0x7b0>
+    2bc4:	e5834000 	str	r4, [r3]
+    2bc8:	e59f3628 	ldr	r3, [pc, #1576]	; 31f8 <main+0x7b4>
+    2bcc:	e3a02001 	mov	r2, #1
+    2bd0:	e3a01d96 	mov	r1, #9600	; 0x2580
+    2bd4:	e1a00004 	mov	r0, r4
+    2bd8:	e1c530b0 	strh	r3, [r5]
+    2bdc:	ebfffffe 	bl	0 <_ZN5TUart4InitEjb>
+    2be0:	e3a03f42 	mov	r3, #264	; 0x108
+    2be4:	e1c530b0 	strh	r3, [r5]
+    2be8:	e59f060c 	ldr	r0, [pc, #1548]	; 31fc <main+0x7b8>
+    2bec:	ebfffffe 	bl	0 <Welcome>
+    2bf0:	e59f3608 	ldr	r3, [pc, #1544]	; 3200 <main+0x7bc>
+    2bf4:	e3a00044 	mov	r0, #68	; 0x44
+    2bf8:	e1c530b0 	strh	r3, [r5]
+    2bfc:	ebfffffe 	bl	0 <_Znwm>
+    2c00:	e1a04000 	mov	r4, r0
+    2c04:	ebfffffe 	bl	0 <_ZN7TKeyLogC1Ev>
+    2c08:	e59f35f4 	ldr	r3, [pc, #1524]	; 3204 <main+0x7c0>
+    2c0c:	e5834000 	str	r4, [r3]
+    2c10:	e59f35f0 	ldr	r3, [pc, #1520]	; 3208 <main+0x7c4>
+    2c14:	e3a00004 	mov	r0, #4
+    2c18:	e1c530b0 	strh	r3, [r5]
+    2c1c:	ebfffffe 	bl	0 <_Znwm>
+    2c20:	e59f15e4 	ldr	r1, [pc, #1508]	; 320c <main+0x7c8>
+    2c24:	e1a04000 	mov	r4, r0
+    2c28:	ebfffffe 	bl	0 <_ZN7TIIcBusC1EP10_AT91S_TWI>
+    2c2c:	e59f3560 	ldr	r3, [pc, #1376]	; 3194 <main+0x750>
+    2c30:	e5d33011 	ldrb	r3, [r3, #17]
+    2c34:	e20320ff 	and	r2, r3, #255	; 0xff
+    2c38:	e59f35d0 	ldr	r3, [pc, #1488]	; 3210 <main+0x7cc>
+    2c3c:	e3520006 	cmp	r2, #6
+    2c40:	e5834000 	str	r4, [r3]
+    2c44:	03a05096 	moveq	r5, #150	; 0x96
+    2c48:	0a000005 	beq	2c64 <main+0x220>
+    2c4c:	e3520009 	cmp	r2, #9
+    2c50:	03a05098 	moveq	r5, #152	; 0x98
+    2c54:	0a000002 	beq	2c64 <main+0x220>
+    2c58:	e3520005 	cmp	r2, #5
+    2c5c:	13a05090 	movne	r5, #144	; 0x90
+    2c60:	03a05092 	moveq	r5, #146	; 0x92
+    2c64:	e3a00014 	mov	r0, #20
+    2c68:	ebfffffe 	bl	0 <_Znwm>
+    2c6c:	e59f659c 	ldr	r6, [pc, #1436]	; 3210 <main+0x7cc>
+    2c70:	e1a02005 	mov	r2, r5
+    2c74:	e5961000 	ldr	r1, [r6]
+    2c78:	e1a04000 	mov	r4, r0
+    2c7c:	ebfffffe 	bl	0 <_ZN8TLM75DevC1EP7TIIcBush>
+    2c80:	e59f350c 	ldr	r3, [pc, #1292]	; 3194 <main+0x750>
+    2c84:	e5d33011 	ldrb	r3, [r3, #17]
+    2c88:	e3530006 	cmp	r3, #6
+    2c8c:	e59f3580 	ldr	r3, [pc, #1408]	; 3214 <main+0x7d0>
+    2c90:	e5834000 	str	r4, [r3]
+    2c94:	1a000007 	bne	2cb8 <main+0x274>
+    2c98:	e3a0000c 	mov	r0, #12
+    2c9c:	ebfffffe 	bl	0 <_Znwm>
+    2ca0:	e5961000 	ldr	r1, [r6]
+    2ca4:	e3a02040 	mov	r2, #64	; 0x40
+    2ca8:	e1a04000 	mov	r4, r0
+    2cac:	ebfffffe 	bl	0 <_ZN8TPcf8574C1EP7TIIcBush>
+    2cb0:	e59f3560 	ldr	r3, [pc, #1376]	; 3218 <main+0x7d4>
+    2cb4:	e5834000 	str	r4, [r3]
+    2cb8:	e59f355c 	ldr	r3, [pc, #1372]	; 321c <main+0x7d8>
+    2cbc:	e5d32002 	ldrb	r2, [r3, #2]
+    2cc0:	e59f3558 	ldr	r3, [pc, #1368]	; 3220 <main+0x7dc>
+    2cc4:	e59f64e4 	ldr	r6, [pc, #1252]	; 31b0 <main+0x76c>
+    2cc8:	e5c32000 	strb	r2, [r3]
+    2ccc:	ebfffffe 	bl	500 <_Z10AwariaInitv>
+    2cd0:	e3a03f43 	mov	r3, #268	; 0x10c
+    2cd4:	e1c630b0 	strh	r3, [r6]
+    2cd8:	e3a00004 	mov	r0, #4
+    2cdc:	ebfffffe 	bl	0 <_Znwm>
+    2ce0:	e3a01000 	mov	r1, #0
+    2ce4:	e1a04000 	mov	r4, r0
+    2ce8:	ebfffffe 	bl	0 <_ZN12TCanMsgClassC1Eb>
+    2cec:	e59f3530 	ldr	r3, [pc, #1328]	; 3224 <main+0x7e0>
+    2cf0:	e1a00004 	mov	r0, r4
+    2cf4:	e5834000 	str	r4, [r3]
+    2cf8:	ebfffffe 	bl	0 <_ZN12TCanMsgClass4InitEv>
+    2cfc:	e59f3524 	ldr	r3, [pc, #1316]	; 3228 <main+0x7e4>
+    2d00:	e3a00004 	mov	r0, #4
+    2d04:	e1c630b0 	strh	r3, [r6]
+    2d08:	ebfffffe 	bl	0 <_Znwm>
+    2d0c:	e3a01001 	mov	r1, #1
+    2d10:	e1a04000 	mov	r4, r0
+    2d14:	ebfffffe 	bl	0 <_ZN12TCanMsgClassC1Eb>
+    2d18:	e59f350c 	ldr	r3, [pc, #1292]	; 322c <main+0x7e8>
+    2d1c:	e1a00004 	mov	r0, r4
+    2d20:	e5834000 	str	r4, [r3]
+    2d24:	ebfffffe 	bl	0 <_ZN12TCanMsgClass4InitEv>
+    2d28:	e59f3500 	ldr	r3, [pc, #1280]	; 3230 <main+0x7ec>
+    2d2c:	e3a00060 	mov	r0, #96	; 0x60
+    2d30:	e1c630b0 	strh	r3, [r6]
+    2d34:	ebfffffe 	bl	0 <_Znwm>
+    2d38:	e59f44f4 	ldr	r4, [pc, #1268]	; 3234 <main+0x7f0>
+    2d3c:	e1a05000 	mov	r5, r0
+    2d40:	ebfffffe 	bl	0 <_ZN7TRfm12bC1Ev>
+    2d44:	e59f34ec 	ldr	r3, [pc, #1260]	; 3238 <main+0x7f4>
+    2d48:	e3a01000 	mov	r1, #0
+    2d4c:	e1d420b0 	ldrh	r2, [r4]
+    2d50:	e1a00005 	mov	r0, r5
+    2d54:	e5835000 	str	r5, [r3]
+    2d58:	ebfffffe 	bl	0 <_ZN7TRfm12b4InitEbt>
+    2d5c:	e3a03e11 	mov	r3, #272	; 0x110
+    2d60:	e1c630b0 	strh	r3, [r6]
+    2d64:	e59f04d0 	ldr	r0, [pc, #1232]	; 323c <main+0x7f8>
+    2d68:	ebfffffe 	bl	0 <_Znwm>
+    2d6c:	e1a05000 	mov	r5, r0
+    2d70:	ebfffffe 	bl	0 <_ZN13TZigBeeDeviceC1Ev>
+    2d74:	e5d42021 	ldrb	r2, [r4, #33]	; 0x21
+    2d78:	e59fc4c0 	ldr	ip, [pc, #1216]	; 3240 <main+0x7fc>
+    2d7c:	e5d4e020 	ldrb	lr, [r4, #32]
+    2d80:	e282200b 	add	r2, r2, #11
+    2d84:	e58c5000 	str	r5, [ip]
+    2d88:	e1a00005 	mov	r0, r5
+    2d8c:	e20220ff 	and	r2, r2, #255	; 0xff
+    2d90:	e3a01000 	mov	r1, #0
+    2d94:	e3a03011 	mov	r3, #17
+    2d98:	e58de000 	str	lr, [sp]
+    2d9c:	ebfffffe 	bl	0 <_ZN7TZigBee4InitEbhhh>
+    2da0:	e3500000 	cmp	r0, #0
+    2da4:	1a000004 	bne	2dbc <main+0x378>
+    2da8:	e59f243c 	ldr	r2, [pc, #1084]	; 31ec <main+0x7a8>
+    2dac:	e5923000 	ldr	r3, [r2]
+    2db0:	e3530000 	cmp	r3, #0
+    2db4:	02833003 	addeq	r3, r3, #3
+    2db8:	05823000 	streq	r3, [r2]
+    2dbc:	e59f33d0 	ldr	r3, [pc, #976]	; 3194 <main+0x750>
+    2dc0:	e5d33011 	ldrb	r3, [r3, #17]
+    2dc4:	e3530006 	cmp	r3, #6
+    2dc8:	1a00000c 	bne	2e00 <main+0x3bc>
+    2dcc:	e59f4444 	ldr	r4, [pc, #1092]	; 3218 <main+0x7d4>
+    2dd0:	e5940000 	ldr	r0, [r4]
+    2dd4:	ebfffffe 	bl	0 <_ZN7TIIcDev8CheckDevEv>
+    2dd8:	e59f5464 	ldr	r5, [pc, #1124]	; 3244 <main+0x800>
+    2ddc:	e3500000 	cmp	r0, #0
+    2de0:	e5850000 	str	r0, [r5]
+    2de4:	0a000005 	beq	2e00 <main+0x3bc>
+    2de8:	e5942000 	ldr	r2, [r4]
+    2dec:	e3a03070 	mov	r3, #112	; 0x70
+    2df0:	e5c23005 	strb	r3, [r2, #5]
+    2df4:	e5940000 	ldr	r0, [r4]
+    2df8:	ebfffffe 	bl	0 <_ZN7TIIcDev8CheckDevEv>
+    2dfc:	e5850000 	str	r0, [r5]
+    2e00:	e59f738c 	ldr	r7, [pc, #908]	; 3194 <main+0x750>
+    2e04:	e5d74011 	ldrb	r4, [r7, #17]
+    2e08:	e3540005 	cmp	r4, #5
+    2e0c:	13a04000 	movne	r4, #0
+    2e10:	03a04001 	moveq	r4, #1
+    2e14:	e1a01004 	mov	r1, r4
+    2e18:	e59f0428 	ldr	r0, [pc, #1064]	; 3248 <main+0x804>
+    2e1c:	e59f538c 	ldr	r5, [pc, #908]	; 31b0 <main+0x76c>
+    2e20:	ebfffffe 	bl	0 <printf>
+    2e24:	e59f3420 	ldr	r3, [pc, #1056]	; 324c <main+0x808>
+    2e28:	e3a00078 	mov	r0, #120	; 0x78
+    2e2c:	e1c530b0 	strh	r3, [r5]
+    2e30:	ebfffffe 	bl	0 <_Znwm>
+    2e34:	e59f1414 	ldr	r1, [pc, #1044]	; 3250 <main+0x80c>
+    2e38:	e59f2414 	ldr	r2, [pc, #1044]	; 3254 <main+0x810>
+    2e3c:	e1a03004 	mov	r3, r4
+    2e40:	e1a06000 	mov	r6, r0
+    2e44:	ebfffffe 	bl	0 <_ZN9TEthernetC1EjPA6_Khb>
+    2e48:	e59f3408 	ldr	r3, [pc, #1032]	; 3258 <main+0x814>
+    2e4c:	e5836000 	str	r6, [r3]
+    2e50:	e59f3404 	ldr	r3, [pc, #1028]	; 325c <main+0x818>
+    2e54:	e1a00006 	mov	r0, r6
+    2e58:	e1c530b0 	strh	r3, [r5]
+    2e5c:	ebfffffe 	bl	0 <_ZN9TEthernet4InitEv>
+    2e60:	e59f33f8 	ldr	r3, [pc, #1016]	; 3260 <main+0x81c>
+    2e64:	e3a0001c 	mov	r0, #28
+    2e68:	e1c530b0 	strh	r3, [r5]
+    2e6c:	ebfffffe 	bl	0 <_Znwm>
+    2e70:	e1a04000 	mov	r4, r0
+    2e74:	ebfffffe 	bl	0 <_ZN11TDataStreamC1Ev>
+    2e78:	e59f33e4 	ldr	r3, [pc, #996]	; 3264 <main+0x820>
+    2e7c:	e5834000 	str	r4, [r3]
+    2e80:	e59f33a0 	ldr	r3, [pc, #928]	; 3228 <main+0x7e4>
+    2e84:	e3a00054 	mov	r0, #84	; 0x54
+    2e88:	e1c530b0 	strh	r3, [r5]
+    2e8c:	ebfffffe 	bl	0 <_Znwm>
+    2e90:	e1a04000 	mov	r4, r0
+    2e94:	ebfffffe 	bl	0 <_ZN12CertusSocketC1Ev>
+    2e98:	e59f33c8 	ldr	r3, [pc, #968]	; 3268 <main+0x824>
+    2e9c:	e5834000 	str	r4, [r3]
+    2ea0:	e59f33c4 	ldr	r3, [pc, #964]	; 326c <main+0x828>
+    2ea4:	e1c530b0 	strh	r3, [r5]
+    2ea8:	ebfffffe 	bl	0 <gettickcount>
+    2eac:	e59f4314 	ldr	r4, [pc, #788]	; 31c8 <main+0x784>
+    2eb0:	e5942000 	ldr	r2, [r4]
+    2eb4:	e2803d4e 	add	r3, r0, #4992	; 0x1380
+    2eb8:	e2820018 	add	r0, r2, #24
+    2ebc:	e59f23ac 	ldr	r2, [pc, #940]	; 3270 <main+0x82c>
+    2ec0:	e2833008 	add	r3, r3, #8
+    2ec4:	e5823000 	str	r3, [r2]
+    2ec8:	e59f33a4 	ldr	r3, [pc, #932]	; 3274 <main+0x830>
+    2ecc:	e1c530b0 	strh	r3, [r5]
+    2ed0:	ebfffffe 	bl	0 <PIO_Set>
+    2ed4:	e5940000 	ldr	r0, [r4]
+    2ed8:	e2800024 	add	r0, r0, #36	; 0x24
+    2edc:	ebfffffe 	bl	0 <PIO_Set>
+    2ee0:	e3a00001 	mov	r0, #1
+    2ee4:	ebfffffe 	bl	0 <TurnBusPower>
+    2ee8:	e59f3388 	ldr	r3, [pc, #904]	; 3278 <main+0x834>
+    2eec:	e1c530b0 	strh	r3, [r5]
+    2ef0:	ebfffffe 	bl	0 <gettickcount>
+    2ef4:	e3a03f45 	mov	r3, #276	; 0x114
+    2ef8:	e1c530b0 	strh	r3, [r5]
+    2efc:	e1a06000 	mov	r6, r0
+    2f00:	e5940000 	ldr	r0, [r4]
+    2f04:	ebfffffe 	bl	0 <PIO_Clear>
+    2f08:	e5940000 	ldr	r0, [r4]
+    2f0c:	e280000c 	add	r0, r0, #12
+    2f10:	ebfffffe 	bl	0 <PIO_Clear>
+    2f14:	e5940000 	ldr	r0, [r4]
+    2f18:	e2800018 	add	r0, r0, #24
+    2f1c:	ebfffffe 	bl	0 <PIO_Clear>
+    2f20:	e5940000 	ldr	r0, [r4]
+    2f24:	e2800024 	add	r0, r0, #36	; 0x24
+    2f28:	ebfffffe 	bl	0 <PIO_Clear>
+    2f2c:	e3a00064 	mov	r0, #100	; 0x64
+    2f30:	ebfffffe 	bl	570 <wait>
+    2f34:	e5940000 	ldr	r0, [r4]
+    2f38:	ebfffffe 	bl	0 <PIO_Set>
+    2f3c:	e5940000 	ldr	r0, [r4]
+    2f40:	e280000c 	add	r0, r0, #12
+    2f44:	ebfffffe 	bl	0 <PIO_Set>
+    2f48:	e5940000 	ldr	r0, [r4]
+    2f4c:	e2800018 	add	r0, r0, #24
+    2f50:	ebfffffe 	bl	0 <PIO_Set>
+    2f54:	e5940000 	ldr	r0, [r4]
+    2f58:	e2800024 	add	r0, r0, #36	; 0x24
+    2f5c:	ebfffffe 	bl	0 <PIO_Set>
+    2f60:	e3a00001 	mov	r0, #1
+    2f64:	e3a01000 	mov	r1, #0
+    2f68:	ebfffffe 	bl	0 <SendErrNotifyMsg1>
+    2f6c:	e5d73010 	ldrb	r3, [r7, #16]
+    2f70:	e3530000 	cmp	r3, #0
+    2f74:	0a000013 	beq	2fc8 <main+0x584>
+    2f78:	e1a01008 	mov	r1, r8
+    2f7c:	e1a0200a 	mov	r2, sl
+    2f80:	e3a00001 	mov	r0, #1
+    2f84:	e3a03000 	mov	r3, #0
+    2f88:	ebfffffe 	bl	0 <SendInfoMsg>
+    2f8c:	e1a01009 	mov	r1, r9
+    2f90:	e1a0200b 	mov	r2, fp
+    2f94:	e3a00002 	mov	r0, #2
+    2f98:	e3a03000 	mov	r3, #0
+    2f9c:	ebfffffe 	bl	0 <SendInfoMsg>
+    2fa0:	e59d1018 	ldr	r1, [sp, #24]
+    2fa4:	e59d2014 	ldr	r2, [sp, #20]
+    2fa8:	e59d3010 	ldr	r3, [sp, #16]
+    2fac:	e3a00003 	mov	r0, #3
+    2fb0:	ebfffffe 	bl	0 <SendInfoMsg>
+    2fb4:	e59d100c 	ldr	r1, [sp, #12]
+    2fb8:	e59d2008 	ldr	r2, [sp, #8]
+    2fbc:	e59d3004 	ldr	r3, [sp, #4]
+    2fc0:	e3a00004 	mov	r0, #4
+    2fc4:	ebfffffe 	bl	0 <SendInfoMsg>
+    2fc8:	e1a07006 	mov	r7, r6
+    2fcc:	ebfffffe 	bl	688 <tickMainSys>
+    2fd0:	e59f51d8 	ldr	r5, [pc, #472]	; 31b0 <main+0x76c>
+    2fd4:	ebfffffe 	bl	1388 <_Z10AwariaTickv>
+    2fd8:	ebfffffe 	bl	b20 <_Z10CheckLocalv>
+    2fdc:	e59f3298 	ldr	r3, [pc, #664]	; 327c <main+0x838>
+    2fe0:	e1c530b0 	strh	r3, [r5]
+    2fe4:	ebfffffe 	bl	d70 <_Z16tickOnOffOutputsv>
+    2fe8:	e59f3234 	ldr	r3, [pc, #564]	; 3224 <main+0x7e0>
+    2fec:	e28d401c 	add	r4, sp, #28
+    2ff0:	e5930000 	ldr	r0, [r3]
+    2ff4:	e1a01004 	mov	r1, r4
+    2ff8:	ebfffffe 	bl	0 <_ZN12TCanMsgClass5RdMsgEP10TCanUsrMsg>
+    2ffc:	e3500000 	cmp	r0, #0
+    3000:	0a000009 	beq	302c <main+0x5e8>
+    3004:	e59f3274 	ldr	r3, [pc, #628]	; 3280 <main+0x83c>
+    3008:	e5932000 	ldr	r2, [r3]
+    300c:	e2822001 	add	r2, r2, #1
+    3010:	e1a00004 	mov	r0, r4
+    3014:	e5832000 	str	r2, [r3]
+    3018:	ebfffffe 	bl	f98 <_Z18ReadMessagesInHostP10TCanUsrMsg>
+    301c:	e59f3240 	ldr	r3, [pc, #576]	; 3264 <main+0x820>
+    3020:	e1a01004 	mov	r1, r4
+    3024:	e5930000 	ldr	r0, [r3]
+    3028:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    302c:	e59f31f8 	ldr	r3, [pc, #504]	; 322c <main+0x7e8>
+    3030:	e1a01004 	mov	r1, r4
+    3034:	e5930000 	ldr	r0, [r3]
+    3038:	ebfffffe 	bl	0 <_ZN12TCanMsgClass5RdMsgEP10TCanUsrMsg>
+    303c:	e3500000 	cmp	r0, #0
+    3040:	0a000009 	beq	306c <main+0x628>
+    3044:	e59f3238 	ldr	r3, [pc, #568]	; 3284 <main+0x840>
+    3048:	e5932000 	ldr	r2, [r3]
+    304c:	e2822001 	add	r2, r2, #1
+    3050:	e1a00004 	mov	r0, r4
+    3054:	e5832000 	str	r2, [r3]
+    3058:	ebfffffe 	bl	f98 <_Z18ReadMessagesInHostP10TCanUsrMsg>
+    305c:	e59f3200 	ldr	r3, [pc, #512]	; 3264 <main+0x820>
+    3060:	e1a01004 	mov	r1, r4
+    3064:	e5930000 	ldr	r0, [r3]
+    3068:	ebfffffe 	bl	0 <_ZN11TDataStream10SendIrqMsgEP10TCanUsrMsg>
+    306c:	e59f3214 	ldr	r3, [pc, #532]	; 3288 <main+0x844>
+    3070:	e1c530b0 	strh	r3, [r5]
+    3074:	ebfffffe 	bl	0 <gettickcount>
+    3078:	e0670000 	rsb	r0, r7, r0
+    307c:	e35000fa 	cmp	r0, #250	; 0xfa
+    3080:	9a000006 	bls	30a0 <main+0x65c>
+    3084:	ebfffffe 	bl	0 <gettickcount>
+    3088:	e59f21fc 	ldr	r2, [pc, #508]	; 328c <main+0x848>
+    308c:	e5923000 	ldr	r3, [r2]
+    3090:	e2833001 	add	r3, r3, #1
+    3094:	e5823000 	str	r3, [r2]
+    3098:	e1a07000 	mov	r7, r0
+    309c:	ebfff54f 	bl	5e0 <_Z7LedFuncv>
+    30a0:	e3a03f82 	mov	r3, #520	; 0x208
+    30a4:	e1c530b0 	strh	r3, [r5]
+    30a8:	ebfffffe 	bl	27bc <_Z9PilotTickv>
+    30ac:	e59f318c 	ldr	r3, [pc, #396]	; 3240 <main+0x7fc>
+    30b0:	e5930000 	ldr	r0, [r3]
+    30b4:	e59f31d4 	ldr	r3, [pc, #468]	; 3290 <main+0x84c>
+    30b8:	e1c530b0 	strh	r3, [r5]
+    30bc:	ebfffffe 	bl	0 <_ZN13TZigBeeDevice4TickEv>
+    30c0:	e59f01cc 	ldr	r0, [pc, #460]	; 3294 <main+0x850>
+    30c4:	e5d03000 	ldrb	r3, [r0]
+    30c8:	e3530000 	cmp	r3, #0
+    30cc:	e59f31c4 	ldr	r3, [pc, #452]	; 3298 <main+0x854>
+    30d0:	e1c530b0 	strh	r3, [r5]
+    30d4:	0a000006 	beq	30f4 <main+0x6b0>
+    30d8:	e59f31bc 	ldr	r3, [pc, #444]	; 329c <main+0x858>
+    30dc:	e5932000 	ldr	r2, [r3]
+    30e0:	e3a01000 	mov	r1, #0
+    30e4:	e2822001 	add	r2, r2, #1
+    30e8:	e5c01000 	strb	r1, [r0]
+    30ec:	e5832000 	str	r2, [r3]
+    30f0:	ebfffffe 	bl	cc <_Z12EverySekProcv>
+    30f4:	e59f21a4 	ldr	r2, [pc, #420]	; 32a0 <main+0x85c>
+    30f8:	e5d23000 	ldrb	r3, [r2]
+    30fc:	e3530000 	cmp	r3, #0
+    3100:	e59f319c 	ldr	r3, [pc, #412]	; 32a4 <main+0x860>
+    3104:	e1c530b0 	strh	r3, [r5]
+    3108:	13a03000 	movne	r3, #0
+    310c:	15c23000 	strbne	r3, [r2]
+    3110:	e28d002f 	add	r0, sp, #47	; 0x2f
+    3114:	ebfffffe 	bl	0 <SysTermGetKey>
+    3118:	e3500000 	cmp	r0, #0
+    311c:	15dd002f 	ldrbne	r0, [sp, #47]	; 0x2f
+    3120:	1bfffffe 	blne	174c <_Z5Shellc>
+    3124:	e3a03f83 	mov	r3, #524	; 0x20c
+    3128:	e1c530b0 	strh	r3, [r5]
+    312c:	ebfffffe 	bl	0 <ExecSysFlags>
+    3130:	e59f305c 	ldr	r3, [pc, #92]	; 3194 <main+0x750>
+    3134:	e5d33011 	ldrb	r3, [r3, #17]
+    3138:	e3530002 	cmp	r3, #2
+    313c:	e59f3164 	ldr	r3, [pc, #356]	; 32a8 <main+0x864>
+    3140:	e1c530b0 	strh	r3, [r5]
+    3144:	1affffa0 	bne	2fcc <main+0x588>
+    3148:	ebfffffe 	bl	0 <GetBusPower>
+    314c:	e59f4158 	ldr	r4, [pc, #344]	; 32ac <main+0x868>
+    3150:	e5d43000 	ldrb	r3, [r4]
+    3154:	e1500003 	cmp	r0, r3
+    3158:	0affff9b 	beq	2fcc <main+0x588>
+    315c:	e1a00003 	mov	r0, r3
+    3160:	ebfffffe 	bl	0 <TurnBusPower>
+    3164:	ebfffffe 	bl	0 <gettickcount>
+    3168:	e0660000 	rsb	r0, r6, r0
+    316c:	e3500064 	cmp	r0, #100	; 0x64
+    3170:	9affff95 	bls	2fcc <main+0x588>
+    3174:	e5d41000 	ldrb	r1, [r4]
+    3178:	e3a00004 	mov	r0, #4
+    317c:	ebfffffe 	bl	0 <SendErrNotifyMsg1>
+    3180:	ebfffffe 	bl	0 <gettickcount>
+    3184:	e1a06000 	mov	r6, r0
+    3188:	e59f0120 	ldr	r0, [pc, #288]	; 32b0 <main+0x86c>
+    318c:	ebfffffe 	bl	0 <puts>
+    3190:	eaffff8d 	b	2fcc <main+0x588>
+	...
+    31c0:	00000101 	.word	0x00000101
+    31c4:	00000102 	.word	0x00000102
+	...
+    31dc:	00000103 	.word	0x00000103
+    31e0:	000009b8 	.word	0x000009b8
+    31e4:	00000000 	.word	0x00000000
+    31e8:	00000105 	.word	0x00000105
+    31ec:	00000000 	.word	0x00000000
+    31f0:	00000106 	.word	0x00000106
+    31f4:	00000000 	.word	0x00000000
+    31f8:	00000107 	.word	0x00000107
+    31fc:	000009c0 	.word	0x000009c0
+    3200:	00000109 	.word	0x00000109
+    3204:	00000000 	.word	0x00000000
+    3208:	0000010a 	.word	0x0000010a
+    320c:	fffb8000 	.word	0xfffb8000
+	...
+    3228:	0000010e 	.word	0x0000010e
+    322c:	00000000 	.word	0x00000000
+    3230:	0000010f 	.word	0x0000010f
+	...
+    323c:	00000c3c 	.word	0x00000c3c
+	...
+    3248:	000009c8 	.word	0x000009c8
+    324c:	00000121 	.word	0x00000121
+    3250:	02dc6c00 	.word	0x02dc6c00
+	...
+    325c:	00000122 	.word	0x00000122
+    3260:	0000010d 	.word	0x0000010d
+	...
+    326c:	00000111 	.word	0x00000111
+    3270:	00000000 	.word	0x00000000
+    3274:	00000112 	.word	0x00000112
+    3278:	00000113 	.word	0x00000113
+    327c:	00000205 	.word	0x00000205
+	...
+    3288:	00000206 	.word	0x00000206
+    328c:	00000000 	.word	0x00000000
+    3290:	00000209 	.word	0x00000209
+    3294:	00000000 	.word	0x00000000
+    3298:	0000020a 	.word	0x0000020a
+	...
+    32a4:	0000020b 	.word	0x0000020b
+    32a8:	0000020d 	.word	0x0000020d
+    32ac:	00000000 	.word	0x00000000
+    32b0:	000009d4 	.word	0x000009d4
+
+000032b4 <SendDeviceState>:
+    32b4:	e92d45f0 	push	{r4, r5, r6, r7, r8, sl, lr}
+    32b8:	e24dd010 	sub	sp, sp, #16
+    32bc:	ebfffffe 	bl	eec <_Z8ReadOutsv>
+    32c0:	e3a05000 	mov	r5, #0
+    32c4:	e1a06000 	mov	r6, r0
+    32c8:	e1a0000d 	mov	r0, sp
+    32cc:	e3a01001 	mov	r1, #1
+    32d0:	e3a02046 	mov	r2, #70	; 0x46
+    32d4:	ebfffffe 	bl	0 <InitMsg>
+    32d8:	e1a02556 	asr	r2, r6, r5
+    32dc:	e59f31a8 	ldr	r3, [pc, #424]	; 348c <SendDeviceState+0x1d8>
+    32e0:	e2022001 	and	r2, r2, #1
+    32e4:	e5cd5009 	strb	r5, [sp, #9]
+    32e8:	e5930000 	ldr	r0, [r3]
+    32ec:	e1a0100d 	mov	r1, sp
+    32f0:	e3a03002 	mov	r3, #2
+    32f4:	e2855001 	add	r5, r5, #1
+    32f8:	e5cd2008 	strb	r2, [sp, #8]
+    32fc:	e5cd3006 	strb	r3, [sp, #6]
+    3300:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    3304:	e3550006 	cmp	r5, #6
+    3308:	1affffee 	bne	32c8 <SendDeviceState+0x14>
+    330c:	ebfffffe 	bl	bdc <_Z9ReadLampsv>
+    3310:	e3a0a000 	mov	sl, #0
+    3314:	e1a04000 	mov	r4, r0
+    3318:	e1a0000d 	mov	r0, sp
+    331c:	e3a01001 	mov	r1, #1
+    3320:	e3a02055 	mov	r2, #85	; 0x55
+    3324:	ebfffffe 	bl	0 <InitMsg>
+    3328:	e1a03a54 	asr	r3, r4, sl
+    332c:	e59f8158 	ldr	r8, [pc, #344]	; 348c <SendDeviceState+0x1d8>
+    3330:	e2033001 	and	r3, r3, #1
+    3334:	e5cda009 	strb	sl, [sp, #9]
+    3338:	e5cd3008 	strb	r3, [sp, #8]
+    333c:	e28aa001 	add	sl, sl, #1
+    3340:	e3a03002 	mov	r3, #2
+    3344:	e5980000 	ldr	r0, [r8]
+    3348:	e1a0100d 	mov	r1, sp
+    334c:	e5cd3006 	strb	r3, [sp, #6]
+    3350:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    3354:	e35a0002 	cmp	sl, #2
+    3358:	e1a0700d 	mov	r7, sp
+    335c:	1affffed 	bne	3318 <SendDeviceState+0x64>
+    3360:	e3a02047 	mov	r2, #71	; 0x47
+    3364:	e3a01001 	mov	r1, #1
+    3368:	e1a0000d 	mov	r0, sp
+    336c:	ebfffffe 	bl	0 <InitMsg>
+    3370:	ebfffffe 	bl	0 <GetBusPower>
+    3374:	e3a05001 	mov	r5, #1
+    3378:	e5cd0008 	strb	r0, [sp, #8]
+    337c:	e1a0100d 	mov	r1, sp
+    3380:	e5980000 	ldr	r0, [r8]
+    3384:	e5cd5006 	strb	r5, [sp, #6]
+    3388:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    338c:	e1a01005 	mov	r1, r5
+    3390:	e3a02048 	mov	r2, #72	; 0x48
+    3394:	e1a0000d 	mov	r0, sp
+    3398:	ebfffffe 	bl	0 <InitMsg>
+    339c:	ebfffffe 	bl	a5c <_Z10ReadInputsv>
+    33a0:	e1a0100d 	mov	r1, sp
+    33a4:	e1cd00b8 	strh	r0, [sp, #8]
+    33a8:	e5980000 	ldr	r0, [r8]
+    33ac:	e5cda006 	strb	sl, [sp, #6]
+    33b0:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    33b4:	e1a01005 	mov	r1, r5
+    33b8:	e3a02056 	mov	r2, #86	; 0x56
+    33bc:	e1a0000d 	mov	r0, sp
+    33c0:	ebfffffe 	bl	0 <InitMsg>
+    33c4:	ebfffffe 	bl	0 <ReadJumpers>
+    33c8:	e1a0100d 	mov	r1, sp
+    33cc:	e1cd00b8 	strh	r0, [sp, #8]
+    33d0:	e5980000 	ldr	r0, [r8]
+    33d4:	e5cda006 	strb	sl, [sp, #6]
+    33d8:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    33dc:	e1a0000d 	mov	r0, sp
+    33e0:	e1a01005 	mov	r1, r5
+    33e4:	e3a02058 	mov	r2, #88	; 0x58
+    33e8:	ebfffffe 	bl	0 <InitMsg>
+    33ec:	e59f309c 	ldr	r3, [pc, #156]	; 3490 <SendDeviceState+0x1dc>
+    33f0:	e5d33000 	ldrb	r3, [r3]
+    33f4:	e1a0100d 	mov	r1, sp
+    33f8:	e5980000 	ldr	r0, [r8]
+    33fc:	e5cd3008 	strb	r3, [sp, #8]
+    3400:	e3a06008 	mov	r6, #8
+    3404:	e5cd5006 	strb	r5, [sp, #6]
+    3408:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    340c:	e1a01005 	mov	r1, r5
+    3410:	e1a0000d 	mov	r0, sp
+    3414:	e3a02018 	mov	r2, #24
+    3418:	ebfffffe 	bl	0 <InitMsg>
+    341c:	e5cd6006 	strb	r6, [sp, #6]
+    3420:	e5cd5005 	strb	r5, [sp, #5]
+    3424:	ebfffffe 	bl	0 <_ZN17TSysDataStrmClass13GetCmmchannelEv>
+    3428:	e59f4064 	ldr	r4, [pc, #100]	; 3494 <SendDeviceState+0x1e0>
+    342c:	e5cd0008 	strb	r0, [sp, #8]
+    3430:	e5983000 	ldr	r3, [r8]
+    3434:	e5d4c030 	ldrb	ip, [r4, #48]	; 0x30
+    3438:	e5d33008 	ldrb	r3, [r3, #8]
+    343c:	e594e034 	ldr	lr, [r4, #52]	; 0x34
+    3440:	e1a01005 	mov	r1, r5
+    3444:	e1a0000d 	mov	r0, sp
+    3448:	e3a02018 	mov	r2, #24
+    344c:	e5cd3009 	strb	r3, [sp, #9]
+    3450:	e5cdc00a 	strb	ip, [sp, #10]
+    3454:	e58de00c 	str	lr, [sp, #12]
+    3458:	ebfffffe 	bl	0 <InitMsg>
+    345c:	e594203c 	ldr	r2, [r4, #60]	; 0x3c
+    3460:	e5943038 	ldr	r3, [r4, #56]	; 0x38
+    3464:	e1a0100d 	mov	r1, sp
+    3468:	e5980000 	ldr	r0, [r8]
+    346c:	e58d3008 	str	r3, [sp, #8]
+    3470:	e58d200c 	str	r2, [sp, #12]
+    3474:	e5cd6006 	strb	r6, [sp, #6]
+    3478:	e5cda005 	strb	sl, [sp, #5]
+    347c:	ebfffffe 	bl	0 <_ZN11TDataStream10SendStdMsgEP10TCanUsrMsg>
+    3480:	ebfffffe 	bl	700 <_Z14SendSynch50Msgv>
+    3484:	e28dd010 	add	sp, sp, #16
+    3488:	e8bd85f0 	pop	{r4, r5, r6, r7, r8, sl, pc}
+	...
+
+Disassembly of section .text._ZN9UdpSocketD2Ev:
+
+00000000 <_ZN9UdpSocketD2Ev>:
+   0:	e59f3004 	ldr	r3, [pc, #4]	; c <_ZN9UdpSocketD2Ev+0xc>
+   4:	e5803000 	str	r3, [r0]
+   8:	e12fff1e 	bx	lr
+   c:	00000008 	.word	0x00000008
+
+Disassembly of section .text._ZN7TermUdpD0Ev:
+
+00000000 <_ZN7TermUdpD0Ev>:
+   0:	e59f3020 	ldr	r3, [pc, #32]	; 28 <_ZN7TermUdpD0Ev+0x28>
+   4:	e92d4010 	push	{r4, lr}
+   8:	e5803000 	str	r3, [r0]
+   c:	e59f3018 	ldr	r3, [pc, #24]	; 2c <_ZN7TermUdpD0Ev+0x2c>
+  10:	e1a04000 	mov	r4, r0
+  14:	e1a0e00f 	mov	lr, pc
+  18:	e12fff13 	bx	r3
+  1c:	e1a00004 	mov	r0, r4
+  20:	e8bd4010 	pop	{r4, lr}
+  24:	eafffffe 	b	0 <_ZdlPv>
+  28:	00000008 	.word	0x00000008
+  2c:	00000000 	.word	0x00000000
+
+Disassembly of section .text._ZN7TermUdpD1Ev:
+
+00000000 <_ZN7TermUdpD1Ev>:
+   0:	e59f3004 	ldr	r3, [pc, #4]	; c <_ZN7TermUdpD1Ev+0xc>
+   4:	e5803000 	str	r3, [r0]
+   8:	eafffffe 	b	0 <_ZN7TermUdpD1Ev>
+   c:	00000008 	.word	0x00000008
